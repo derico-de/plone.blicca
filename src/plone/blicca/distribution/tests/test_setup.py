@@ -3,6 +3,8 @@ from plone.app.testing import setRoles
 from plone.app.testing import TEST_USER_ID
 from plone.blicca.auroraeditor.blockaddons import loadable_addons
 from plone.distribution.api import distribution
+from zope.browsermenu.interfaces import IBrowserMenu
+from zope.component import getUtility
 
 from plone import api
 from plone.blicca.distribution.testing import DEFAULT_ADDONS
@@ -21,6 +23,32 @@ def test_site_distribution(integration):
 def test_default_addon_installed(integration, package):
     installer = api.addon.get_installer(integration["portal"])
     assert installer.is_product_installed(package)
+
+
+@pytest.mark.parametrize("container_type", [None, "Folder", "Page Node"])
+def test_add_menu_offers_aurora_page_not_classic_page(integration, container_type):
+    site = integration["portal"]
+    setRoles(site, TEST_USER_ID, ["Manager"])
+    container = site
+    if container_type:
+        container = api.content.create(container=site, type=container_type, title="Container")
+    menu = getUtility(IBrowserMenu, name="plone_contentmenu_factory", context=container)
+    items = menu.getMenuItems(container, integration["request"])
+    types = {item.get("id") for item in items}
+    assert "Page Node" in types
+    assert "Document" not in types
+
+
+def test_existing_classic_page_remains_editable(integration):
+    site = integration["portal"]
+    setRoles(site, TEST_USER_ID, ["Manager"])
+    site.portal_types["Document"].global_allow = True
+    page = api.content.create(container=site, type="Document", title="Original")
+    blicca = distribution.get_current_distribution(site)
+    blicca.post_handler(blicca, site, {})
+    assert page.restrictedTraverse("@@edit") is not None
+    page.setTitle("Updated")
+    assert page.Title() == "Updated"
 
 
 def test_nestable_aurora_pages(integration):

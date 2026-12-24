@@ -2,4 +2,5 @@
 
 ## 1.0.0a1 (unreleased)
 
+- Hide Classic Page from the Add menu by default on new Blicca sites.
 - Add the Blicca distribution with Aurora Page Nodes, six block add-ons, caching and EasyForm.

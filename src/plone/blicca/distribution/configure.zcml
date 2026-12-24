@@ -13,7 +13,7 @@
       title="Plone Blicca"
       description="Create a site with the Aurora editor, nestable pages, blocks and forms."
       headless="false"
-      post_handler="plone.distribution.handler.post_handler"
+      post_handler=".handler.post_handler"
       />
 
 </configure>
