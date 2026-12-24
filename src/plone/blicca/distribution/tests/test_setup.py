@@ -14,6 +14,7 @@ def test_site_distribution(integration):
     site = integration["portal"]
     blicca = distribution.get_current_distribution(site)
     assert blicca.name == "blicca"
+    assert blicca.title == "Plone Blicca with Blocks"
     assert not blicca.headless
     assert "EasyForm" in site.portal_types
     assert "volto.blocks" not in site.portal_types["Document"].behaviors
