@@ -1,0 +1,81 @@
+{
+  "@id": "/sortiment/brot",
+  "@type": "Page Node",
+  "UID": "4564280f42fc4c98bd32a066a74138d3",
+  "id": "brot",
+  "title": "Brot",
+  "description": "Vom hellen Hausbrot mit seiner splittrigen Kruste bis zum saftigen Vollkornlaib. Ab 8 Uhr im Laden.",
+  "language": "##DEFAULT##",
+  "review_state": "published",
+  "exclude_from_nav": false,
+  "layout": "aurora-blocks-view",
+  "subjects": [],
+  "blocks": {
+    "main": {
+      "@type": "plate",
+      "value": [
+        {
+          "children": [
+            {
+              "text": "Brot"
+            }
+          ],
+          "type": "title"
+        },
+        {
+          "children": [
+            {
+              "text": "Vom hellen Hausbrot mit seiner splittrigen Kruste bis zum saftigen Vollkornlaib. Ab 8 Uhr im Laden."
+            }
+          ],
+          "type": "description"
+        },
+        {
+          "@type": "promo",
+          "blockWidth": "layout",
+          "children": [
+            {
+              "text": ""
+            }
+          ],
+          "copyPosition": "middle",
+          "cta_primary_label": "Zum Rezept",
+          "cta_primary_link": "../resolveuid/b0d27c29724a4281b74e6822330c91f1",
+          "cta_primary_variant": "button",
+          "description": "Unser Alltagslaib hat eine offene Krume. Wir schneiden die erste Scheibe dick und essen sie mit gesalzener Butter. Mittwochs bis samstags, 850 g.",
+          "head_title": "",
+          "id": "zu-hausbrot",
+          "image": "../resolveuid/b0d27c29724a4281b74e6822330c91f1",
+          "imagePlacement": "left",
+          "theme": "none",
+          "title": "Hausbrot",
+          "type": "ploneBlock"
+        },
+        {
+          "@type": "promo",
+          "blockWidth": "layout",
+          "children": [
+            {
+              "text": ""
+            }
+          ],
+          "copyPosition": "middle",
+          "cta_primary_label": "Zum Rezept",
+          "cta_primary_link": "../resolveuid/ee5d0cebd2e74981b9f0709f683bc5b4",
+          "cta_primary_variant": "button",
+          "description": "Das ganze Korn bindet viel Wasser. Dadurch schmeckt eine Scheibe auch am dritten Tag noch saftig. Freitags und samstags, 900 g.",
+          "head_title": "",
+          "id": "zu-vollkornbrot",
+          "image": "../resolveuid/ee5d0cebd2e74981b9f0709f683bc5b4",
+          "imagePlacement": "right",
+          "theme": "grey",
+          "title": "Vollkornbrot",
+          "type": "ploneBlock"
+        }
+      ]
+    }
+  },
+  "blocks_layout": {
+    "items": []
+  }
+}

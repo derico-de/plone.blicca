@@ -1,0 +1,131 @@
+{
+  "@id": "/sauerteig/ansetzen",
+  "@type": "Page Node",
+  "UID": "c15da84e176247d4a34df888dbbc172f",
+  "id": "ansetzen",
+  "title": "Sauerteig ansetzen",
+  "description": "Plane für dein erstes Anstellgut ein bis zwei Wochen ein. Du brauchst Roggenvollkornmehl, Trinkwasser, eine Waage und zwei saubere Gläser.",
+  "language": "##DEFAULT##",
+  "review_state": "published",
+  "exclude_from_nav": false,
+  "layout": "aurora-blocks-view",
+  "subjects": [],
+  "blocks": {
+    "main": {
+      "@type": "plate",
+      "value": [
+        {
+          "children": [
+            {
+              "text": "Sauerteig ansetzen"
+            }
+          ],
+          "type": "title"
+        },
+        {
+          "children": [
+            {
+              "text": "Plane für dein erstes Anstellgut ein bis zwei Wochen ein. Du brauchst Roggenvollkornmehl, Trinkwasser, eine Waage und zwei saubere Gläser."
+            }
+          ],
+          "type": "description"
+        },
+        {
+          "children": [
+            {
+              "text": "Tag 1: Mehl und Wasser"
+            }
+          ],
+          "type": "h2"
+        },
+        {
+          "children": [
+            {
+              "text": "Verrühre 30 g Roggenvollkornmehl mit 30 g lauwarmem Wasser in einem Glas mit mindestens 400 ml Inhalt. Streiche den Rand sauber, lege den Deckel lose auf und markiere die Füllhöhe. Lass das Glas bei 24 bis 26 °C stehen."
+            }
+          ],
+          "type": "p"
+        },
+        {
+          "children": [
+            {
+              "text": "Ab Tag 2: täglich füttern"
+            }
+          ],
+          "type": "h2"
+        },
+        {
+          "children": [
+            {
+              "text": "Gib nach 24 Stunden 20 g vom Ansatz in ein frisches Glas. Rühre 20 g Wasser und 20 g Roggenvollkornmehl ein. Markiere den Stand neu. Entsorge den Rest der jungen Kultur und reinige das alte Glas."
+            }
+          ],
+          "type": "p"
+        },
+        {
+          "children": [
+            {
+              "text": "Wiederhole das jeden Tag. Am Anfang kann der Ansatz heftig schäumen und danach fast stillstehen. Backe noch nicht damit. Wenn er schon nach zwölf Stunden wieder zusammenfällt, füttere ihn morgens und abends."
+            }
+          ],
+          "type": "p"
+        },
+        {
+          "children": [
+            {
+              "text": "Der Test vor dem ersten Brot"
+            }
+          ],
+          "type": "h2"
+        },
+        {
+          "children": [
+            {
+              "text": "Verdoppelt sich das Volumen nach drei Fütterungen in Folge jeweils innerhalb von vier bis sechs Stunden? Riecht der Ansatz angenehm säuerlich? Dann kannst du ihn für dein erstes Brot auffrischen."
+            }
+          ],
+          "type": "p"
+        },
+        {
+          "children": [
+            {
+              "bold": true,
+              "text": "Bei Schimmel, rosa oder orangefarbenen Stellen oder fauligem Geruch: "
+            },
+            {
+              "text": "Entsorge den ganzen Ansatz. Reinige die Gläser gründlich und beginne neu. Probiere den rohen Ansatz nicht."
+            }
+          ],
+          "type": "p"
+        },
+        {
+          "@type": "promo",
+          "blockWidth": "layout",
+          "children": [
+            {
+              "text": ""
+            }
+          ],
+          "copyPosition": "middle",
+          "cta_primary_label": "Für den Backtag auffrischen",
+          "cta_primary_link": "../resolveuid/559ab18a9d7c418bbffe54c9405990ed",
+          "cta_primary_variant": "button",
+          "cta_secondary_label": "Anstellgut pflegen",
+          "cta_secondary_link": "../resolveuid/97710161b908430293837533f933b4c6",
+          "cta_secondary_variant": "link",
+          "description": "Bewahre einen kleinen Rest als Anstellgut auf. Die nächste Fütterung reicht dann schon für einen ganzen Laib.",
+          "head_title": "",
+          "id": "zu-auffrischen",
+          "image": "../resolveuid/b0d27c29724a4281b74e6822330c91f1",
+          "imagePlacement": "right",
+          "theme": "grey",
+          "title": "Dein erstes Brot",
+          "type": "ploneBlock"
+        }
+      ]
+    }
+  },
+  "blocks_layout": {
+    "items": []
+  }
+}

@@ -1,0 +1,289 @@
+{
+  "@id": "/rezepte/laugenwecken",
+  "@type": "Page Node",
+  "UID": "1fcd048e7bf9446b9916a5a0d3650f1d",
+  "id": "laugenwecken",
+  "title": "Laugenwecken",
+  "description": "Kleine Weizenbrötchen mit Salz und einem milden Natronbad. Aus demselben Teig kannst du Brezeln schlingen.",
+  "language": "##DEFAULT##",
+  "review_state": "published",
+  "exclude_from_nav": false,
+  "layout": "aurora-blocks-view",
+  "subjects": [
+    "Brötchen"
+  ],
+  "image": {
+    "blob_path": "1fcd048e7bf9446b9916a5a0d3650f1d/image/laugenwecken.jpg",
+    "content-type": "image/jpeg",
+    "filename": "laugenwecken.jpg",
+    "height": 720,
+    "size": 243859,
+    "width": 1280
+  },
+  "image_caption": "Brezel und glänzende Laugenbrötchen auf einem Holzbrett",
+  "blocks": {
+    "main": {
+      "@type": "plate",
+      "value": [
+        {
+          "children": [
+            {
+              "text": "Laugenwecken"
+            }
+          ],
+          "type": "title"
+        },
+        {
+          "children": [
+            {
+              "text": "Kleine Weizenbrötchen mit Salz und einem milden Natronbad. Aus demselben Teig kannst du Brezeln schlingen."
+            }
+          ],
+          "type": "description"
+        },
+        {
+          "blockWidth": "layout",
+          "children": [
+            {
+              "children": [
+                {
+                  "@type": "image",
+                  "align": "center",
+                  "alt": "Brezel und glänzende Laugenbrötchen auf einem Holzbrett",
+                  "children": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "id": "motiv",
+                  "size": "l",
+                  "type": "ploneBlock",
+                  "url": "../resolveuid/1fcd048e7bf9446b9916a5a0d3650f1d"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Zutaten"
+                    }
+                  ],
+                  "type": "h2"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Für acht Wecken"
+                    }
+                  ],
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "100 g aktiver Sauerteig"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "450 g Weizenmehl Type 550"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "230 g Wasser"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "25 g Butter"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "10 g Salz"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "1 l Wasser für das Bad"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "40 g Speisenatron"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Grobes Salz"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                }
+              ],
+              "type": "column",
+              "width": "38%"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "40 Minuten Arbeit · etwa 8 Stunden insgesamt"
+                    }
+                  ],
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Einen festen Teig kneten"
+                    }
+                  ],
+                  "type": "h2"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Verknete Sauerteig, Mehl, 230 g Wasser, Butter und Salz zehn Minuten. Lass den Teig abgedeckt bei 24 °C vier bis sechs Stunden reifen, bis er um die Hälfte gewachsen ist."
+                    }
+                  ],
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Formen und kühlen"
+                    }
+                  ],
+                  "type": "h2"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Teile den Teig in acht Stücke und forme kleine längliche Brötchen. Lass sie abgedeckt etwa eine Stunde aufgehen, dann 20 Minuten offen im Kühlschrank absteifen."
+                    }
+                  ],
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Ins Natronbad tauchen"
+                    }
+                  ],
+                  "type": "h2"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Heize den Ofen auf 220 °C Ober- und Unterhitze vor. Koche einen Liter Wasser in einem großen Edelstahltopf auf. Ziehe ihn vom Herd und rühre das Speisenatron portionsweise ein. Vorsicht, es schäumt! Lass die Wecken einzeln 30 Sekunden im heißen Bad ziehen."
+                    }
+                  ],
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Salzen und backen"
+                    }
+                  ],
+                  "type": "h2"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Hebe sie mit einer Schaumkelle heraus, lass sie abtropfen und setze sie auf Backpapier. Schneide die Oberfläche ein, streue Salz auf und backe sie 18 bis 22 Minuten."
+                    }
+                  ],
+                  "type": "p"
+                }
+              ],
+              "type": "column",
+              "width": "62%"
+            }
+          ],
+          "type": "column_group"
+        },
+        {
+          "children": [
+            {
+              "text": "Aus der Backstube"
+            }
+          ],
+          "type": "h2"
+        },
+        {
+          "children": [
+            {
+              "text": "Das Bad mit Speisenatron färbt heller als die Brezellauge aus der Backstube. Nimm für dieses Rezept nur handelsübliches Speisenatron."
+            }
+          ],
+          "type": "p"
+        },
+        {
+          "@type": "promo",
+          "blockWidth": "layout",
+          "children": [
+            {
+              "text": ""
+            }
+          ],
+          "cta_primary_label": "Alle Rezepte",
+          "cta_primary_link": "../resolveuid/ef1c9ecd18944482a86c29f1035665ed",
+          "cta_primary_variant": "button",
+          "cta_secondary_label": "Anstellgut auffrischen",
+          "cta_secondary_link": "../resolveuid/559ab18a9d7c418bbffe54c9405990ed",
+          "cta_secondary_variant": "link",
+          "description": "Wenig Trieb im Glas? Frische dein Anstellgut vor dem nächsten Backtag noch einmal auf.",
+          "head_title": "",
+          "id": "zu-rezepte",
+          "theme": "accent",
+          "title": "Weiterbacken",
+          "type": "ploneBlock"
+        }
+      ]
+    }
+  },
+  "blocks_layout": {
+    "items": []
+  }
+}

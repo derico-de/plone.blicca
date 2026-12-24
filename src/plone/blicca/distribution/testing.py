@@ -18,12 +18,28 @@ DEFAULT_ADDONS = (
 
 class BliccaFixture(PloneDistributionFixture):
     PACKAGE_NAME = "plone.blicca.distribution"
-    SITES = (("blicca", {"site_id": PLONE_SITE_ID, "title": "Blicca", "setup_content": False}),)
+    SITES = (
+        (
+            "blicca",
+            {
+                "site_id": "bakery",
+                "title": "Test bakery",
+                "default_language": "de",
+                "setup_content": True,
+            },
+        ),
+        ("blicca", {"site_id": PLONE_SITE_ID, "title": "Blicca", "setup_content": False}),
+    )
     _distribution_products = (
         *PloneDistributionFixture._distribution_products,
         ("collective.volto.footer", {"loadZCML": True}),
         *((package, {"loadZCML": True}) for package in DEFAULT_ADDONS),
     )
+
+    def setUpDefaultContent(self, app):
+        # Match Zope's cache size so the import commit does not evict the new site manager.
+        app._p_jar.db().setCacheSize(5000)
+        super().setUpDefaultContent(app)
 
 
 INTEGRATION_TESTING = IntegrationTesting(bases=(BliccaFixture(),), name="Blicca:Integration")

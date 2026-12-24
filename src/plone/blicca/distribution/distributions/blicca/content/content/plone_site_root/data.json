@@ -1,0 +1,39 @@
+{
+  "@type": "Plone Site",
+  "@id": "/",
+  "id": "Plone",
+  "UID": "plone_site_root",
+  "footer": {
+    "blocks": {
+      "main": {
+        "@type": "plate",
+        "value": [
+          {
+            "blockWidth": "layout",
+            "children": [
+              {
+                "bold": true,
+                "text": "Krume · Sauerteigbäckerei"
+              }
+            ],
+            "theme": "accent",
+            "type": "p"
+          },
+          {
+            "blockWidth": "layout",
+            "children": [
+              {
+                "text": "Mittwoch bis Freitag 7–17 Uhr · Samstag 7–13 Uhr"
+              }
+            ],
+            "theme": "accent",
+            "type": "p"
+          }
+        ]
+      }
+    },
+    "blocks_layout": {
+      "items": []
+    }
+  }
+}

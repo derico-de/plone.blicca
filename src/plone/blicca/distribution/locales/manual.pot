@@ -1,0 +1,12 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=utf-8\n"
+"Domain: plone.blicca\n"
+
+#: ../distributions/blicca/schema.json
+msgid "Create Example Content"
+msgstr ""
+
+#: ../distributions/blicca/schema.json
+msgid "Add a German sourdough bakery site with recipes and baking guides."
+msgstr ""

@@ -1,0 +1,61 @@
+{
+  "__version__": "1.0.0",
+  "_blob_files_": [
+    "bf16bb5b33f541d08d3ca37b59851d11/image/sortiment.jpg",
+    "fe198db3b564451d9336de2e577ed1cd/image/backstube.jpg",
+    "b0d27c29724a4281b74e6822330c91f1/image/hausbrot.jpg",
+    "ee5d0cebd2e74981b9f0709f683bc5b4/image/vollkornbrot.jpg",
+    "41ca38e5dcdc49c7950684f772635393/image/sesambroetchen.jpg",
+    "1fcd048e7bf9446b9916a5a0d3650f1d/image/laugenwecken.jpg",
+    "40f44a74e3654ea5818b969b89e6395e/image/blaubeerkuchen.jpg",
+    "a6297b3629f24db58c8cb4e5d3adeb36/image/brombeertarte.jpg"
+  ],
+  "_data_files_": [
+    "plone_site_root/data.json",
+    "fe198db3b564451d9336de2e577ed1cd/data.json",
+    "ef1c9ecd18944482a86c29f1035665ed/data.json",
+    "40f44a74e3654ea5818b969b89e6395e/data.json",
+    "a6297b3629f24db58c8cb4e5d3adeb36/data.json",
+    "b0d27c29724a4281b74e6822330c91f1/data.json",
+    "1fcd048e7bf9446b9916a5a0d3650f1d/data.json",
+    "41ca38e5dcdc49c7950684f772635393/data.json",
+    "ee5d0cebd2e74981b9f0709f683bc5b4/data.json",
+    "d0a3e3e9d94b4ffeb9a8019d9ddad642/data.json",
+    "c15da84e176247d4a34df888dbbc172f/data.json",
+    "97710161b908430293837533f933b4c6/data.json",
+    "559ab18a9d7c418bbffe54c9405990ed/data.json",
+    "bf16bb5b33f541d08d3ca37b59851d11/data.json",
+    "db454e506cfe4d7bb7ce19914a6a4121/data.json",
+    "4564280f42fc4c98bd32a066a74138d3/data.json",
+    "0dc16446c3044fb4a4e886bfe254543a/data.json",
+    "ab2347dfd992419ab1a7957d4eb42efa/data.json"
+  ],
+  "default_page": {
+    "plone_site_root": {
+      "default_page": "willkommen",
+      "default_page_uuid": "ab2347dfd992419ab1a7957d4eb42efa"
+    }
+  },
+  "local_permissions": {},
+  "local_roles": {},
+  "ordering": {
+    "0dc16446c3044fb4a4e886bfe254543a": 2,
+    "1fcd048e7bf9446b9916a5a0d3650f1d": 3,
+    "40f44a74e3654ea5818b969b89e6395e": 4,
+    "41ca38e5dcdc49c7950684f772635393": 2,
+    "4564280f42fc4c98bd32a066a74138d3": 0,
+    "559ab18a9d7c418bbffe54c9405990ed": 0,
+    "97710161b908430293837533f933b4c6": 1,
+    "a6297b3629f24db58c8cb4e5d3adeb36": 5,
+    "ab2347dfd992419ab1a7957d4eb42efa": 41,
+    "b0d27c29724a4281b74e6822330c91f1": 0,
+    "bf16bb5b33f541d08d3ca37b59851d11": 42,
+    "c15da84e176247d4a34df888dbbc172f": 0,
+    "d0a3e3e9d94b4ffeb9a8019d9ddad642": 43,
+    "db454e506cfe4d7bb7ce19914a6a4121": 1,
+    "ee5d0cebd2e74981b9f0709f683bc5b4": 1,
+    "ef1c9ecd18944482a86c29f1035665ed": 44,
+    "fe198db3b564451d9336de2e577ed1cd": 45
+  },
+  "relations": []
+}

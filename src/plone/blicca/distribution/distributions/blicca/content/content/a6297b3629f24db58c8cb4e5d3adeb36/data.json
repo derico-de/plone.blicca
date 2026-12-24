@@ -1,0 +1,293 @@
+{
+  "@id": "/rezepte/brombeertarte",
+  "@type": "Page Node",
+  "UID": "a6297b3629f24db58c8cb4e5d3adeb36",
+  "id": "brombeertarte",
+  "title": "Brombeertarte",
+  "description": "Knuspriger Mürbeteig mit einem Löffel Sauerteig, kühle Quarkcreme und frische Brombeeren.",
+  "language": "##DEFAULT##",
+  "review_state": "published",
+  "exclude_from_nav": false,
+  "layout": "aurora-blocks-view",
+  "subjects": [
+    "Kuchen"
+  ],
+  "image": {
+    "blob_path": "a6297b3629f24db58c8cb4e5d3adeb36/image/brombeertarte.jpg",
+    "content-type": "image/jpeg",
+    "filename": "brombeertarte.jpg",
+    "height": 853,
+    "size": 163558,
+    "width": 1280
+  },
+  "image_caption": "Brombeeren auf einer Tarte mit heller Creme",
+  "blocks": {
+    "main": {
+      "@type": "plate",
+      "value": [
+        {
+          "children": [
+            {
+              "text": "Brombeertarte"
+            }
+          ],
+          "type": "title"
+        },
+        {
+          "children": [
+            {
+              "text": "Knuspriger Mürbeteig mit einem Löffel Sauerteig, kühle Quarkcreme und frische Brombeeren."
+            }
+          ],
+          "type": "description"
+        },
+        {
+          "blockWidth": "layout",
+          "children": [
+            {
+              "children": [
+                {
+                  "@type": "image",
+                  "align": "center",
+                  "alt": "Brombeeren auf einer Tarte mit heller Creme",
+                  "children": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "id": "motiv",
+                  "size": "l",
+                  "type": "ploneBlock",
+                  "url": "../resolveuid/a6297b3629f24db58c8cb4e5d3adeb36"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Zutaten"
+                    }
+                  ],
+                  "type": "h2"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Für eine Tarteform von 24 cm"
+                    }
+                  ],
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "50 g reifes Anstellgut"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "200 g Weizenmehl Type 405"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "110 g kalte Butter"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "50 g Zucker"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "1 Prise Salz"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "250 g Quark"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "150 g Mascarpone"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "35 g Puderzucker"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "1 EL Zitronensaft"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "300 g Brombeeren"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                }
+              ],
+              "type": "column",
+              "width": "38%"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "35 Minuten Arbeit · etwa 3 Stunden mit Kühlzeit"
+                    }
+                  ],
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Den Boden vorbereiten"
+                    }
+                  ],
+                  "type": "h2"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Verreibe Mehl, kalte Butterwürfel, Zucker und Salz zu Streuseln. Knete das Anstellgut kurz unter. Drücke den Teig flach und kühle ihn abgedeckt eine Stunde. Rolle ihn aus, kleide die Form bis zum Rand aus und stich den Boden mit einer Gabel ein."
+                    }
+                  ],
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Blindbacken"
+                    }
+                  ],
+                  "type": "h2"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Lege Backpapier auf den Teig und beschwere es mit getrockneten Hülsenfrüchten. Backe ihn im vorgeheizten Ofen bei 180 °C Ober- und Unterhitze 18 Minuten. Nimm Papier und Hülsenfrüchte heraus, backe weitere 10 bis 15 Minuten goldbraun und lass den Boden ganz abkühlen."
+                    }
+                  ],
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Mit Beeren belegen"
+                    }
+                  ],
+                  "type": "h2"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Rühre Quark, Mascarpone, Puderzucker und Zitronensaft glatt. Streiche die Creme auf den kalten Boden und verteile die gewaschenen, abgetrockneten Brombeeren darauf. Stelle die Tarte bis zum Servieren kalt."
+                    }
+                  ],
+                  "type": "p"
+                }
+              ],
+              "type": "column",
+              "width": "62%"
+            }
+          ],
+          "type": "column_group"
+        },
+        {
+          "children": [
+            {
+              "text": "Aus der Backstube"
+            }
+          ],
+          "type": "h2"
+        },
+        {
+          "children": [
+            {
+              "text": "Den Boden kannst du schon am Vortag backen. Erst kurz vor dem Essen gefüllt, bleibt er bis zum letzten Stück knusprig."
+            }
+          ],
+          "type": "p"
+        },
+        {
+          "@type": "promo",
+          "blockWidth": "layout",
+          "children": [
+            {
+              "text": ""
+            }
+          ],
+          "cta_primary_label": "Alle Rezepte",
+          "cta_primary_link": "../resolveuid/ef1c9ecd18944482a86c29f1035665ed",
+          "cta_primary_variant": "button",
+          "cta_secondary_label": "Sauerteig pflegen",
+          "cta_secondary_link": "../resolveuid/97710161b908430293837533f933b4c6",
+          "cta_secondary_variant": "link",
+          "description": "Mit dem Rest im Glas kannst du noch mehr backen. So bleibt dein Anstellgut bis dahin fit.",
+          "head_title": "",
+          "id": "zu-rezepte",
+          "theme": "accent",
+          "title": "Weiterbacken",
+          "type": "ploneBlock"
+        }
+      ]
+    }
+  },
+  "blocks_layout": {
+    "items": []
+  }
+}

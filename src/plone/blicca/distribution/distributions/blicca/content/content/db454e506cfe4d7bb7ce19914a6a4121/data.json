@@ -1,0 +1,81 @@
+{
+  "@id": "/sortiment/broetchen",
+  "@type": "Page Node",
+  "UID": "db454e506cfe4d7bb7ce19914a6a4121",
+  "id": "broetchen",
+  "title": "Brötchen",
+  "description": "Die ersten Bleche gibt es ab 7 Uhr. Samstags backen wir um 10 Uhr noch einmal nach.",
+  "language": "##DEFAULT##",
+  "review_state": "published",
+  "exclude_from_nav": false,
+  "layout": "aurora-blocks-view",
+  "subjects": [],
+  "blocks": {
+    "main": {
+      "@type": "plate",
+      "value": [
+        {
+          "children": [
+            {
+              "text": "Brötchen"
+            }
+          ],
+          "type": "title"
+        },
+        {
+          "children": [
+            {
+              "text": "Die ersten Bleche gibt es ab 7 Uhr. Samstags backen wir um 10 Uhr noch einmal nach."
+            }
+          ],
+          "type": "description"
+        },
+        {
+          "@type": "promo",
+          "blockWidth": "layout",
+          "children": [
+            {
+              "text": ""
+            }
+          ],
+          "copyPosition": "middle",
+          "cta_primary_label": "Zum Rezept",
+          "cta_primary_link": "../resolveuid/41ca38e5dcdc49c7950684f772635393",
+          "cta_primary_variant": "button",
+          "description": "Für das weiche Innere kneten wir etwas Butter in den Teig. Die Saat rösten wir erst beim Backen. An jedem Backtag ab 7 Uhr.",
+          "head_title": "",
+          "id": "zu-sesambroetchen",
+          "image": "../resolveuid/41ca38e5dcdc49c7950684f772635393",
+          "imagePlacement": "left",
+          "theme": "none",
+          "title": "Sesambrötchen",
+          "type": "ploneBlock"
+        },
+        {
+          "@type": "promo",
+          "blockWidth": "layout",
+          "children": [
+            {
+              "text": ""
+            }
+          ],
+          "copyPosition": "middle",
+          "cta_primary_label": "Zum Rezept",
+          "cta_primary_link": "../resolveuid/1fcd048e7bf9446b9916a5a0d3650f1d",
+          "cta_primary_variant": "button",
+          "description": "Ein kurzer Schnitt vor dem Backen lässt die helle Krume durch die braune Haut brechen. Am Samstag gibt es den Teig auch als Brezel.",
+          "head_title": "",
+          "id": "zu-laugenwecken",
+          "image": "../resolveuid/1fcd048e7bf9446b9916a5a0d3650f1d",
+          "imagePlacement": "right",
+          "theme": "grey",
+          "title": "Laugenwecken",
+          "type": "ploneBlock"
+        }
+      ]
+    }
+  },
+  "blocks_layout": {
+    "items": []
+  }
+}

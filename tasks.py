@@ -45,17 +45,17 @@ def create_instance(c, name="instance", port=8080):
 
 
 @task
-def create_site(c, site_id="Plone", instance="instance"):
-    """Create a new Plone Blicca site."""
+def create_site(c, site_id="Plone", instance="instance", demo=False):
+    """Create a Plone Blicca site, optionally with the German bakery demo."""
     from shlex import quote
     from tempfile import NamedTemporaryFile
 
     answers = {
         "site_id": site_id,
-        "title": "Plone Blicca",
-        "default_language": "en",
-        "portal_timezone": "UTC",
-        "setup_content": False,
+        "title": "Bäckerei Krume" if demo else "Plone Blicca",
+        "default_language": "de" if demo else "en",
+        "portal_timezone": "Europe/Berlin" if demo else "UTC",
+        "setup_content": demo,
     }
     with NamedTemporaryFile(mode="w", suffix=".py") as script:
         script.write("from plone.distribution.api import site\n")
