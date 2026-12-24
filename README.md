@@ -7,13 +7,12 @@ Installing the package does not change existing sites.
 
 ## What a new site includes
 
-The distribution uses Plone’s standard content types, layout and Barceloneta
-theme. It applies `plone.blicca.auroraeditor:page_node`, which also installs
-the editor’s default profile. In the Add menu, **Page** creates a `Page Node`
-with Aurora blocks and room for child pages. **Classic Page** (`Document`)
-is not globally addable by default. Existing documents remain editable.
-To offer Classic Page in the Add menu, enable **Globally addable** for it
-under **Site Setup → Content Settings**.
+Choose **Add → Page** to create a `Page Node`. You can edit it with Aurora
+blocks and add child pages directly inside it.
+
+The distribution uses Plone’s standard layout and Barceloneta theme. It
+applies `plone.blicca.auroraeditor:page_node`, which also installs the
+editor’s default profile.
 
 These add-ons are installed on every new Blicca site, without example content:
 
