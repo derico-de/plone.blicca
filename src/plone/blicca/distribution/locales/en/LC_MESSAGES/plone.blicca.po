@@ -19,5 +19,5 @@ msgid "Create a site with the Aurora editor, nestable pages, blocks and forms."
 msgstr ""
 
 #: ../configure.zcml:17
-msgid "Plone Blicca"
+msgid "Plone Blicca with Blocks"
 msgstr ""

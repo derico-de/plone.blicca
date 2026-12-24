@@ -1,7 +1,7 @@
 # Plone Blicca
 
 `plone.blicca` is a [Plone](https://plone.org) distribution for Blicca
-(formerly Classic UI). It adds **Plone Blicca** to the site creation screen.
+(formerly Classic UI). It adds **Plone Blicca with Blocks** to the site creation screen.
 Choose it to create a site with the Aurora editor and nestable pages.
 Installing the package does not change existing sites.
 
@@ -45,7 +45,7 @@ uv run addzopeuser -c var/instance/etc/zope.conf admin '<choose-a-password>'
 uv run invoke start
 ```
 
-Open the Zope root on port 8080, sign in and choose **Plone Blicca**.
+Open the Zope root on port 8080, sign in and choose **Plone Blicca with Blocks**.
 Alternatively, while the instance is stopped, run `uv run invoke create-site`
 to create a site with ID `Plone`. The `plone.distribution` API name is
 `blicca`. If you use `ALLOWED_DISTRIBUTIONS`, include `blicca` in the list.

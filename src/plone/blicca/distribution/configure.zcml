@@ -10,7 +10,7 @@
 
   <plone:distribution
       name="blicca"
-      title="Plone Blicca"
+      title="Plone Blicca with Blocks"
       description="Create a site with the Aurora editor, nestable pages, blocks and forms."
       headless="false"
       post_handler=".handler.post_handler"
