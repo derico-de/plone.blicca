@@ -38,13 +38,11 @@
       },
       "setup_content": {
         "type": "boolean",
+        "title": "Create Example Content",
+        "description": "Add a German sourdough bakery site with recipes and baking guides.",
         "default": false
       }
     }
   },
-  "uischema": {
-    "setup_content": {
-      "ui:widget": "hidden"
-    }
-  }
+  "uischema": {}
 }

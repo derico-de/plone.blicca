@@ -1,0 +1,253 @@
+{
+  "@id": "/rezepte/vollkornbrot",
+  "@type": "Page Node",
+  "UID": "ee5d0cebd2e74981b9f0709f683bc5b4",
+  "id": "vollkornbrot",
+  "title": "Vollkornbrot",
+  "description": "Weizen und Roggen aus dem ganzen Korn. Der Teig reift direkt in der Kastenform.",
+  "language": "##DEFAULT##",
+  "review_state": "published",
+  "exclude_from_nav": false,
+  "layout": "aurora-blocks-view",
+  "subjects": [
+    "Brot"
+  ],
+  "image": {
+    "blob_path": "ee5d0cebd2e74981b9f0709f683bc5b4/image/vollkornbrot.jpg",
+    "content-type": "image/jpeg",
+    "filename": "vollkornbrot.jpg",
+    "height": 1000,
+    "size": 254698,
+    "width": 1152
+  },
+  "image_caption": "Scheiben eines dunklen Vollkornbrots auf weißem Grund",
+  "blocks": {
+    "main": {
+      "@type": "plate",
+      "value": [
+        {
+          "children": [
+            {
+              "text": "Vollkornbrot"
+            }
+          ],
+          "type": "title"
+        },
+        {
+          "children": [
+            {
+              "text": "Weizen und Roggen aus dem ganzen Korn. Der Teig reift direkt in der Kastenform."
+            }
+          ],
+          "type": "description"
+        },
+        {
+          "blockWidth": "layout",
+          "children": [
+            {
+              "children": [
+                {
+                  "@type": "image",
+                  "align": "center",
+                  "alt": "Scheiben eines dunklen Vollkornbrots auf weißem Grund",
+                  "children": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "id": "motiv",
+                  "size": "l",
+                  "type": "ploneBlock",
+                  "url": "../resolveuid/ee5d0cebd2e74981b9f0709f683bc5b4"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Zutaten"
+                    }
+                  ],
+                  "type": "h2"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Für eine Kastenform von 25 cm"
+                    }
+                  ],
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "200 g aktiver Roggensauerteig"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "300 g Weizenvollkornmehl"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "200 g Roggenvollkornmehl"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "415 g lauwarmes Wasser"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "12 g Salz"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Öl für die Form"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                }
+              ],
+              "type": "column",
+              "width": "38%"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "20 Minuten Arbeit · etwa 7 Stunden plus Abkühlen"
+                    }
+                  ],
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Den Teig mischen"
+                    }
+                  ],
+                  "type": "h2"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Rühre den Sauerteig ins Wasser. Gib Mehl und Salz dazu und vermische alles fünf Minuten mit einem kräftigen Löffel. Lass den klebrigen Teig zugedeckt 45 Minuten quellen."
+                    }
+                  ],
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "In der Form gehen lassen"
+                    }
+                  ],
+                  "type": "h2"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Fette die Form, fülle den Teig ein und streiche ihn mit nassen Händen glatt. Lass ihn abgedeckt bei 24 °C etwa drei bis fünf Stunden gehen. Er sollte um gut die Hälfte wachsen und kleine Löcher zeigen."
+                    }
+                  ],
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Kräftig ausbacken"
+                    }
+                  ],
+                  "type": "h2"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Heize den Ofen auf 240 °C Ober- und Unterhitze vor. Backe das Brot 15 Minuten, stelle auf 200 °C zurück und backe weitere 50 Minuten. Löse es aus der Form und lass es auf einem Gitter auskühlen."
+                    }
+                  ],
+                  "type": "p"
+                }
+              ],
+              "type": "column",
+              "width": "62%"
+            }
+          ],
+          "type": "column_group"
+        },
+        {
+          "children": [
+            {
+              "text": "Aus der Backstube"
+            }
+          ],
+          "type": "h2"
+        },
+        {
+          "children": [
+            {
+              "text": "Wickle das kalte Brot in ein sauberes Tuch und schneide es erst am nächsten Morgen an. Dann lassen sich auch dünne Scheiben schneiden."
+            }
+          ],
+          "type": "p"
+        },
+        {
+          "@type": "promo",
+          "blockWidth": "layout",
+          "children": [
+            {
+              "text": ""
+            }
+          ],
+          "cta_primary_label": "Alle Rezepte",
+          "cta_primary_link": "../resolveuid/ef1c9ecd18944482a86c29f1035665ed",
+          "cta_primary_variant": "button",
+          "cta_secondary_label": "Anstellgut auffrischen",
+          "cta_secondary_link": "../resolveuid/559ab18a9d7c418bbffe54c9405990ed",
+          "cta_secondary_variant": "link",
+          "description": "Wenig Trieb im Glas? Frische dein Anstellgut vor dem nächsten Backtag noch einmal auf.",
+          "head_title": "",
+          "id": "zu-rezepte",
+          "theme": "accent",
+          "title": "Weiterbacken",
+          "type": "ploneBlock"
+        }
+      ]
+    }
+  },
+  "blocks_layout": {
+    "items": []
+  }
+}

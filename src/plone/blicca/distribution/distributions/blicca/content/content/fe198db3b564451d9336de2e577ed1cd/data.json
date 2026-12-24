@@ -1,0 +1,152 @@
+{
+  "@id": "/backstube",
+  "@type": "Page Node",
+  "UID": "fe198db3b564451d9336de2e577ed1cd",
+  "id": "backstube",
+  "title": "Backstube",
+  "description": "Wenn wir den Laden aufschließen, hat unser Hausbrot schon eine Nacht im Gärkorb verbracht.",
+  "language": "##DEFAULT##",
+  "review_state": "published",
+  "exclude_from_nav": false,
+  "layout": "aurora-blocks-view",
+  "subjects": [],
+  "image": {
+    "blob_path": "fe198db3b564451d9336de2e577ed1cd/image/backstube.jpg",
+    "content-type": "image/jpeg",
+    "filename": "backstube.jpg",
+    "height": 1000,
+    "size": 240486,
+    "width": 1152
+  },
+  "image_caption": "Ein Bäcker holt frische Brote aus dem Etagenofen.",
+  "blocks": {
+    "main": {
+      "@type": "plate",
+      "value": [
+        {
+          "children": [
+            {
+              "text": "Backstube"
+            }
+          ],
+          "type": "title"
+        },
+        {
+          "children": [
+            {
+              "text": "Wenn wir den Laden aufschließen, hat unser Hausbrot schon eine Nacht im Gärkorb verbracht."
+            }
+          ],
+          "type": "description"
+        },
+        {
+          "blockWidth": "layout",
+          "children": [
+            {
+              "children": [
+                {
+                  "@type": "image",
+                  "align": "center",
+                  "alt": "Ein Bäcker holt frische Brote aus dem Etagenofen.",
+                  "children": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "id": "motiv",
+                  "size": "l",
+                  "type": "ploneBlock",
+                  "url": "../resolveuid/fe198db3b564451d9336de2e577ed1cd"
+                }
+              ],
+              "type": "column",
+              "width": "46%"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Am Vortag, 8 Uhr"
+                    }
+                  ],
+                  "type": "h2"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Wir frischen den Sauerteig auf und markieren den Stand am Glas. Erst wenn er sich verdoppelt hat und oben noch leicht gewölbt ist, kommt er in den Hauptteig."
+                    }
+                  ],
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "14 Uhr, Hände in den Teig"
+                    }
+                  ],
+                  "type": "h2"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Jede Mehllieferung nimmt anders Wasser auf. Wir halten beim Mischen einen Schluck zurück. Lässt sich der Teig beim Falten dünn ausziehen, ohne zu reißen, stimmt die Spannung."
+                    }
+                  ],
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Über Nacht, 5 °C"
+                    }
+                  ],
+                  "type": "h2"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Die geformten Laibe ruhen in bemehlten Körben. Die Kälte bremst die Gärung. So hat der Teig Zeit, sein mildes, leicht fruchtiges Aroma zu entwickeln."
+                    }
+                  ],
+                  "type": "p"
+                }
+              ],
+              "type": "column",
+              "width": "54%"
+            }
+          ],
+          "type": "column_group"
+        },
+        {
+          "@type": "promo",
+          "blockWidth": "layout",
+          "children": [
+            {
+              "text": ""
+            }
+          ],
+          "copyPosition": "middle",
+          "cta_primary_label": "Zum Backplan",
+          "cta_primary_link": "../resolveuid/bf16bb5b33f541d08d3ca37b59851d11",
+          "cta_primary_variant": "button",
+          "cta_secondary_label": "Rezepte für zu Hause",
+          "cta_secondary_link": "../resolveuid/ef1c9ecd18944482a86c29f1035665ed",
+          "cta_secondary_variant": "link",
+          "description": "Mittwoch bis Freitag von 7 bis 17 Uhr und Samstag von 7 bis 13 Uhr. Montags und dienstags bleibt der Laden zu. Bring am Samstag gern ein Glas für Anstellgut mit.",
+          "head_title": "",
+          "id": "zu-sortiment",
+          "image": "../resolveuid/bf16bb5b33f541d08d3ca37b59851d11",
+          "imagePlacement": "right",
+          "theme": "grey",
+          "title": "Ab 7 Uhr am Backfenster",
+          "type": "ploneBlock"
+        }
+      ]
+    }
+  },
+  "blocks_layout": {
+    "items": []
+  }
+}

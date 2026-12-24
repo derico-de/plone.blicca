@@ -1,0 +1,259 @@
+{
+  "@id": "/rezepte/hausbrot",
+  "@type": "Page Node",
+  "UID": "b0d27c29724a4281b74e6822330c91f1",
+  "id": "hausbrot",
+  "title": "Hausbrot",
+  "description": "Ein runder Weizenlaib mit etwas Roggen, kräftig ausgebacken. Für dein erstes Brot im Topf.",
+  "language": "##DEFAULT##",
+  "review_state": "published",
+  "exclude_from_nav": false,
+  "layout": "aurora-blocks-view",
+  "subjects": [
+    "Brot"
+  ],
+  "image": {
+    "blob_path": "b0d27c29724a4281b74e6822330c91f1/image/hausbrot.jpg",
+    "content-type": "image/jpeg",
+    "filename": "hausbrot.jpg",
+    "height": 1000,
+    "size": 303085,
+    "width": 1152
+  },
+  "image_caption": "Runder, bemehlter Sauerteiglaib mit tief aufgerissener Kruste",
+  "blocks": {
+    "main": {
+      "@type": "plate",
+      "value": [
+        {
+          "children": [
+            {
+              "text": "Hausbrot"
+            }
+          ],
+          "type": "title"
+        },
+        {
+          "children": [
+            {
+              "text": "Ein runder Weizenlaib mit etwas Roggen, kräftig ausgebacken. Für dein erstes Brot im Topf."
+            }
+          ],
+          "type": "description"
+        },
+        {
+          "blockWidth": "layout",
+          "children": [
+            {
+              "children": [
+                {
+                  "@type": "image",
+                  "align": "center",
+                  "alt": "Runder, bemehlter Sauerteiglaib mit tief aufgerissener Kruste",
+                  "children": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "id": "motiv",
+                  "size": "l",
+                  "type": "ploneBlock",
+                  "url": "../resolveuid/b0d27c29724a4281b74e6822330c91f1"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Zutaten"
+                    }
+                  ],
+                  "type": "h2"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Für einen Laib"
+                    }
+                  ],
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "100 g aktiver Sauerteig"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "450 g Weizenmehl Type 550"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "50 g Roggenmehl Type 1150"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "330 g Wasser"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "11 g Salz"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                }
+              ],
+              "type": "column",
+              "width": "38%"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "35 Minuten Arbeit · rund 24 Stunden mit Gare und Backen"
+                    }
+                  ],
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Am Nachmittag mischen"
+                    }
+                  ],
+                  "type": "h2"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Verrühre den Sauerteig mit 310 g Wasser. Gib beide Mehle dazu und mische, bis kein trockenes Mehl mehr zu sehen ist. Lass den Teig 30 Minuten abgedeckt stehen. Knete das Salz mit den restlichen 20 g Wasser ein."
+                    }
+                  ],
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Dehnen und falten"
+                    }
+                  ],
+                  "type": "h2"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Lass den Teig bei 23 °C etwa vier bis fünf Stunden gehen. Ziehe ihn in den ersten zwei Stunden alle 30 Minuten mit feuchten Händen an vier Seiten hoch und falte ihn zur Mitte. Er soll etwa um die Hälfte wachsen."
+                    }
+                  ],
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Über Nacht reifen lassen"
+                    }
+                  ],
+                  "type": "h2"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Ziehe den Teig auf der Arbeitsfläche rund. Lege ihn mit der Naht nach oben in ein gut bemehltes Gärkörbchen und decke ihn ab. Stelle ihn 12 bis 16 Stunden bei 4 bis 5 °C kalt."
+                    }
+                  ],
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Im Topf backen"
+                    }
+                  ],
+                  "type": "h2"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Heize einen ofenfesten Gusseisentopf mit Deckel 45 Minuten bei 250 °C Ober- und Unterhitze vor. Stürze den Teig auf Backpapier, schneide ihn ein und hebe ihn vorsichtig in den Topf. Backe ihn 20 Minuten mit Deckel, dann bei 220 °C weitere 25 Minuten offen."
+                    }
+                  ],
+                  "type": "p"
+                }
+              ],
+              "type": "column",
+              "width": "62%"
+            }
+          ],
+          "type": "column_group"
+        },
+        {
+          "children": [
+            {
+              "text": "Aus der Backstube"
+            }
+          ],
+          "type": "h2"
+        },
+        {
+          "children": [
+            {
+              "text": "Lass den Laib auf einem Gitter mindestens eine Stunde auskühlen. Schneidest du ihn heiß an, verklebt die noch feuchte Krume am Messer."
+            }
+          ],
+          "type": "p"
+        },
+        {
+          "@type": "promo",
+          "blockWidth": "layout",
+          "children": [
+            {
+              "text": ""
+            }
+          ],
+          "cta_primary_label": "Alle Rezepte",
+          "cta_primary_link": "../resolveuid/ef1c9ecd18944482a86c29f1035665ed",
+          "cta_primary_variant": "button",
+          "cta_secondary_label": "Anstellgut auffrischen",
+          "cta_secondary_link": "../resolveuid/559ab18a9d7c418bbffe54c9405990ed",
+          "cta_secondary_variant": "link",
+          "description": "Wenig Trieb im Glas? Frische dein Anstellgut vor dem nächsten Backtag noch einmal auf.",
+          "head_title": "",
+          "id": "zu-rezepte",
+          "theme": "accent",
+          "title": "Weiterbacken",
+          "type": "ploneBlock"
+        }
+      ]
+    }
+  },
+  "blocks_layout": {
+    "items": []
+  }
+}

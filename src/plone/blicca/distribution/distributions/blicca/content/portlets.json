@@ -1,0 +1,46 @@
+[
+  {
+    "@id": "/sortiment",
+    "UID": "bf16bb5b33f541d08d3ca37b59851d11",
+    "blocked_status": [
+      {
+        "category": "context",
+        "manager": "plone.leftcolumn",
+        "status": "block"
+      }
+    ]
+  },
+  {
+    "@id": "/sauerteig",
+    "UID": "d0a3e3e9d94b4ffeb9a8019d9ddad642",
+    "blocked_status": [
+      {
+        "category": "context",
+        "manager": "plone.leftcolumn",
+        "status": "block"
+      }
+    ]
+  },
+  {
+    "@id": "/rezepte",
+    "UID": "ef1c9ecd18944482a86c29f1035665ed",
+    "blocked_status": [
+      {
+        "category": "context",
+        "manager": "plone.leftcolumn",
+        "status": "block"
+      }
+    ]
+  },
+  {
+    "@id": "/backstube",
+    "UID": "fe198db3b564451d9336de2e577ed1cd",
+    "blocked_status": [
+      {
+        "category": "context",
+        "manager": "plone.leftcolumn",
+        "status": "block"
+      }
+    ]
+  }
+]

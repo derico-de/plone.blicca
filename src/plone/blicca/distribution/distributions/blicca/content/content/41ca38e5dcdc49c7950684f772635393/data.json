@@ -1,0 +1,273 @@
+{
+  "@id": "/rezepte/sesambroetchen",
+  "@type": "Page Node",
+  "UID": "41ca38e5dcdc49c7950684f772635393",
+  "id": "sesambroetchen",
+  "title": "Sesambrötchen",
+  "description": "Weiche Brötchen mit einer goldenen Kuppel aus geröstetem Sesam. Zum Frühstück oder als Burgerbrötchen.",
+  "language": "##DEFAULT##",
+  "review_state": "published",
+  "exclude_from_nav": false,
+  "layout": "aurora-blocks-view",
+  "subjects": [
+    "Brötchen"
+  ],
+  "image": {
+    "blob_path": "41ca38e5dcdc49c7950684f772635393/image/sesambroetchen.jpg",
+    "content-type": "image/jpeg",
+    "filename": "sesambroetchen.jpg",
+    "height": 1000,
+    "size": 155760,
+    "width": 1152
+  },
+  "image_caption": "Goldbraune Sesambrötchen auf einem Kuchengitter",
+  "blocks": {
+    "main": {
+      "@type": "plate",
+      "value": [
+        {
+          "children": [
+            {
+              "text": "Sesambrötchen"
+            }
+          ],
+          "type": "title"
+        },
+        {
+          "children": [
+            {
+              "text": "Weiche Brötchen mit einer goldenen Kuppel aus geröstetem Sesam. Zum Frühstück oder als Burgerbrötchen."
+            }
+          ],
+          "type": "description"
+        },
+        {
+          "blockWidth": "layout",
+          "children": [
+            {
+              "children": [
+                {
+                  "@type": "image",
+                  "align": "center",
+                  "alt": "Goldbraune Sesambrötchen auf einem Kuchengitter",
+                  "children": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "id": "motiv",
+                  "size": "l",
+                  "type": "ploneBlock",
+                  "url": "../resolveuid/41ca38e5dcdc49c7950684f772635393"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Zutaten"
+                    }
+                  ],
+                  "type": "h2"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Für acht Brötchen"
+                    }
+                  ],
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "100 g aktiver Sauerteig"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "450 g Weizenmehl Type 550"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "250 g Milch"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "35 g weiche Butter"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "15 g Honig"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "10 g Salz"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "2 EL Milch zum Bestreichen"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "3 EL Sesam"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                }
+              ],
+              "type": "column",
+              "width": "38%"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "30 Minuten Arbeit · eine Nacht im Kühlschrank"
+                    }
+                  ],
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Am Vorabend kneten"
+                    }
+                  ],
+                  "type": "h2"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Vermische Sauerteig, Milch, Honig, Mehl und Salz. Knete fünf Minuten, gib die Butter in kleinen Stücken dazu und knete weitere fünf Minuten. Lass den Teig zwei bis drei Stunden bei 23 °C anspringen, bis er sichtbar wächst."
+                    }
+                  ],
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Acht Kugeln formen"
+                    }
+                  ],
+                  "type": "h2"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Teile den Teig in acht Stücke. Ziehe die Ränder zur Mitte, drehe die Kugeln um und rolle sie mit hohler Hand rund. Setze sie mit Abstand auf ein Blech und stelle es abgedeckt für 10 bis 12 Stunden bei 4 °C kalt."
+                    }
+                  ],
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Am Morgen backen"
+                    }
+                  ],
+                  "type": "h2"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Lass die Brötchen bei Raumtemperatur ein bis zwei Stunden aufgehen, bis sie sich fast verdoppelt haben. Bestreiche sie mit Milch, streue Sesam darauf und backe sie bei 210 °C Ober- und Unterhitze im vorgeheizten Ofen 18 bis 22 Minuten."
+                    }
+                  ],
+                  "type": "p"
+                }
+              ],
+              "type": "column",
+              "width": "62%"
+            }
+          ],
+          "type": "column_group"
+        },
+        {
+          "children": [
+            {
+              "text": "Aus der Backstube"
+            }
+          ],
+          "type": "h2"
+        },
+        {
+          "children": [
+            {
+              "text": "Für flachere Burgerbrötchen drückst du die geformten Kugeln vor der kalten Gare mit der Handfläche etwas breit."
+            }
+          ],
+          "type": "p"
+        },
+        {
+          "@type": "promo",
+          "blockWidth": "layout",
+          "children": [
+            {
+              "text": ""
+            }
+          ],
+          "cta_primary_label": "Alle Rezepte",
+          "cta_primary_link": "../resolveuid/ef1c9ecd18944482a86c29f1035665ed",
+          "cta_primary_variant": "button",
+          "cta_secondary_label": "Anstellgut auffrischen",
+          "cta_secondary_link": "../resolveuid/559ab18a9d7c418bbffe54c9405990ed",
+          "cta_secondary_variant": "link",
+          "description": "Wenig Trieb im Glas? Frische dein Anstellgut vor dem nächsten Backtag noch einmal auf.",
+          "head_title": "",
+          "id": "zu-rezepte",
+          "theme": "accent",
+          "title": "Weiterbacken",
+          "type": "ploneBlock"
+        }
+      ]
+    }
+  },
+  "blocks_layout": {
+    "items": []
+  }
+}

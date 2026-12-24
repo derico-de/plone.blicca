@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: plone.blicca\n"
-"POT-Creation-Date: 2026-12-24 15:54+0000\n"
+"POT-Creation-Date: 2026-12-24 20:42+0000\n"
 "PO-Revision-Date: 2026-12-24\n"
 "Last-Translator: Maik Derstappen <md@derico.de>\n"
 "Language-Team: Plone <dev@plone.org>\n"
@@ -13,6 +13,14 @@ msgstr ""
 "Language-Name: English\n"
 "Preferred-Encodings: utf-8 latin1\n"
 "Domain: plone.blicca\n"
+
+#: ../distributions/blicca/schema.json
+msgid "Add a German sourdough bakery site with recipes and baking guides."
+msgstr ""
+
+#: ../distributions/blicca/schema.json
+msgid "Create Example Content"
+msgstr ""
 
 #: ../configure.zcml:17
 msgid "Create a site with the Aurora editor, nestable pages, blocks and forms."

@@ -1,0 +1,283 @@
+{
+  "@id": "/rezepte/blaubeerkuchen",
+  "@type": "Page Node",
+  "UID": "40f44a74e3654ea5818b969b89e6395e",
+  "id": "blaubeerkuchen",
+  "title": "Blaubeerkuchen",
+  "description": "Ein lockerer Zitronenkuchen mit Blaubeeren und hellem Guss. Hier darf das Anstellgut direkt aus dem Kühlschrank kommen.",
+  "language": "##DEFAULT##",
+  "review_state": "published",
+  "exclude_from_nav": false,
+  "layout": "aurora-blocks-view",
+  "subjects": [
+    "Kuchen"
+  ],
+  "image": {
+    "blob_path": "40f44a74e3654ea5818b969b89e6395e/image/blaubeerkuchen.jpg",
+    "content-type": "image/jpeg",
+    "filename": "blaubeerkuchen.jpg",
+    "height": 667,
+    "size": 111459,
+    "width": 1280
+  },
+  "image_caption": "Zitronenkuchen mit weißem Guss und frischen Blaubeeren",
+  "blocks": {
+    "main": {
+      "@type": "plate",
+      "value": [
+        {
+          "children": [
+            {
+              "text": "Blaubeerkuchen"
+            }
+          ],
+          "type": "title"
+        },
+        {
+          "children": [
+            {
+              "text": "Ein lockerer Zitronenkuchen mit Blaubeeren und hellem Guss. Hier darf das Anstellgut direkt aus dem Kühlschrank kommen."
+            }
+          ],
+          "type": "description"
+        },
+        {
+          "blockWidth": "layout",
+          "children": [
+            {
+              "children": [
+                {
+                  "@type": "image",
+                  "align": "center",
+                  "alt": "Zitronenkuchen mit weißem Guss und frischen Blaubeeren",
+                  "children": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "id": "motiv",
+                  "size": "l",
+                  "type": "ploneBlock",
+                  "url": "../resolveuid/40f44a74e3654ea5818b969b89e6395e"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Zutaten"
+                    }
+                  ],
+                  "type": "h2"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Für eine quadratische Form von 22 cm"
+                    }
+                  ],
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "100 g reifes Anstellgut"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "180 g Weizenmehl Type 405"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "8 g Backpulver"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "130 g weiche Butter"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "120 g Zucker"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "2 Eier"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "1 Bio-Zitrone"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "150 g Blaubeeren"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "80 g Puderzucker"
+                    }
+                  ],
+                  "indent": 1,
+                  "listStyleType": "disc",
+                  "type": "p"
+                }
+              ],
+              "type": "column",
+              "width": "38%"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "20 Minuten Arbeit · 35 Minuten im Ofen"
+                    }
+                  ],
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Zitronenteig rühren"
+                    }
+                  ],
+                  "type": "h2"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Heize den Ofen auf 180 °C Ober- und Unterhitze vor. Lege die Form mit Backpapier aus. Reibe die Zitronenschale fein ab und presse die Frucht aus. Schlage Butter, Zucker und Abrieb cremig. Rühre die Eier nacheinander unter, dann das Anstellgut und einen Esslöffel Saft."
+                    }
+                  ],
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Die Beeren verteilen"
+                    }
+                  ],
+                  "type": "h2"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Mische Mehl und Backpulver und hebe beides kurz unter. Streiche den Teig in die Form und verteile 100 g Beeren darauf. Backe den Kuchen 30 bis 35 Minuten. Am Holzstäbchen sollte kein roher Teig mehr kleben."
+                    }
+                  ],
+                  "type": "p"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Glasieren"
+                    }
+                  ],
+                  "type": "h2"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Rühre den Puderzucker mit ein bis zwei Esslöffeln Zitronensaft dickflüssig an. Gib den Guss auf den lauwarmen Kuchen und setze die übrigen Beeren darauf."
+                    }
+                  ],
+                  "type": "p"
+                }
+              ],
+              "type": "column",
+              "width": "62%"
+            }
+          ],
+          "type": "column_group"
+        },
+        {
+          "children": [
+            {
+              "text": "Aus der Backstube"
+            }
+          ],
+          "type": "h2"
+        },
+        {
+          "children": [
+            {
+              "text": "Das Backpulver sorgt hier für den Trieb. Verwende nur einwandfreies Anstellgut einer etablierten Kultur, keine Reste aus den ersten Tagen des Ansetzens."
+            }
+          ],
+          "type": "p"
+        },
+        {
+          "@type": "promo",
+          "blockWidth": "layout",
+          "children": [
+            {
+              "text": ""
+            }
+          ],
+          "cta_primary_label": "Alle Rezepte",
+          "cta_primary_link": "../resolveuid/ef1c9ecd18944482a86c29f1035665ed",
+          "cta_primary_variant": "button",
+          "cta_secondary_label": "Sauerteig pflegen",
+          "cta_secondary_link": "../resolveuid/97710161b908430293837533f933b4c6",
+          "cta_secondary_variant": "link",
+          "description": "Mit dem Rest im Glas kannst du noch mehr backen. So bleibt dein Anstellgut bis dahin fit.",
+          "head_title": "",
+          "id": "zu-rezepte",
+          "theme": "accent",
+          "title": "Weiterbacken",
+          "type": "ploneBlock"
+        }
+      ]
+    }
+  },
+  "blocks_layout": {
+    "items": []
+  }
+}

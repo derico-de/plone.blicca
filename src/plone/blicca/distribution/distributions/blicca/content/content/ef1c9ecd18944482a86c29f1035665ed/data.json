@@ -1,0 +1,66 @@
+{
+  "@id": "/rezepte",
+  "@type": "Page Node",
+  "UID": "ef1c9ecd18944482a86c29f1035665ed",
+  "id": "rezepte",
+  "title": "Rezepte",
+  "description": "Was möchtest du backen? Wähle eine Gebäckart oder suche nach einer Zutat wie Roggen, Sesam oder Zitrone.",
+  "language": "##DEFAULT##",
+  "review_state": "published",
+  "exclude_from_nav": false,
+  "layout": "aurora-blocks-view",
+  "subjects": [],
+  "blocks": {
+    "main": {
+      "@type": "plate",
+      "value": [
+        {
+          "children": [
+            {
+              "text": "Rezepte"
+            }
+          ],
+          "type": "title"
+        },
+        {
+          "children": [
+            {
+              "text": "Was möchtest du backen? Wähle eine Gebäckart oder suche nach einer Zutat wie Roggen, Sesam oder Zitrone."
+            }
+          ],
+          "type": "description"
+        },
+        {
+          "@type": "listing",
+          "batchSize": 6,
+          "blockWidth": "layout",
+          "children": [
+            {
+              "text": ""
+            }
+          ],
+          "filters": [
+            {
+              "field": "SearchableText",
+              "title": "Rezept oder Zutat"
+            },
+            {
+              "field": "Subject",
+              "title": "Gebäckart"
+            }
+          ],
+          "id": "rezeptsuche",
+          "querystring": {
+            "query": [],
+            "sort_on": "getObjPositionInParent"
+          },
+          "type": "ploneBlock",
+          "variation": "grid"
+        }
+      ]
+    }
+  },
+  "blocks_layout": {
+    "items": []
+  }
+}

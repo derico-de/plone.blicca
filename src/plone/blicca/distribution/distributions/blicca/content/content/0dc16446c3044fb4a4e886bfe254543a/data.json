@@ -1,0 +1,81 @@
+{
+  "@id": "/sortiment/kuchen",
+  "@type": "Page Node",
+  "UID": "0dc16446c3044fb4a4e886bfe254543a",
+  "id": "kuchen",
+  "title": "Kuchen",
+  "description": "Ab 11 Uhr schneiden wir den ersten Kuchen an. Was auf die Tarte kommt, entscheidet die Ernte.",
+  "language": "##DEFAULT##",
+  "review_state": "published",
+  "exclude_from_nav": false,
+  "layout": "aurora-blocks-view",
+  "subjects": [],
+  "blocks": {
+    "main": {
+      "@type": "plate",
+      "value": [
+        {
+          "children": [
+            {
+              "text": "Kuchen"
+            }
+          ],
+          "type": "title"
+        },
+        {
+          "children": [
+            {
+              "text": "Ab 11 Uhr schneiden wir den ersten Kuchen an. Was auf die Tarte kommt, entscheidet die Ernte."
+            }
+          ],
+          "type": "description"
+        },
+        {
+          "@type": "promo",
+          "blockWidth": "layout",
+          "children": [
+            {
+              "text": ""
+            }
+          ],
+          "copyPosition": "middle",
+          "cta_primary_label": "Zum Rezept",
+          "cta_primary_link": "../resolveuid/40f44a74e3654ea5818b969b89e6395e",
+          "cta_primary_variant": "button",
+          "description": "Der Zitronenguss zieht in den noch warmen Kuchen. Wenn die ersten Blaubeeren reif sind, legen wir eine Handvoll auf jedes Blech.",
+          "head_title": "",
+          "id": "zu-blaubeerkuchen",
+          "image": "../resolveuid/40f44a74e3654ea5818b969b89e6395e",
+          "imagePlacement": "left",
+          "theme": "none",
+          "title": "Blaubeerkuchen",
+          "type": "ploneBlock"
+        },
+        {
+          "@type": "promo",
+          "blockWidth": "layout",
+          "children": [
+            {
+              "text": ""
+            }
+          ],
+          "copyPosition": "middle",
+          "cta_primary_label": "Zum Rezept",
+          "cta_primary_link": "../resolveuid/a6297b3629f24db58c8cb4e5d3adeb36",
+          "cta_primary_variant": "button",
+          "description": "Für den Samstag rollen wir den Teig hauchdünn aus und backen ihn blind. Die Beeren setzen wir erst kurz vor dem Verkauf auf die Creme.",
+          "head_title": "",
+          "id": "zu-brombeertarte",
+          "image": "../resolveuid/a6297b3629f24db58c8cb4e5d3adeb36",
+          "imagePlacement": "right",
+          "theme": "grey",
+          "title": "Brombeertarte",
+          "type": "ploneBlock"
+        }
+      ]
+    }
+  },
+  "blocks_layout": {
+    "items": []
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "@id": "/sauerteig/pflegen",
+  "@type": "Page Node",
+  "UID": "97710161b908430293837533f933b4c6",
+  "id": "pflegen",
+  "title": "Sauerteig pflegen",
+  "description": "Anstellgut nennen wir die kleine Portion Sauerteig, die wir für den nächsten Backtag aufheben. Im Kühlschrank reicht dafür ein kleines Glas.",
+  "language": "##DEFAULT##",
+  "review_state": "published",
+  "exclude_from_nav": false,
+  "layout": "aurora-blocks-view",
+  "subjects": [],
+  "blocks": {
+    "main": {
+      "@type": "plate",
+      "value": [
+        {
+          "children": [
+            {
+              "text": "Sauerteig pflegen"
+            }
+          ],
+          "type": "title"
+        },
+        {
+          "children": [
+            {
+              "text": "Anstellgut nennen wir die kleine Portion Sauerteig, die wir für den nächsten Backtag aufheben. Im Kühlschrank reicht dafür ein kleines Glas."
+            }
+          ],
+          "type": "description"
+        },
+        {
+          "children": [
+            {
+              "text": "Einmal pro Woche"
+            }
+          ],
+          "type": "h2"
+        },
+        {
+          "children": [
+            {
+              "text": "Nimm 10 g Anstellgut aus dem Kühlschrank. Gib es in ein sauberes Glas und rühre 30 g Wasser und 30 g Roggenvollkornmehl ein. Merke dir das Verhältnis: ein Teil Anstellgut, drei Teile Wasser, drei Teile Mehl."
+            }
+          ],
+          "type": "p"
+        },
+        {
+          "children": [
+            {
+              "text": "Sobald sich die ersten Blasen zeigen und der Teig sichtbar steigt, stelle ihn bei etwa 4 °C zurück in den Kühlschrank. Lass im Glas reichlich Platz und schraube den Deckel nicht fest zu."
+            }
+          ],
+          "type": "p"
+        },
+        {
+          "children": [
+            {
+              "text": "Wenn du eine Woche ausgesetzt hast"
+            }
+          ],
+          "type": "h2"
+        },
+        {
+          "children": [
+            {
+              "text": "Ein grauer Flüssigkeitsfilm und ein stechender Geruch können auf Hunger hindeuten. Bei sonst unauffälligem Teig die Flüssigkeit abgießen und zweimal bei Zimmertemperatur auffrischen. Warte jeweils, bis der Teig wieder deutlich aufgeht."
+            }
+          ],
+          "type": "p"
+        },
+        {
+          "children": [
+            {
+              "text": "Bei Schimmel, rosa oder orangefarbenen Flecken oder fauligem Geruch den gesamten Inhalt wegwerfen und neu ansetzen."
+            }
+          ],
+          "type": "p"
+        },
+        {
+          "@type": "promo",
+          "blockWidth": "layout",
+          "children": [
+            {
+              "text": ""
+            }
+          ],
+          "cta_primary_label": "Mengen für den Backtag",
+          "cta_primary_link": "../resolveuid/559ab18a9d7c418bbffe54c9405990ed",
+          "cta_primary_variant": "button",
+          "cta_secondary_label": "Neu ansetzen",
+          "cta_secondary_link": "../resolveuid/c15da84e176247d4a34df888dbbc172f",
+          "cta_secondary_variant": "link",
+          "description": "Füttere die kleine Portion aus dem Kühlschrank so, dass genug für den Teig und das nächste Glas bleibt.",
+          "head_title": "",
+          "id": "zu-auffrischen",
+          "theme": "accent",
+          "title": "Wieder in Backlaune?",
+          "type": "ploneBlock"
+        }
+      ]
+    }
+  },
+  "blocks_layout": {
+    "items": []
+  }
+}

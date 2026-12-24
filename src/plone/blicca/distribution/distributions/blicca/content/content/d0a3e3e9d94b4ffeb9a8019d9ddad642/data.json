@@ -1,0 +1,100 @@
+{
+  "@id": "/sauerteig",
+  "@type": "Page Node",
+  "UID": "d0a3e3e9d94b4ffeb9a8019d9ddad642",
+  "id": "sauerteig",
+  "title": "Sauerteig",
+  "description": "Mit Mehl, Wasser und einem sauberen Glas kannst du deinen eigenen Sauerteig ziehen. Woran du erkennst, dass er reif ist, zeigt dir der Teig selbst.",
+  "language": "##DEFAULT##",
+  "review_state": "published",
+  "exclude_from_nav": false,
+  "layout": "aurora-blocks-view",
+  "subjects": [],
+  "blocks": {
+    "main": {
+      "@type": "plate",
+      "value": [
+        {
+          "children": [
+            {
+              "text": "Sauerteig"
+            }
+          ],
+          "type": "title"
+        },
+        {
+          "children": [
+            {
+              "text": "Mit Mehl, Wasser und einem sauberen Glas kannst du deinen eigenen Sauerteig ziehen. Woran du erkennst, dass er reif ist, zeigt dir der Teig selbst."
+            }
+          ],
+          "type": "description"
+        },
+        {
+          "@type": "promo",
+          "blockWidth": "layout",
+          "children": [
+            {
+              "text": ""
+            }
+          ],
+          "copyPosition": "middle",
+          "cta_primary_label": "Schritt für Schritt ansetzen",
+          "cta_primary_link": "../resolveuid/c15da84e176247d4a34df888dbbc172f",
+          "cta_primary_variant": "button",
+          "cta_secondary_label": "Ich habe schon Anstellgut",
+          "cta_secondary_link": "../resolveuid/97710161b908430293837533f933b4c6",
+          "cta_secondary_variant": "link",
+          "description": "Du fängst mit zwei Löffeln Roggenmehl an. In den nächsten Tagen beobachtest du, wie aus einzelnen Bläschen ein luftiges Geflecht wird.",
+          "head_title": "",
+          "id": "zu-ansetzen",
+          "image": "../resolveuid/ee5d0cebd2e74981b9f0709f683bc5b4",
+          "imagePlacement": "left",
+          "theme": "accent",
+          "title": "Das erste Glas",
+          "type": "ploneBlock"
+        },
+        {
+          "children": [
+            {
+              "text": "Wann ist der Sauerteig reif?"
+            }
+          ],
+          "type": "h2"
+        },
+        {
+          "children": [
+            {
+              "text": "Markiere nach dem Füttern die Höhe mit einem Gummiband. Wenn sich das Volumen zuverlässig verdoppelt, die Oberfläche noch gewölbt ist und der Teig mild säuerlich riecht, ist der Moment zum Backen da."
+            }
+          ],
+          "type": "p"
+        },
+        {
+          "@type": "promo",
+          "blockWidth": "layout",
+          "children": [
+            {
+              "text": ""
+            }
+          ],
+          "cta_primary_label": "Anstellgut auffrischen",
+          "cta_primary_link": "../resolveuid/559ab18a9d7c418bbffe54c9405990ed",
+          "cta_primary_variant": "button",
+          "cta_secondary_label": "Alle Rezepte",
+          "cta_secondary_link": "../resolveuid/ef1c9ecd18944482a86c29f1035665ed",
+          "cta_secondary_variant": "link",
+          "description": "So viel Mehl und Wasser brauchst du heute für einen Laib und einen kleinen Vorrat fürs nächste Mal.",
+          "head_title": "",
+          "id": "zu-auffrischen",
+          "theme": "grey",
+          "title": "Morgen backen?",
+          "type": "ploneBlock"
+        }
+      ]
+    }
+  },
+  "blocks_layout": {
+    "items": []
+  }
+}
