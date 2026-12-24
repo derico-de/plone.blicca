@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          path: plone.blicca
+          persist-credentials: false
+      - uses: actions/checkout@v5
+        with:
+          repository: derico-de/plone.blicca.auroraeditor
+          path: plone.blicca.auroraeditor
+          ssh-key: ${{ secrets.BLICCA_SSH_KEY }}
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@v10.0.1
+        with:
+          python-version: ${{ matrix.python-version }}
+      - working-directory: plone.blicca
+        run: |
+          uv run --locked ruff check .
+          uv run --locked --extra test pytest -v
+          uv run --locked invoke create-site

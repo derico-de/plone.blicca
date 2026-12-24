@@ -1,0 +1,17 @@
+{
+  "base": [
+    "plone.app.contenttypes:default",
+    "plone.app.layout:default",
+    "plonetheme.barceloneta:default",
+    "plone.blicca.auroraeditor:page_node",
+    "collective.blicca.footerblocks:default",
+    "collective.blicca.referencelist:default",
+    "derico.blicca.actionsblock:default",
+    "derico.blicca.listingfilters:default",
+    "derico.blicca.metadatablock:default",
+    "derico.blicca.promoblock:default",
+    "plone.app.caching:default",
+    "collective.easyform:default"
+  ],
+  "content": []
+}

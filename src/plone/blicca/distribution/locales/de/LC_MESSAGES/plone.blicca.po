@@ -1,0 +1,23 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: plone.blicca\n"
+"POT-Creation-Date: 2026-12-24 15:54+0000\n"
+"PO-Revision-Date: 2026-12-24\n"
+"Last-Translator: Maik Derstappen <md@derico.de>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language-Code: de\n"
+"Language-Name: German\n"
+"Preferred-Encodings: utf-8 latin1\n"
+"Domain: plone.blicca\n"
+
+#: ../configure.zcml:17
+msgid "Create a site with the Aurora editor, nestable pages, blocks and forms."
+msgstr "Eine Website mit Aurora-Editor, verschachtelbaren Seiten, Blöcken und Formularen erstellen."
+
+#: ../configure.zcml:17
+msgid "Plone Blicca"
+msgstr "Plone Blicca"
