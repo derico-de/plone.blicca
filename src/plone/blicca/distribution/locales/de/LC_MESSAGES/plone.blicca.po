@@ -15,10 +15,6 @@ msgstr ""
 "Domain: plone.blicca\n"
 
 #: ../distributions/blicca/schema.json
-msgid "Add a German sourdough bakery site with recipes and baking guides."
-msgstr "Eine deutschsprachige Sauerteigbäckerei mit Rezepten und Backanleitungen hinzufügen."
-
-#: ../distributions/blicca/schema.json
 msgid "Create Example Content"
 msgstr "Beispielinhalte erstellen"
 
@@ -29,3 +25,23 @@ msgstr "Eine Website mit Aurora-Editor, verschachtelbaren Seiten, Blöcken und F
 #: ../configure.zcml:17
 msgid "Plone Blicca with Blocks"
 msgstr "Plone Blicca mit Blöcken"
+
+#: ../distributions/blicca/schema.json
+msgid "The bakery has 17 pages. The university has more than 5,000 items and takes about two minutes to create."
+msgstr "Die Bäckerei hat 17 Seiten. Die Universität hat mehr als 5.000 Inhalte, ihre Erstellung dauert etwa zwei Minuten."
+
+#: ../distributions/blicca/schema.json
+msgid "Example Site"
+msgstr "Beispielwebsite"
+
+#: ../distributions/blicca/schema.json
+msgid "Fill the new site with one of the German example sites below."
+msgstr "Die neue Website mit einer der beiden deutschsprachigen Beispielwebsites füllen."
+
+#: ../distributions/blicca/schema.json
+msgid "Sourdough bakery"
+msgstr "Sauerteigbäckerei"
+
+#: ../distributions/blicca/schema.json
+msgid "University"
+msgstr "Universität"

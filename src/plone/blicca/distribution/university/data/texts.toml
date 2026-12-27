@@ -1,0 +1,195 @@
+# Sentences the generator combines. Topics stay in quotes or after a colon, so
+# they never need a German case ending.
+
+[home]
+entry_points = [
+"""
+## Studieren
+
+Welches Fach passt zu dir? Vergleiche alle [Studiengänge](studium/studiengaenge) oder komm in die [Beratung](studium/beratung).
+""",
+"""
+## Forschen
+
+Mehr als 300 [Projekte](forschung/projekte) fragen nach. Vier [Schwerpunkte](forschung/schwerpunkte) verbinden die Fakultäten.
+""",
+"""
+## Ankommen
+
+[Wohnen](service/wohnen), [Mensa](service/mensa) und [Hochschulsport](service/hochschulsport): So findest du dich zurecht.
+""",
+]
+
+[chair]
+intro = [
+  "Der Lehrstuhl für {chair} gehört zum {institute}. Unsere Arbeit kreist um drei Themen: {topics}.",
+  "Am Lehrstuhl für {chair} arbeiten erfahrene Forschende und Menschen am Anfang ihrer Laufbahn Tür an Tür. Im Mittelpunkt stehen {topics}.",
+  "Seit {year} besteht der Lehrstuhl für {chair} am {institute}. Er verbindet Grundlagenforschung mit Fragen aus der Praxis. Schwerpunkte sind {topics}.",
+]
+research = [
+  "Zurzeit untersuchen wir das Thema „{topic}“ mit neuen Daten aus drei Ländern. Erste Ergebnisse stellen wir im Forschungskolloquium vor.",
+  "Zum Thema „{topic}“ pflegen wir eine Sammlung, die seit {year} wächst und für Gäste zugänglich ist.",
+  "Das Thema „{topic}“ bearbeiten wir gemeinsam mit Partnern aus der Region. Dabei fließen Erfahrungen aus Betrieben, Behörden und Vereinen ein.",
+  "Beim Thema „{topic}“ setzen wir auf offene Methoden: Protokolle, Daten und Programme veröffentlichen wir zusammen mit den Ergebnissen.",
+]
+teaching = [
+  "In der Lehre legen wir Wert auf eigene Projekte. Wer bei uns eine Abschlussarbeit schreibt, bekommt einen festen Platz in der Arbeitsgruppe.",
+  "Unsere Veranstaltungen bauen aufeinander auf. Quereinsteigende finden zu jedem Kurs eine Liste mit Vorwissen und Übungsaufgaben.",
+  "Themen für Abschlussarbeiten vergeben wir laufend. Am besten kommst du mit einer eigenen Idee in die Sprechstunde.",
+]
+
+[module]
+intro = [
+  "Die Veranstaltung führt in das Thema „{topic}“ ein. Sie klärt Begriffe, zeigt typische Fragestellungen und übt den Umgang mit Fachliteratur.",
+  "Was steckt hinter dem Thema „{topic}“? Anhand ausgewählter Beispiele erarbeiten wir Grundlagen und aktuelle Debatten.",
+  "Im Zentrum steht das Thema „{topic}“. Vorlesungsteile wechseln sich mit Gruppenarbeit und kurzen Präsentationen ab.",
+  "Diese Veranstaltung vertieft das Thema „{topic}“ und verbindet Theorie mit Fällen aus der laufenden Forschung des Lehrstuhls.",
+]
+goals = [
+  "Zentrale Begriffe sicher verwenden", "Methoden auswählen und begründen", "Ergebnisse kritisch einordnen",
+  "Eigene Fragestellungen entwickeln", "Fachtexte zusammenfassen und vergleichen", "Daten nachvollziehbar dokumentieren",
+  "Lösungen vor der Gruppe vertreten", "Im Team planen und Aufgaben verteilen", "Grenzen eines Verfahrens benennen",
+]
+method = [
+  "Jede Sitzung beginnt mit einer offenen Frage aus der Vorwoche. Material und Aufzeichnungen liegen auf der Lernplattform.",
+  "Zur Vorbereitung gibt es kurze Texte und Übungsblätter. Zwei Exkursionen ergänzen das Programm, die Teilnahme ist freiwillig.",
+  "Wir arbeiten mit echten Daten und Fällen. Wer kein eigenes Notebook hat, kann Geräte im Rechenzentrum leihen.",
+  "Kleine Gruppen übernehmen je ein Thema und stellen es in der zweiten Semesterhälfte vor. Rückmeldungen gibt es schon zum Entwurf.",
+]
+exam = ["Klausur (90 Minuten)", "Mündliche Prüfung (30 Minuten)", "Hausarbeit (15 Seiten)", "Portfolio", "Projektbericht und Präsentation"]
+
+[person]
+about = [
+  "Forschungsschwerpunkte sind {topics}. Hinzu kommen Gutachten für Fachzeitschriften und die Betreuung von Abschlussarbeiten.",
+  "Im Mittelpunkt der Arbeit stehen {topics}. Aktuell entsteht dazu ein Lehrbuch, das frei zugänglich erscheinen soll.",
+  "Zum Aufgabengebiet gehören {topics} sowie die Mitarbeit in der Studienkommission der Fakultät.",
+]
+path = [
+  "Studium und Promotion führten über zwei weitere Hochschulen nach Auenstadt. Seit {year} besteht die Zugehörigkeit zum {institute}.",
+  "Vor dem Wechsel an die Universität im Jahr {year} lagen mehrere Jahre Berufspraxis außerhalb der Wissenschaft.",
+  "Die Tätigkeit am {institute} begann {year}, zunächst mit einem Lehrauftrag.",
+]
+
+[project]
+names = ["{topic} im Wandel", "{topic} vor Ort", "{topic} neu vermessen", "Atlas: {topic}", "Offene Daten: {topic}", "{topic} im Alltag", "Reallabor: {topic}", "Langzeitstudie: {topic}"]
+goal = [
+  "Das Projekt untersucht, wie sich das Thema „{topic}“ unter veränderten Bedingungen darstellt. Bisherige Studien stammen überwiegend aus Großstädten, deshalb richten wir den Blick auf kleinere Orte.",
+  "Zum Thema „{topic}“ gibt es viele Einzelbefunde, aber kaum vergleichbare Daten. Das Projekt schließt diese Lücke und stellt alle Ergebnisse offen bereit.",
+  "Ausgangspunkt ist eine Frage aus der Praxis: Was hilft beim Thema „{topic}“ wirklich weiter? Partner aus der Region formulieren die Anforderungen mit.",
+]
+method = [
+  "Im ersten Jahr entstehen Messkonzept und Pilotstudie. Danach folgt die Haupterhebung mit begleitenden Interviews. Die Auswertung wird vorab registriert.",
+  "Wir verbinden Archivarbeit, Experimente und Simulationen. Zwischenergebnisse diskutieren wir zweimal im Jahr mit einem Beirat.",
+  "Drei Teilprojekte arbeiten parallel und tauschen monatlich Daten aus. Ein gemeinsames Glossar sorgt dafür, dass alle dasselbe meinen.",
+]
+funding = ["Drittmittel", "EU-Mittel", "Landesmittel", "Stiftungsmittel", "Eigenmittel"]
+
+# A story is a headline with the lead that belongs to it.
+[[news]]
+tag = "Forschung"
+stories = [
+  ["Neue Studie: {topic}", "Ein Team des Lehrstuhls für {chair} hat über drei Jahre Daten gesammelt und nun ausgewertet."],
+  ["{topic}: Team veröffentlicht frei zugängliche Daten", "Messwerte, Protokolle und Programme stehen ab sofort allen offen."],
+  ["{topic}: Was wir noch nicht wissen", "Ein Überblick benennt die größten Lücken und schlägt vor, wo es sich zu suchen lohnt."],
+  ["Kleiner Schritt, große Wirkung: {topic}", "Die Ergebnisse überraschten selbst die Beteiligten: Ein gängiges Verfahren schneidet schlechter ab als gedacht."],
+]
+
+[[news]]
+tag = "Studium"
+stories = [
+  ["Neues Lehrangebot: {topic}", "Ab dem kommenden Semester ergänzt eine weitere Veranstaltung das Angebot am {institute}."],
+  ["Studierende stellen ihre Projekte vor: {topic}", "Zwölf Gruppen haben ein Semester lang gearbeitet und ihre Ergebnisse im Lichthof gezeigt."],
+  ["Lehrpreis für den Kurs „{topic}“", "Studierende lobten die klaren Ziele und die schnellen Rückmeldungen."],
+  ["Auf Exkursion: {topic}", "Drei Tage, zwei Busse und viel Regen: 38 Studierende haben ihr Thema vor Ort kennengelernt."],
+]
+
+[[news]]
+tag = "Auszeichnung"
+stories = [
+  ["Ausgezeichnete Abschlussarbeit: {topic}", "Die Jury hob die klare Fragestellung und die sorgfältige Dokumentation hervor."],
+  ["Nachwuchspreis geht an {person}", "Der Preis ist mit 5.000 Euro dotiert und fließt in die weitere Forschung am {institute}."],
+  ["Bestes Poster: {topic}", "Unter 140 Einreichungen überzeugte ein Plakat, das mit drei Sätzen auskommt."],
+]
+
+[[news]]
+tag = "Campus"
+stories = [
+  ["Tag der offenen Tür am {institute}", "Mehr als 300 Besucherinnen und Besucher kamen an einem verregneten Samstag."],
+  ["Ausstellung im Lichthof: {topic}", "Modelle, Notizbücher und Geräte aus fünf Jahrzehnten sind bis zum Semesterende zu sehen."],
+  ["Umzug abgeschlossen: Lehrstuhl für {chair} mit neuen Räumen", "Nach zwei Jahren Umbau gibt es wieder genug Platz für Lehre, Labor und Besprechungen."],
+]
+
+[[news]]
+tag = "Kooperation"
+stories = [
+  ["Neue Partnerschaft: {topic}", "Die Vereinbarung läuft zunächst über fünf Jahre und umfasst den Austausch von Studierenden."],
+  ["Betriebe der Region forschen mit: {topic}", "Neun Betriebe stellen Zeit, Geräte und Wissen bereit."],
+  ["Partnerhochschule zu Gast am {institute}", "Zwölf Gäste blieben eine Woche und unterrichteten gemeinsam mit den Lehrenden vor Ort."],
+]
+
+[news_body]
+paragraphs = [
+  "„Uns war wichtig, dass die Ergebnisse auch außerhalb der Universität nutzbar sind“, sagt {person} vom {institute}. Deshalb erscheint neben dem Fachartikel eine Zusammenfassung in Alltagssprache.",
+  "Die Arbeiten begannen {year} mit einer kleinen Vorstudie. Inzwischen sind {number} Beteiligte aus vier Einrichtungen dabei.",
+  "Als Nächstes prüft das Team, ob sich die Befunde auf andere Regionen übertragen lassen. Dafür sucht es noch Studierende, die bei der Erhebung helfen möchten.",
+  "Das Thema „{topic}“ beschäftigt den Lehrstuhl für {chair} seit Langem. Neu ist die enge Verbindung mit der Lehre: Teile der Auswertung sind in Seminaren entstanden.",
+  "Interessierte können das Material nach Voranmeldung einsehen. Führungen für Schulklassen finden jeden zweiten Freitag statt.",
+  "Kritische Stimmen kamen früh zu Wort. Ein Beirat aus Praxis und Wissenschaft hat den Entwurf zweimal zurückgegeben, bevor er überzeugte.",
+  "Über den Fortgang berichten wir an dieser Stelle. Rückfragen beantwortet {person} gern per E-Mail.",
+]
+
+[[event]]
+tag = "Vortrag"
+titles = ["Ringvorlesung: {topic}", "Vortrag: {topic} verständlich erklärt", "Mittagsvortrag: {topic}"]
+hours = 2
+lead = "Der Vortrag gibt einen Überblick zum Thema „{topic}“ und lässt viel Zeit für Fragen."
+
+[[event]]
+tag = "Tagung"
+titles = ["Tagung: {topic}", "Fachtag: {topic} zwischen Theorie und Praxis"]
+hours = 32
+lead = "Zwei Tage lang diskutieren Gäste aus Wissenschaft und Praxis das Thema „{topic}“."
+
+[[event]]
+tag = "Workshop"
+titles = ["Workshop: {topic}", "Schreibwerkstatt: {topic}", "Praxistag: {topic}"]
+hours = 6
+lead = "In kleinen Gruppen probieren wir Verfahren zum Thema „{topic}“ selbst aus. Vorkenntnisse sind hilfreich, aber nicht nötig."
+
+[[event]]
+tag = "Führung"
+titles = ["Führung durch das {institute}", "Laborbesuch: {topic}", "Sammlung geöffnet: {topic}"]
+hours = 1
+lead = "Beschäftigte zeigen Räume, die sonst verschlossen bleiben, und erzählen von ihrer Arbeit."
+
+[[event]]
+tag = "Infoveranstaltung"
+titles = ["Infoabend: Studieren am {institute}", "Fragestunde zu Abschlussarbeiten: {topic}"]
+hours = 2
+lead = "Studierende und Lehrende beantworten Fragen zu Inhalten, Anforderungen und Berufswegen."
+
+[event_body]
+paragraphs = [
+  "Den Einstieg übernimmt {person} vom Lehrstuhl für {chair}. Danach ist die Diskussion für alle offen.",
+  "Die Teilnahme ist kostenlos. Weil die Zahl der Plätze begrenzt ist, bitten wir um eine kurze Anmeldung per E-Mail.",
+  "Der Raum ist stufenlos erreichbar. Eine Übersetzung in Gebärdensprache organisieren wir, wenn du dich zwei Wochen vorher meldest.",
+  "Im Anschluss laden wir zu Brezeln und Getränken ins Foyer ein.",
+  "Wer nicht vor Ort sein kann, findet die Folien später auf den Seiten des Lehrstuhls.",
+]
+places = ["Hörsaal 1, Haus A", "Hörsaal 3, Haus A", "Audimax", "Lichthof, Haus B", "Seminarraum 2.14, Haus C", "Bibliothek, Vortragssaal", "Laborgebäude Süd, Raum 1.08", "Online"]
+
+[programme]
+about = [
+  "Der Studiengang {programme} führt schrittweise von den Grundlagen zu eigenen Projekten. In den ersten Semestern stehen Pflichtveranstaltungen im Vordergrund, danach wählst du eigene Schwerpunkte.",
+  "Im Studiengang {programme} lernst du, Fragen präzise zu stellen und Antworten zu überprüfen. Kleine Gruppen und feste Ansprechpersonen erleichtern den Einstieg.",
+  "Der Studiengang {programme} verbindet Fachwissen mit Praxis. Ein Projektsemester, das auch im Ausland möglich ist, gehört für alle dazu.",
+]
+fit = [
+  "Neugier und Ausdauer sind wichtiger als perfekte Noten.", "Du arbeitest gern mit anderen zusammen und hältst auch offene Fragen aus.",
+  "Englische Fachtexte schrecken dich nicht ab.", "Du möchtest Dingen auf den Grund gehen, statt Ergebnisse nur anzuwenden.",
+  "Du hast Freude daran, komplizierte Dinge verständlich zu erklären.",
+]
+careers = [
+  "Forschung und Entwicklung", "Öffentliche Verwaltung", "Bildung und Weiterbildung", "Beratung", "Verbände und Stiftungen",
+  "Medien und Kommunikation", "Gründung eines eigenen Unternehmens", "Promotion",
+]

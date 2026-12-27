@@ -8,5 +8,21 @@ msgid "Create Example Content"
 msgstr ""
 
 #: ../distributions/blicca/schema.json
-msgid "Add a German sourdough bakery site with recipes and baking guides."
+msgid "The bakery has 17 pages. The university has more than 5,000 items and takes about two minutes to create."
+msgstr ""
+
+#: ../distributions/blicca/schema.json
+msgid "Example Site"
+msgstr ""
+
+#: ../distributions/blicca/schema.json
+msgid "Fill the new site with one of the German example sites below."
+msgstr ""
+
+#: ../distributions/blicca/schema.json
+msgid "Sourdough bakery"
+msgstr ""
+
+#: ../distributions/blicca/schema.json
+msgid "University"
 msgstr ""

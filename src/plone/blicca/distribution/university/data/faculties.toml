@@ -1,0 +1,372 @@
+# A chair is "Name | Thema | Thema | Thema", a programme is "Name | Abschluss".
+
+[[faculty]]
+id = "naturwissenschaften"
+name = "Fakultät für Mathematik und Naturwissenschaften"
+tag = "Naturwissenschaften"
+image = "naturwissenschaften"
+alt = "Bahnen und Planeten um eine gelbe Sonne vor dunkelblauem Grund"
+intro = "Vom Beweis bis zum Teilchennachweis: Hier entstehen die Grundlagen, auf die andere Fächer bauen."
+programmes = [
+  "Mathematik | B.Sc.", "Mathematik | M.Sc.", "Angewandte Statistik | M.Sc.", "Physik | B.Sc.",
+  "Physik | M.Sc.", "Chemie | B.Sc.", "Chemie | M.Sc.", "Biologie | B.Sc.", "Molekulare Biologie | M.Sc.",
+  "Astronomie | M.Sc.", "Mathematik Lehramt | Staatsexamen", "Physik Lehramt | Staatsexamen", "Chemie Lehramt | Staatsexamen",
+]
+[faculty.institutes]
+"Institut für Mathematik" = [
+  "Algebra und Zahlentheorie | Modulformen | Galoistheorie | Diophantische Gleichungen",
+  "Analysis | Partielle Differentialgleichungen | Funktionalanalysis | Variationsrechnung",
+  "Geometrie und Topologie | Mannigfaltigkeiten | Knotentheorie | Algebraische Topologie",
+  "Numerische Mathematik | Finite Elemente | Numerische Lineare Algebra | Fehleranalyse",
+  "Didaktik der Mathematik | Beweisen im Unterricht | Digitale Lernumgebungen | Problemlösen",
+]
+"Institut für Stochastik und Statistik" = [
+  "Wahrscheinlichkeitstheorie | Stochastische Prozesse | Große Abweichungen | Zufällige Graphen",
+  "Mathematische Statistik | Schätztheorie | Nichtparametrische Verfahren | Zeitreihenanalyse",
+  "Biostatistik | Klinische Studienplanung | Überlebenszeitanalyse | Epidemiologische Modelle",
+  "Finanzmathematik | Risikomaße | Optionsbewertung | Stochastische Optimierung",
+]
+"Institut für Physik" = [
+  "Experimentelle Festkörperphysik | Supraleitung | Tieftemperaturphysik | Magnetische Materialien",
+  "Quantenoptik | Kalte Atome | Verschränkung | Laserspektroskopie",
+  "Teilchenphysik | Detektorentwicklung | Neutrinophysik | Datenanalyse in der Hochenergiephysik",
+  "Theoretische Physik | Quantenfeldtheorie | Statistische Mechanik | Allgemeine Relativitätstheorie",
+  "Astrophysik | Sternentwicklung | Exoplaneten | Galaxienhaufen",
+]
+"Institut für Chemie" = [
+  "Anorganische Chemie | Koordinationsverbindungen | Metallorganische Katalyse | Festkörpersynthese",
+  "Organische Chemie | Naturstoffsynthese | Asymmetrische Katalyse | Heterocyclen",
+  "Physikalische Chemie | Reaktionskinetik | Elektrochemie | Oberflächenanalytik",
+  "Analytische Chemie | Massenspektrometrie | Spurenanalytik | Chromatographie",
+]
+"Institut für Biologie" = [
+  "Molekulare Zellbiologie | Zellteilung | Signalwege | Lichtmikroskopie",
+  "Genetik | Genregulation | Populationsgenetik | Genomeditierung",
+  "Pflanzenphysiologie | Photosynthese | Trockenstress | Pflanzenhormone",
+  "Zoologie | Verhaltensbiologie | Insektenkunde | Vergleichende Anatomie",
+  "Mikrobiologie | Biofilme | Bodenbakterien | Antibiotikaresistenz",
+]
+
+[[faculty]]
+id = "informatik"
+name = "Fakultät für Informatik"
+tag = "Informatik"
+image = "informatik"
+alt = "Netz aus verbundenen Knoten in Gelb, Rot, Blau und Weiß"
+intro = "Wir fragen, was sich berechnen lässt, und bauen Systeme, denen Menschen vertrauen können."
+programmes = [
+  "Informatik | B.Sc.", "Informatik | M.Sc.", "Data Science | M.Sc.", "Wirtschaftsinformatik | B.Sc.",
+  "Wirtschaftsinformatik | M.Sc.", "Medieninformatik | B.Sc.", "Medieninformatik | M.Sc.", "Bioinformatik | B.Sc.",
+  "Bioinformatik | M.Sc.", "IT-Sicherheit | B.Sc.", "IT-Sicherheit | M.Sc.", "Informatik Lehramt | Staatsexamen",
+]
+[faculty.institutes]
+"Institut für Theoretische Informatik" = [
+  "Algorithmen und Komplexität | Graphalgorithmen | Approximationsverfahren | Parametrisierte Komplexität",
+  "Logik und Verifikation | Modellprüfung | Automatentheorie | Interaktive Beweissysteme",
+  "Kryptographie | Post-Quanten-Verfahren | Digitale Signaturen | Sichere Mehrparteienberechnung",
+]
+"Institut für Software und Systeme" = [
+  "Softwaretechnik | Testautomatisierung | Softwarearchitektur | Refactoring großer Systeme",
+  "Programmiersprachen | Typsysteme | Übersetzerbau | Statische Analyse",
+  "Verteilte Systeme | Konsensprotokolle | Cloud-Infrastrukturen | Fehlertoleranz",
+  "Datenbanksysteme | Anfrageoptimierung | Transaktionsverarbeitung | Graphdatenbanken",
+  "Betriebssysteme | Echtzeitsysteme | Speicherverwaltung | Virtualisierung",
+]
+"Institut für Künstliche Intelligenz" = [
+  "Maschinelles Lernen | Tiefe Neuronale Netze | Lernen aus wenigen Daten | Erklärbare Modelle",
+  "Sprachverarbeitung | Maschinelle Übersetzung | Dialogsysteme | Korpuslinguistische Verfahren",
+  "Computer Vision | Objekterkennung | Bildsegmentierung | Dreidimensionale Rekonstruktion",
+  "Robotik | Bewegungsplanung | Greifen und Manipulation | Autonome Navigation",
+]
+"Institut für Mensch und Medien" = [
+  "Mensch-Computer-Interaktion | Barrierefreie Oberflächen | Nutzungsstudien | Erweiterte Realität",
+  "Computergraphik | Bildsynthese | Geometrieverarbeitung | Echtzeitdarstellung",
+  "Digitale Gesellschaft | Technikfolgen | Offene Daten | Informatische Bildung",
+]
+"Institut für Rechnersicherheit" = [
+  "Netzwerksicherheit | Angriffserkennung | Sichere Protokolle | Drahtlose Netze",
+  "Datenschutztechnik | Anonymisierung | Differentielle Privatsphäre | Einwilligungsverwaltung",
+  "Sichere Software | Schwachstellensuche | Lieferkettensicherheit | Speichersichere Sprachen",
+]
+
+[[faculty]]
+id = "ingenieurwissenschaften"
+name = "Fakultät für Ingenieurwissenschaften"
+tag = "Ingenieurwissenschaften"
+image = "ingenieurwissenschaften"
+alt = "Schrägseilbrücke mit zwei Pylonen über einem Fluss"
+intro = "Brücken, Antriebe, Netze und Werkstoffe: Wir prüfen Ideen so lange, bis sie halten."
+programmes = [
+  "Maschinenbau | B.Sc.", "Maschinenbau | M.Sc.", "Elektrotechnik | B.Sc.", "Elektrotechnik | M.Sc.",
+  "Bauingenieurwesen | B.Sc.", "Bauingenieurwesen | M.Sc.", "Mechatronik | B.Sc.", "Mechatronik | M.Sc.",
+  "Energietechnik | M.Sc.", "Werkstofftechnik | M.Sc.", "Verfahrenstechnik | B.Sc.", "Verfahrenstechnik | M.Sc.",
+]
+[faculty.institutes]
+"Institut für Maschinenbau" = [
+  "Konstruktionstechnik | Leichtbau | Maschinenelemente | Methodisches Konstruieren",
+  "Fertigungstechnik | Zerspanung | Additive Fertigung | Qualitätssicherung",
+  "Strömungsmechanik | Turbulenzmodelle | Windkanalversuche | Mikroströmungen",
+  "Antriebstechnik | Elektrische Antriebe | Getriebe | Schwingungsdiagnose",
+]
+"Institut für Elektrotechnik" = [
+  "Nachrichtentechnik | Kanalcodierung | Mobilfunksysteme | Signalverarbeitung",
+  "Leistungselektronik | Umrichter | Halbleiterbauelemente | Ladeinfrastruktur",
+  "Regelungstechnik | Robuste Regelung | Zustandsschätzung | Prädiktive Regelung",
+  "Mikrosystemtechnik | Sensorik | Reinraumprozesse | Energieautarke Systeme",
+]
+"Institut für Bauwesen" = [
+  "Massivbau | Carbonbeton | Bauwerksüberwachung | Ermüdung von Beton",
+  "Brückenbau | Schrägseilbrücken | Tragwerksanalyse | Instandsetzung",
+  "Wasserbau | Hochwasserschutz | Hydraulische Modelle | Fischaufstiege",
+  "Verkehrswesen | Radverkehrsplanung | Verkehrssimulation | Knotenpunktgestaltung",
+  "Bauphysik | Wärmeschutz | Raumakustik | Feuchtetransport",
+]
+"Institut für Energie- und Verfahrenstechnik" = [
+  "Energiesysteme | Netzintegration | Wärmespeicher | Lastprognosen",
+  "Thermische Verfahrenstechnik | Destillation | Membrantrennung | Wärmeübertragung",
+  "Wasserstofftechnik | Elektrolyse | Brennstoffzellen | Speicherung und Transport",
+]
+"Institut für Werkstoffe" = [
+  "Metallische Werkstoffe | Leichtmetalllegierungen | Korrosion | Bruchmechanik",
+  "Polymere und Verbunde | Faserverbundwerkstoffe | Recycling von Kunststoffen | Klebtechnik",
+  "Keramik und Glas | Hochtemperaturwerkstoffe | Sintern | Funktionskeramiken",
+]
+
+[[faculty]]
+id = "medizin"
+name = "Fakultät für Medizin"
+tag = "Medizin"
+image = "medizin"
+alt = "Rote Pulslinie zwischen hellen Zellen"
+intro = "Forschung, Lehre und Versorgung liegen hier so nah beieinander wie Hörsaal und Station."
+programmes = [
+  "Humanmedizin | Staatsexamen", "Zahnmedizin | Staatsexamen", "Pharmazie | Staatsexamen", "Pflegewissenschaft | B.Sc.",
+  "Pflegewissenschaft | M.Sc.", "Hebammenwissenschaft | B.Sc.", "Molekulare Medizin | B.Sc.", "Molekulare Medizin | M.Sc.",
+  "Gesundheitswissenschaften | B.Sc.", "Public Health | M.Sc.", "Medizintechnik | M.Sc.", "Neurowissenschaften | M.Sc.",
+]
+[faculty.institutes]
+"Institut für Anatomie und Physiologie" = [
+  "Funktionelle Anatomie | Bewegungsapparat | Bildgebende Anatomie | Präparierkurs",
+  "Herz-Kreislauf-Physiologie | Blutdruckregulation | Belastungsphysiologie | Gefäßelastizität",
+  "Neurophysiologie | Schlaf und Gedächtnis | Schmerzverarbeitung | Motorisches Lernen",
+]
+"Institut für Klinische Medizin" = [
+  "Innere Medizin | Diabetologie | Nierenerkrankungen | Differentialdiagnose",
+  "Kinderheilkunde | Frühgeborenenmedizin | Impfprävention | Seltene Erkrankungen",
+  "Neurologie | Schlaganfallversorgung | Bewegungsstörungen | Kopfschmerzmedizin",
+  "Chirurgie | Minimalinvasive Verfahren | Wundheilung | Operationsplanung",
+  "Notfallmedizin | Reanimationstraining | Rettungskette | Entscheiden unter Zeitdruck",
+]
+"Institut für Pharmazie" = [
+  "Pharmakologie | Wirkstoffdesign | Arzneimittelsicherheit | Wechselwirkungen",
+  "Pharmazeutische Technologie | Wirkstofffreisetzung | Nanopartikel | Tablettenherstellung",
+  "Klinische Pharmazie | Medikationsanalyse | Antibiotikaberatung | Therapietreue",
+]
+"Institut für Gesundheit und Pflege" = [
+  "Pflegewissenschaft | Pflege bei Demenz | Palliativversorgung | Entlastung von Angehörigen",
+  "Public Health | Gesundheitliche Ungleichheit | Hitzeschutz | Vorsorgeprogramme",
+  "Medizinische Psychologie | Stressbewältigung | Arzt-Patienten-Gespräch | Krankheitsverarbeitung",
+  "Geschichte und Ethik der Medizin | Patientenverfügung | Medizin im 20. Jahrhundert | Forschungsethik",
+]
+"Institut für Molekulare Medizin" = [
+  "Immunologie | T-Zellen | Autoimmunerkrankungen | Impfstoffplattformen",
+  "Tumorbiologie | Metastasierung | Tumormikroumgebung | Personalisierte Therapie",
+  "Humangenetik | Genetische Beratung | Exomanalyse | Erbliche Herzerkrankungen",
+  "Virologie | Atemwegsviren | Virusevolution | Diagnostische Verfahren",
+]
+
+[[faculty]]
+id = "rechtswissenschaft"
+name = "Fakultät für Rechtswissenschaft"
+tag = "Rechtswissenschaft"
+image = "rechtswissenschaft"
+alt = "Tempelfassade mit sechs hellen Säulen und Freitreppe"
+intro = "Recht verstehen, auslegen und weiterdenken: von der ersten Klausur bis zur Stellungnahme im Landtag."
+programmes = [
+  "Rechtswissenschaft | Staatsexamen", "Recht und Wirtschaft | LL.B.", "Recht der Digitalisierung | LL.M.",
+  "Europäisches Recht | LL.M.", "Umweltrecht | LL.M.", "Kriminologie | M.A.", "Steuerrecht | LL.M.",
+]
+[faculty.institutes]
+"Institut für Bürgerliches Recht" = [
+  "Schuldrecht | Kaufvertrag | Digitale Produkte | Deliktische Haftung",
+  "Sachenrecht | Grundstücksrecht | Kreditsicherheiten | Eigentumserwerb",
+  "Familienrecht und Erbrecht | Vorsorgevollmacht | Unterhaltsrecht | Testamentsgestaltung",
+  "Arbeitsrecht | Kündigungsschutz | Betriebliche Mitbestimmung | Plattformarbeit",
+]
+"Institut für Öffentliches Recht" = [
+  "Staatsrecht | Grundrechte | Föderalismus | Parlamentsrecht",
+  "Verwaltungsrecht | Verwaltungsverfahren | Kommunalrecht | Polizei- und Ordnungsrecht",
+  "Umweltrecht | Klimaschutzgesetze | Planfeststellung | Wasserrecht",
+  "Europarecht | Binnenmarkt | Vorabentscheidungsverfahren | Unionsbürgerschaft",
+]
+"Institut für Strafrecht und Kriminologie" = [
+  "Strafrecht | Allgemeiner Teil | Wirtschaftsstrafrecht | Medizinstrafrecht",
+  "Strafprozessrecht | Beweisverwertung | Untersuchungshaft | Verteidigung in der Praxis",
+  "Kriminologie | Jugendkriminalität | Dunkelfeldforschung | Strafvollzug",
+]
+"Institut für Recht und Digitalisierung" = [
+  "Datenschutzrecht | Auskunftsansprüche | Beschäftigtendatenschutz | Internationale Datenübermittlung",
+  "Urheberrecht | Text und Data Mining | Lizenzverträge | Offene Lizenzen",
+  "Rechtsphilosophie | Gerechtigkeitstheorien | Juristische Methodenlehre | Recht und Maschine",
+]
+
+[[faculty]]
+id = "wirtschaftswissenschaften"
+name = "Fakultät für Wirtschaftswissenschaften"
+tag = "Wirtschaftswissenschaften"
+image = "wirtschaft"
+alt = "Ansteigende Balken in Grün und Gelb mit roter Trendlinie"
+intro = "Märkte, Unternehmen und öffentliche Haushalte aus der Nähe, mit Daten statt Bauchgefühl."
+programmes = [
+  "Betriebswirtschaftslehre | B.Sc.", "Betriebswirtschaftslehre | M.Sc.", "Volkswirtschaftslehre | B.Sc.",
+  "Volkswirtschaftslehre | M.Sc.", "Finanzwirtschaft | M.Sc.", "Marketing | M.Sc.", "Nachhaltiges Wirtschaften | M.Sc.",
+  "Wirtschaftspädagogik | B.Sc.", "Wirtschaftspädagogik | M.Sc.", "Unternehmensgründung | M.A.",
+]
+[faculty.institutes]
+"Institut für Betriebswirtschaftslehre" = [
+  "Rechnungswesen und Controlling | Kostenrechnung | Nachhaltigkeitsberichte | Unternehmenssteuerung",
+  "Marketing | Konsumverhalten | Preisgestaltung | Markenführung",
+  "Personal und Organisation | Führung | Teamarbeit auf Distanz | Personalauswahl",
+  "Produktion und Logistik | Lieferketten | Lagerhaltung | Tourenplanung",
+  "Entrepreneurship | Geschäftsmodelle | Gründungsfinanzierung | Genossenschaften",
+]
+"Institut für Volkswirtschaftslehre" = [
+  "Mikroökonomik | Spieltheorie | Auktionen | Verhaltensökonomik",
+  "Makroökonomik | Geldpolitik | Konjunkturanalyse | Wachstumstheorie",
+  "Öffentliche Finanzen | Steuerwirkungen | Kommunale Haushalte | Rentenversicherung",
+  "Umweltökonomik | Emissionshandel | Kosten-Nutzen-Analyse | Gemeingüter",
+]
+"Institut für Finanzen" = [
+  "Banken und Finanzierung | Kreditrisiko | Unternehmensbewertung | Bankenregulierung",
+  "Kapitalmärkte | Portfoliotheorie | Anleihen | Marktmikrostruktur",
+  "Versicherungswirtschaft | Schadenmodelle | Pflegeversicherung | Rückversicherung",
+]
+"Institut für Empirische Wirtschaftsforschung" = [
+  "Ökonometrie | Kausale Inferenz | Paneldaten | Prognoseverfahren",
+  "Arbeitsmarktforschung | Mindestlohn | Weiterbildung | Erwerbsbiografien",
+  "Regionalökonomik | Wohnungsmärkte | Ländliche Räume | Standortentscheidungen",
+]
+
+[[faculty]]
+id = "geisteswissenschaften"
+name = "Fakultät für Geisteswissenschaften"
+tag = "Geisteswissenschaften"
+image = "geisteswissenschaften"
+alt = "Aufgeschlagenes Buch mit gestaffelten Seiten in Rot, Gelb und Creme"
+intro = "Texte, Bilder, Klänge und Funde erzählen, wie Menschen die Welt gedeutet haben. Wir lesen genau hin."
+programmes = [
+  "Germanistik | B.A.", "Germanistik | M.A.", "Anglistik | B.A.", "Romanistik | B.A.", "Geschichte | B.A.",
+  "Geschichte | M.A.", "Philosophie | B.A.", "Philosophie | M.A.", "Kunstgeschichte | B.A.", "Kunstgeschichte | M.A.",
+  "Musikwissenschaft | B.A.", "Archäologie | B.A.", "Digital Humanities | M.A.", "Deutsch Lehramt | Staatsexamen",
+]
+[faculty.institutes]
+"Institut für Germanistik" = [
+  "Neuere Deutsche Literatur | Lyrik nach 1945 | Reiseliteratur | Literatur und Migration",
+  "Ältere Deutsche Literatur | Minnesang | Heldenepik | Handschriftenkunde",
+  "Deutsche Sprachwissenschaft | Dialekte | Sprachwandel | Gesprächsanalyse",
+  "Didaktik der Deutschen Sprache | Leseförderung | Schreiben lernen | Deutsch als Zweitsprache",
+]
+"Institut für Fremdsprachliche Philologien" = [
+  "Englische Literatur | Viktorianische Romane | Postkoloniale Literaturen | Shakespeare auf der Bühne",
+  "Romanische Sprachen | Sprachkontakt | Mehrsprachigkeit | Phonetik",
+  "Slawische Kulturen | Exilliteratur | Volkserzählungen | Film in Osteuropa",
+  "Übersetzungswissenschaft | Literarisches Übersetzen | Untertitelung | Fachkommunikation",
+]
+"Institut für Geschichte" = [
+  "Alte Geschichte | Römische Provinzen | Griechische Inschriften | Antike Wirtschaft",
+  "Mittelalterliche Geschichte | Städte und Zünfte | Klosterarchive | Urkundenlehre",
+  "Neuere Geschichte | Industrialisierung | Koloniale Sammlungen | Frauenbewegungen",
+  "Zeitgeschichte | Deutsche Teilung | Oral History | Umweltgeschichte",
+  "Archäologie | Siedlungsgrabungen | Keramikanalyse | Unterwasserarchäologie",
+]
+"Institut für Philosophie" = [
+  "Praktische Philosophie | Tierethik | Politische Freiheit | Verantwortung",
+  "Theoretische Philosophie | Erkenntnistheorie | Philosophie des Geistes | Wissenschaftstheorie",
+  "Geschichte der Philosophie | Aristoteles | Kants Kritiken | Philosophie der Aufklärung",
+]
+"Institut für Kunst und Musik" = [
+  "Kunstgeschichte | Glasmalerei | Plakatkunst | Provenienzforschung",
+  "Musikwissenschaft | Kammermusik | Musik und Politik | Historische Aufnahmen",
+  "Digitale Geisteswissenschaften | Digitale Editionen | Netzwerkanalyse | Kartierung historischer Orte",
+]
+
+[[faculty]]
+id = "sozialwissenschaften"
+name = "Fakultät für Sozial- und Bildungswissenschaften"
+tag = "Sozialwissenschaften"
+image = "sozialwissenschaften"
+alt = "Einander überlappende Kreise in Rot, Gelb, Blau und Weiß"
+intro = "Wie leben, lernen und entscheiden wir gemeinsam? Wir beobachten, befragen und mischen uns ein."
+programmes = [
+  "Soziologie | B.A.", "Soziologie | M.A.", "Politikwissenschaft | B.A.", "Politikwissenschaft | M.A.",
+  "Psychologie | B.Sc.", "Psychologie | M.Sc.", "Erziehungswissenschaft | B.A.", "Erziehungswissenschaft | M.A.",
+  "Soziale Arbeit | B.A.", "Kommunikationswissenschaft | B.A.", "Grundschullehramt | Staatsexamen", "Sportwissenschaft | B.Sc.",
+]
+[faculty.institutes]
+"Institut für Soziologie" = [
+  "Soziale Ungleichheit | Bildungsaufstiege | Vermögensverteilung | Armut in Städten",
+  "Stadtsoziologie | Nachbarschaften | Verdrängung | Öffentliche Plätze",
+  "Empirische Sozialforschung | Fragebogenentwicklung | Qualitative Interviews | Längsschnittstudien",
+]
+"Institut für Politikwissenschaft" = [
+  "Politische Theorie | Demokratietheorien | Bürgerbeteiligung | Öffentlichkeit",
+  "Vergleichende Politikwissenschaft | Wahlforschung | Parteiensysteme | Koalitionen",
+  "Internationale Beziehungen | Friedensforschung | Klimadiplomatie | Internationale Organisationen",
+]
+"Institut für Psychologie" = [
+  "Allgemeine Psychologie | Aufmerksamkeit | Entscheidungsprozesse | Wahrnehmung",
+  "Entwicklungspsychologie | Bindung | Jugendalter | Altern und Gedächtnis",
+  "Klinische Psychologie | Angststörungen | Psychotherapieforschung | Online-Interventionen",
+  "Arbeitspsychologie | Schichtarbeit | Gesunde Führung | Pausengestaltung",
+]
+"Institut für Erziehungswissenschaft" = [
+  "Schulpädagogik | Unterrichtsqualität | Inklusion | Jahrgangsübergreifendes Lernen",
+  "Erwachsenenbildung | Grundbildung | Lernen im Beruf | Volkshochschulen",
+  "Frühkindliche Bildung | Sprachförderung | Spielräume | Übergänge in die Schule",
+  "Medienpädagogik | Medienkompetenz | Lernvideos | Computerspiele",
+]
+"Institut für Kommunikation und Sport" = [
+  "Kommunikationswissenschaft | Lokaljournalismus | Falschmeldungen | Wissenschaftskommunikation",
+  "Sportwissenschaft | Trainingslehre | Bewegungsanalyse | Sport im Alter",
+  "Soziale Arbeit | Jugendhilfe | Wohnungslosigkeit | Quartiersarbeit",
+]
+
+[[faculty]]
+id = "umweltwissenschaften"
+name = "Fakultät für Umweltwissenschaften"
+tag = "Umweltwissenschaften"
+image = "umwelt"
+alt = "Hügellandschaft mit Bäumen und Fluss unter einer großen Sonne"
+intro = "Boden, Wasser, Wald und Klima vor der eigenen Tür: Die Auen am Fluss sind unser größtes Labor."
+programmes = [
+  "Umweltwissenschaften | B.Sc.", "Umweltwissenschaften | M.Sc.", "Geographie | B.Sc.", "Geographie | M.Sc.",
+  "Geologie | B.Sc.", "Geowissenschaften | M.Sc.", "Forstwissenschaft | B.Sc.", "Forstwissenschaft | M.Sc.",
+  "Agrarwissenschaften | B.Sc.", "Klima und Gesellschaft | M.Sc.", "Landschaftsplanung | M.Sc.",
+]
+[faculty.institutes]
+"Institut für Ökologie" = [
+  "Gewässerökologie | Auenrenaturierung | Wasserinsekten | Nährstoffkreisläufe",
+  "Vegetationsökologie | Artenreiche Wiesen | Neophyten | Moore",
+  "Naturschutz | Biotopverbund | Wiederansiedlung | Naturschutz mit Freiwilligen",
+]
+"Institut für Geographie" = [
+  "Physische Geographie | Bodenerosion | Flussläufe | Gletscherrückgang",
+  "Humangeographie | Mobilität | Ernährungssysteme | Schrumpfende Städte",
+  "Fernerkundung | Satellitenbilder | Drohnenkartierung | Geoinformationssysteme",
+]
+"Institut für Geowissenschaften" = [
+  "Geologie | Sedimentgesteine | Kartierkurs | Erdgeschichte",
+  "Hydrogeologie | Grundwasserneubildung | Karstquellen | Schadstofftransport",
+  "Geophysik | Seismologie | Bodenradar | Erdwärme",
+]
+"Institut für Klima und Atmosphäre" = [
+  "Meteorologie | Starkregen | Wettermodelle | Stadtklima",
+  "Klimaforschung | Klimamodelle | Baumringe | Extremereignisse",
+  "Luftreinhaltung | Feinstaub | Messnetze | Emissionen aus dem Verkehr",
+]
+"Institut für Wald- und Agrarwissenschaften" = [
+  "Waldbau | Mischwälder | Waldumbau | Naturverjüngung",
+  "Pflanzenbau | Fruchtfolgen | Bewässerung | Alte Getreidesorten",
+  "Bodenkunde | Humusaufbau | Bodenleben | Verdichtung",
+  "Agrarökonomie | Direktvermarktung | Hofnachfolge | Agrarförderung",
+]
