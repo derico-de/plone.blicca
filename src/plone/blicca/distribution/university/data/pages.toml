@@ -1,0 +1,606 @@
+# The pages outside the faculties, parents first. `markup.py` explains the text format.
+
+[[page]]
+path = "universitaet"
+title = "Universität"
+description = "Eine Volluniversität an der Aue: jung gegründet, breit aufgestellt und eng mit der Region verbunden."
+image = "campus"
+alt = "Universitätsgebäude hinter einer Wiese am Fluss"
+body = """
+Die Universität Auenstadt wurde 1971 gegründet, weil in der Region Ärztinnen, Lehrer und Ingenieurinnen fehlten. Heute verteilen sich neun Fakultäten auf zwei Ufer. Wer morgens über die Fußgängerbrücke geht, trifft unterwegs Menschen aus der Physik, der Musikwissenschaft und der Pflege.
+
+## Was uns ausmacht
+
+- Kurze Wege: Vom Labor zur Bibliothek sind es sechs Minuten zu Fuß.
+- Lehre in kleinen Gruppen ab dem ersten Semester.
+- Forschung, die vor Ort beginnt und international gelesen wird.
+- Offene Türen: Viele Vorträge und Sammlungen stehen der Stadt offen.
+"""
+cta = ["Zahlen und Fakten", "universitaet/zahlen", "Campus entdecken", "universitaet/campus"]
+
+[[page]]
+path = "universitaet/leitbild"
+title = "Leitbild"
+description = "Worauf wir uns geeinigt haben: Neugier, Sorgfalt und Verantwortung."
+body = """
+Das Leitbild ist 2019 in einem offenen Verfahren entstanden. Studierende, Beschäftigte und Bürgerinnen und Bürger haben daran mitgeschrieben.
+
+## Wir forschen mit Sorgfalt
+
+Wir veröffentlichen auch Ergebnisse, die unseren Erwartungen widersprechen. Daten und Programme stellen wir offen bereit, sofern keine Rechte Dritter dagegensprechen.
+
+## Wir lehren auf Augenhöhe
+
+Gute Lehre rechnet mit Rückfragen. Wir nehmen Kritik ernst und zeigen, was sich dadurch verändert hat.
+
+## Wir übernehmen Verantwortung
+
+Bis 2035 wollen wir den Campus klimaneutral betreiben. Jede Fakultät berichtet dazu jährlich über ihren Stand.
+"""
+
+[[page]]
+path = "universitaet/praesidium"
+title = "Präsidium"
+description = "Das Präsidium leitet die Universität und vertritt sie nach außen."
+body = """
+Das Präsidium trifft sich dienstags. Tagesordnung und Beschlüsse sind im Intranet abrufbar, Beschlüsse von allgemeinem Interesse veröffentlichen wir unter [Aktuelles](aktuelles).
+
+| Ressort | Aufgaben |
+| Leitung | Strategie, Berufungen, Außenvertretung |
+| Studium und Lehre | Studienangebot, Prüfungswesen, Lehrpreise |
+| Forschung und Transfer | Forschungsförderung, Kooperationen, Gründungen |
+| Verwaltung und Finanzen | Haushalt, Personal, Gebäude |
+"""
+
+[[page]]
+path = "universitaet/geschichte"
+title = "Geschichte"
+description = "Vom Lehrbetrieb in einer Tuchfabrik zur Volluniversität mit neun Fakultäten."
+image = "bibliothek"
+alt = "Regale voller Bücher in Rot, Gelb, Blau und Weiß"
+body = """
+## 1971: Vorlesung zwischen Webstühlen
+
+Die ersten 412 Studierenden hörten Mathematik in einer stillgelegten Tuchfabrik. Die Heizung fiel im Dezember aus, die Vorlesung nicht.
+
+## 1984: Der Sprung über den Fluss
+
+Mit dem Neubau der Naturwissenschaften zog die Universität auf das linke Ufer. Die Fußgängerbrücke folgte zwei Jahre später.
+
+## 1998: Medizin und Pflege unter einem Dach
+
+Die Fakultät für Medizin nahm als eine der ersten einen pflegewissenschaftlichen Studiengang auf.
+
+## 2013: Hochwasser im Magazin
+
+Das Hochwasser erreichte die Bibliothek. Freiwillige trugen in einer Nacht 38.000 Bände in den ersten Stock.
+
+## 2021: Fünfzig Jahre
+
+Zum Jubiläum öffneten alle Fakultäten ihre Sammlungen für die Stadt. Daraus ist die jährliche Nacht der Wissenschaft entstanden.
+"""
+
+[[page]]
+path = "universitaet/zahlen"
+title = "Zahlen und Fakten"
+description = "Die Universität Auenstadt im Überblick."
+body = """
+| Kennzahl | Wert |
+| Studierende | 18.640 |
+| Studierende im ersten Fachsemester | 3.120 |
+| Beschäftigte | 2.410 |
+| Fakultäten | 9 |
+| Bände in der Bibliothek | 1,9 Millionen |
+| Partnerhochschulen | 164 |
+| Drittmittel im Jahr | 71 Millionen Euro |
+
+Alle Angaben beziehen sich auf das Wintersemester 2025/26. Sie sind, wie die ganze Universität, für diese Demo erfunden.
+"""
+
+[[page]]
+path = "universitaet/campus"
+title = "Campus"
+description = "Zwei Ufer, eine Brücke und eine Wiese, auf der im Sommer Seminare stattfinden."
+image = "campus"
+alt = "Universitätsgebäude hinter einer Wiese am Fluss"
+body = """
+## Rechtes Ufer
+
+Hier liegen Verwaltung, Bibliothek, Rechts- und Wirtschaftswissenschaften, Geisteswissenschaften und Sozialwissenschaften.
+
+## Linkes Ufer
+
+Naturwissenschaften, Informatik, Ingenieurwissenschaften und Umweltwissenschaften teilen sich Werkstätten und Labore. Das Klinikum schließt im Süden an.
+
+## Anreise
+
+- Buslinie 4 bis Haltestelle „Universität“, tagsüber alle zehn Minuten
+- Buslinie 9 bis Haltestelle „Klinikum Süd“
+- Mit dem Rad über den Auenweg, überdachte Stellplätze an jedem Gebäude
+
+Hinweise zur [Barrierefreiheit](service/barrierefreiheit) haben wir für jedes Gebäude gesammelt.
+"""
+
+[[page]]
+path = "universitaet/nachhaltigkeit"
+title = "Nachhaltigkeit"
+description = "Unser Weg zu einem klimaneutralen Campus bis 2035."
+image = "umwelt"
+alt = "Hügellandschaft mit Bäumen und Fluss unter einer großen Sonne"
+body = """
+Seit 2022 deckt der Campus ein Drittel seines Strombedarfs von den eigenen Dächern. Die Abwärme des Rechenzentrums heizt die Bibliothek.
+
+## Nächste Schritte
+
+1. Sanierung der Laborlüftung in der Chemie
+2. Umstellung der Dienstwagen auf Fahrräder und Elektroautos
+3. Entsiegelung des Parkplatzes am rechten Ufer
+
+Fachlich begleitet wird das Vorhaben von der [Fakultät für Umweltwissenschaften](fakultaeten/umweltwissenschaften).
+"""
+
+[[page]]
+path = "universitaet/karriere"
+title = "Arbeiten an der Universität"
+description = "Stellen in Wissenschaft, Technik und Verwaltung sowie Ausbildungsplätze."
+body = """
+Wir bilden in elf Berufen aus, von der Feinwerkmechanik bis zur Bibliothek. Ausgeschriebene Stellen findest du bei den Meldungen unter [Aktuelles](aktuelles).
+
+## Was wir bieten
+
+- Gleitzeit und mobiles Arbeiten, wo es die Aufgabe zulässt
+- Kita mit 90 Plätzen am rechten Ufer
+- Weiterbildung in Sprachen, Software und Führung
+- Hochschulsport zum Tarif für Studierende
+"""
+
+[[page]]
+path = "studium"
+title = "Studium"
+description = "Finde das Fach, das zu dir passt, und die Menschen, die dir beim Einstieg helfen."
+image = "hoersaal"
+alt = "Hörsaal mit besetzten Reihen vor einer Tafel"
+body = """
+Über hundert Studiengänge stehen zur Wahl, vom Staatsexamen in Medizin bis zum Master in Digital Humanities. Viele lassen sich in Teilzeit studieren.
+
+## In drei Schritten ins Studium
+
+1. Stöbere in den [Studiengängen](studium/studiengaenge) und lies die Beschreibungen.
+2. Sprich mit der [Studienberatung](studium/beratung), wenn du zwischen Fächern schwankst.
+3. [Bewirb dich](studium/bewerbung) online. Für zulassungsfreie Fächer reicht die Einschreibung.
+"""
+cta = ["Studiengang suchen", "studium/studiengaenge", "Beratung vereinbaren", "studium/beratung"]
+
+[[page]]
+path = "studium/studiengaenge"
+title = "Studiengänge"
+description = "Alle Studiengänge auf einen Blick. Suche nach einem Stichwort oder wähle Abschluss und Fachrichtung."
+body = ""
+
+[[page]]
+path = "studium/bewerbung"
+title = "Bewerbung und Einschreibung"
+description = "Fristen, Unterlagen und die häufigsten Fragen zur Bewerbung."
+body = """
+| Studienbeginn | Zulassungsbeschränkt | Zulassungsfrei |
+| Wintersemester | 15. Juli | 30. September |
+| Sommersemester | 15. Januar | 31. März |
+
+## Häufige Fragen
+
+? Welche Unterlagen brauche ich?
+  Hochschulzugangsberechtigung, Nachweis der Krankenversicherung und ein Lichtbild. Für Masterstudiengänge kommt das Abschlusszeugnis des ersten Studiums dazu.
+
+? Kann ich mich für mehrere Fächer bewerben?
+  Ja, für bis zu drei zulassungsbeschränkte Studiengänge. Die Reihenfolge deiner Wünsche legst du im Portal fest.
+
+? Mein Zeugnis kommt erst nach der Frist. Was nun?
+  Bewirb dich mit den Noten, die vorliegen, und reiche das Zeugnis bis zur Einschreibung nach.
+
+? Gibt es Studiengebühren?
+  Nein. Pro Semester fällt ein Beitrag an, in dem das Ticket für Bus und Bahn enthalten ist.
+"""
+cta = ["Zu den Studiengängen", "studium/studiengaenge", "Frage stellen", "studium/beratung"]
+
+[[page]]
+path = "studium/beratung"
+title = "Studienberatung"
+description = "Vertraulich, kostenlos und ergebnisoffen: Wir helfen bei Studienwahl, Fachwechsel und Zweifeln."
+body = """
+## Offene Sprechstunde
+
+**Dienstag und Donnerstag** 13 bis 16 Uhr, Haus A, Raum 0.12. Eine Anmeldung ist nicht nötig.
+
+## Termin vereinbaren
+
+Für längere Gespräche nehmen wir uns eine Stunde Zeit, vor Ort oder per Video. Schreib an studienberatung@uni-auenstadt.example.
+
+## Weitere Anlaufstellen
+
+- [Psychologische Beratung](service/psychologische-beratung) bei Prüfungsangst und persönlichen Krisen
+- [Finanzierung](studium/finanzierung) mit Hinweisen zu BAföG und Stipendien
+- [International Office](international) für Studierende aus dem Ausland
+"""
+
+[[page]]
+path = "studium/pruefungen"
+title = "Prüfungen"
+description = "Anmeldung, Rücktritt und Nachteilsausgleich."
+body = """
+Die Anmeldung zu Prüfungen läuft im Wintersemester vom 1. bis 20. Dezember, im Sommersemester vom 1. bis 20. Juni.
+
+## Rücktritt
+
+Bis sieben Tage vor der Prüfung kannst du dich ohne Angabe von Gründen abmelden. Danach brauchst du ein Attest.
+
+## Nachteilsausgleich
+
+Wer wegen einer Behinderung oder chronischen Erkrankung mehr Zeit oder andere Bedingungen braucht, stellt einen formlosen Antrag beim Prüfungsamt. Die [Beratung zur Barrierefreiheit](service/barrierefreiheit) unterstützt dabei.
+"""
+
+[[page]]
+path = "studium/finanzierung"
+title = "Studienfinanzierung"
+description = "BAföG, Stipendien und Jobs auf dem Campus."
+body = """
+## BAföG
+
+Stelle den Antrag so früh wie möglich, denn gezahlt wird frühestens ab dem Monat der Antragstellung.
+
+## Stipendien
+
+Die Universität vergibt jedes Jahr rund 120 Stipendien. Neben den Noten zählen Engagement und persönliche Umstände.
+
+## Arbeiten neben dem Studium
+
+Lehrstühle, Bibliothek und Rechenzentrum suchen regelmäßig studentische Hilfskräfte.
+"""
+
+[[page]]
+path = "studium/erstsemester"
+title = "Für Erstsemester"
+description = "Alles für die erste Woche: Stundenplan, Ausweis, Ersti-Tage."
+image = "hoersaal"
+alt = "Hörsaal mit besetzten Reihen vor einer Tafel"
+body = """
+Die Orientierungswoche beginnt am Montag vor Vorlesungsbeginn. Studierende aus höheren Semestern zeigen dir Gebäude, Mensa und die besten Lernplätze.
+
+## Checkliste
+
+- Studierendenausweis abholen und in der [Bibliothek](service/bibliothek) freischalten
+- Zugang des [Rechenzentrums](service/rechenzentrum) aktivieren
+- Stundenplan mit der Fachschaft durchgehen
+- Beim [Hochschulsport](service/hochschulsport) anmelden, bevor die Kurse voll sind
+"""
+
+[[page]]
+path = "studium/promotion"
+title = "Promotion"
+description = "Wege zum Doktortitel, einzeln oder im Graduiertenkolleg."
+body = """
+Etwa 900 Menschen promovieren an der Universität Auenstadt. Die Zulassung regelt jede Fakultät in ihrer Promotionsordnung.
+
+## Betreuung
+
+Zu Beginn schließt du mit zwei Betreuenden eine Vereinbarung über Zeitplan, Austausch und Zwischenziele ab.
+
+## Begleitprogramm
+
+Kurse zu wissenschaftlichem Schreiben, Forschungsdaten und Projektleitung sind für Promovierende kostenlos.
+"""
+
+[[page]]
+path = "studium/gasthoerende"
+title = "Gasthörende und Seniorenstudium"
+description = "Vorlesungen besuchen ohne Prüfung und ohne Altersgrenze."
+body = """
+Mehr als 400 Vorlesungen stehen Gasthörenden offen. Der Beitrag beträgt 90 Euro im Semester.
+
+Das Seniorenstudium bietet zusätzlich eigene Seminare, Exkursionen und einen Lesekreis in der [Bibliothek](service/bibliothek).
+"""
+
+[[page]]
+path = "forschung"
+title = "Forschung"
+description = "Von der Auenwiese bis zur Quantenoptik: woran wir arbeiten und mit wem."
+image = "labor"
+alt = "Vier Laborkolben mit farbigen Flüssigkeiten"
+body = """
+Forschung an der Universität Auenstadt hält sich selten an Fachgrenzen. Vier Schwerpunkte bringen Lehrstühle aus allen Fakultäten zusammen.
+"""
+cta = ["Alle Projekte", "forschung/projekte", "Schwerpunkte", "forschung/schwerpunkte"]
+
+[[page]]
+path = "forschung/schwerpunkte"
+title = "Forschungsschwerpunkte"
+description = "Vier Themen, an denen mehrere Fakultäten gemeinsam arbeiten."
+body = ""
+
+[[page]]
+path = "forschung/schwerpunkte/fluss-und-landschaft"
+title = "Fluss und Landschaft"
+description = "Wie Auen Hochwasser bremsen, Arten schützen und Städte kühlen."
+image = "umwelt"
+alt = "Hügellandschaft mit Bäumen und Fluss unter einer großen Sonne"
+body = """
+Auf zwölf Quadratkilometern renaturierter Aue messen wir seit 2009 Wasserstand, Bodenfeuchte und Artenvielfalt. Der Datensatz steht allen offen.
+
+Beteiligt sind [Umweltwissenschaften](fakultaeten/umweltwissenschaften), [Ingenieurwissenschaften](fakultaeten/ingenieurwissenschaften) und [Rechtswissenschaft](fakultaeten/rechtswissenschaft).
+"""
+
+[[page]]
+path = "forschung/schwerpunkte/verlaessliche-systeme"
+title = "Verlässliche Systeme"
+description = "Software, Netze und Maschinen, auf die sich Menschen verlassen können."
+image = "informatik"
+alt = "Netz aus verbundenen Knoten in Gelb, Rot, Blau und Weiß"
+body = """
+Wenn Software Bremsen steuert oder Diagnosen vorschlägt, muss sie nachvollziehbar sein. Wir entwickeln Prüfverfahren und erproben sie mit Betrieben aus der Region.
+
+Beteiligt sind [Informatik](fakultaeten/informatik), [Ingenieurwissenschaften](fakultaeten/ingenieurwissenschaften) und [Medizin](fakultaeten/medizin).
+"""
+
+[[page]]
+path = "forschung/schwerpunkte/gesund-altern"
+title = "Gesund altern"
+description = "Was Menschen brauchen, um lange selbstbestimmt zu leben."
+image = "medizin"
+alt = "Rote Pulslinie zwischen hellen Zellen"
+body = """
+Rund 3.000 Menschen aus Auenstadt nehmen an unserer Langzeitstudie teil. Alle zwei Jahre kommen sie zu Bewegungstests, Gesprächen und Blutabnahmen.
+
+Beteiligt sind [Medizin](fakultaeten/medizin), [Sozial- und Bildungswissenschaften](fakultaeten/sozialwissenschaften) und [Wirtschaftswissenschaften](fakultaeten/wirtschaftswissenschaften).
+"""
+
+[[page]]
+path = "forschung/schwerpunkte/erinnern-und-erzaehlen"
+title = "Erinnern und Erzählen"
+description = "Wie Gesellschaften Vergangenheit bewahren, umdeuten und weitergeben."
+image = "geisteswissenschaften"
+alt = "Aufgeschlagenes Buch mit gestaffelten Seiten in Rot, Gelb und Creme"
+body = """
+Briefe, Tonbänder, Plakate und Chatverläufe: Wir sammeln Zeugnisse des Alltags und machen sie digital zugänglich.
+
+Beteiligt sind [Geisteswissenschaften](fakultaeten/geisteswissenschaften), [Sozial- und Bildungswissenschaften](fakultaeten/sozialwissenschaften) und [Informatik](fakultaeten/informatik).
+"""
+
+[[page]]
+path = "forschung/projekte"
+title = "Forschungsprojekte"
+description = "Laufende und abgeschlossene Projekte. Filtere nach Fachrichtung und Förderung oder suche nach einem Thema."
+body = ""
+
+[[page]]
+path = "forschung/forschungsdaten"
+title = "Forschungsdaten"
+description = "Daten sichern, beschreiben und teilen."
+body = """
+Das Team Forschungsdaten hilft bei Datenmanagementplänen und betreibt das Repositorium der Universität.
+
+? Wann muss ich mich kümmern?
+  Am besten vor der ersten Messung. Viele Förderer verlangen den Datenmanagementplan schon im Antrag.
+
+? Welche Formate sind geeignet?
+  Offene Formate wie CSV, TIFF oder PDF/A. Für Spezialformate legen wir eine lesbare Kopie ab.
+
+? Wie lange bleiben Daten erhalten?
+  Mindestens zehn Jahre. Jeder Datensatz erhält eine dauerhafte Kennung.
+"""
+
+[[page]]
+path = "forschung/transfer"
+title = "Transfer und Gründung"
+description = "Aus Ergebnissen werden Produkte, Vereine und Firmen."
+body = """
+Das Gründungsbüro begleitet jedes Jahr rund 40 Vorhaben. Es vermittelt Räume, Patentberatung und erste Kundschaft.
+
+Unternehmen aus der Region erreichen uns über die Lehrstühle oder zentral unter transfer@uni-auenstadt.example.
+"""
+
+[[page]]
+path = "forschung/ethik"
+title = "Ethikkommission"
+description = "Beratung und Prüfung von Vorhaben mit Menschen, Tieren und sensiblen Daten."
+body = """
+Die Kommission tagt am ersten Mittwoch im Monat. Anträge müssen drei Wochen vorher vollständig vorliegen.
+
+- Beschreibung des Vorhabens auf höchstens zehn Seiten
+- Informationsblatt und Einwilligung für Teilnehmende
+- Konzept zum Schutz der Daten
+"""
+
+[[page]]
+path = "fakultaeten"
+title = "Fakultäten"
+description = "Neun Fakultäten, 43 Institute und 160 Lehrstühle."
+body = ""
+
+[[page]]
+path = "personen"
+title = "Personen"
+description = "Das Verzeichnis aller Lehrenden und Beschäftigten. Suche nach Namen, Themen oder Fachrichtungen."
+body = ""
+
+[[page]]
+path = "aktuelles"
+title = "Aktuelles"
+description = "Meldungen aus Forschung, Studium und Campusleben."
+body = ""
+
+[[page]]
+path = "veranstaltungen"
+title = "Veranstaltungen"
+description = "Vorträge, Tagungen, Führungen und Infotage. Die meisten Termine sind öffentlich und kostenlos."
+body = ""
+
+[[page]]
+path = "service"
+title = "Service"
+description = "Bibliothek, Technik, Beratung und alles, was den Alltag leichter macht."
+body = ""
+
+[[page]]
+path = "service/bibliothek"
+title = "Universitätsbibliothek"
+description = "1,9 Millionen Bände, 1.100 Arbeitsplätze und offene Türen bis Mitternacht."
+image = "bibliothek"
+alt = "Regale voller Bücher in Rot, Gelb, Blau und Weiß"
+body = """
+| Bereich | Öffnungszeiten |
+| Lesesäle | täglich 8 bis 24 Uhr |
+| Ausleihe und Auskunft | Montag bis Freitag 9 bis 19 Uhr |
+| Sondersammlungen | Dienstag bis Donnerstag 10 bis 16 Uhr |
+
+## Häufige Fragen
+
+? Kann ich ohne Universitätsausweis ausleihen?
+  Ja. Wer in der Region wohnt, erhält gegen Vorlage des Personalausweises einen kostenlosen Bibliotheksausweis.
+
+? Wie lange darf ich ein Buch behalten?
+  Vier Wochen, mit Verlängerung bis zu drei Monate, solange niemand vormerkt.
+
+? Gibt es Räume für Gruppen?
+  Es gibt 24 Gruppenräume. Sie lassen sich bis zu sieben Tage im Voraus buchen.
+"""
+
+[[page]]
+path = "service/rechenzentrum"
+title = "Rechenzentrum"
+description = "WLAN, E-Mail, Speicherplatz und Hilfe, wenn nichts mehr geht."
+image = "informatik"
+alt = "Netz aus verbundenen Knoten in Gelb, Rot, Blau und Weiß"
+body = """
+Die Servicetheke im Haus R ist werktags von 9 bis 17 Uhr besetzt. Störungen meldest du unter support@uni-auenstadt.example.
+
+## Dienste
+
+- WLAN auf dem gesamten Campus
+- 100 Gigabyte Speicherplatz für alle Angehörigen
+- Videokonferenzen auf eigenen Servern
+- Rechencluster für Forschungsprojekte
+"""
+
+[[page]]
+path = "service/mensa"
+title = "Mensa und Cafés"
+description = "Drei Küchen, fünf Cafés und täglich ein veganes Gericht."
+body = """
+| Ort | Geöffnet |
+| Mensa am Fluss | 11 bis 14.30 Uhr |
+| Mensa Klinikum | 11 bis 15 Uhr |
+| Café Webstuhl | 8 bis 18 Uhr |
+
+Gemüse und Brot stammen überwiegend von Höfen aus dem Umland.
+"""
+
+[[page]]
+path = "service/hochschulsport"
+title = "Hochschulsport"
+description = "Von Aikido bis Zirkeltraining: 140 Kurse in jedem Semester."
+body = """
+Die Anmeldung öffnet am zweiten Montag der Vorlesungszeit um 18 Uhr. Rudern, Klettern und Yoga sind oft nach wenigen Minuten ausgebucht.
+
+Fachlich beraten uns die Kolleginnen und Kollegen der [Sozial- und Bildungswissenschaften](fakultaeten/sozialwissenschaften).
+"""
+
+[[page]]
+path = "service/sprachenzentrum"
+title = "Sprachenzentrum"
+description = "Kurse in 16 Sprachen, Prüfungen und Schreibberatung."
+body = """
+Einstufungstests finden in der Woche vor Vorlesungsbeginn statt. Für Deutsch als Fremdsprache gibt es zusätzlich Intensivkurse in der vorlesungsfreien Zeit.
+"""
+
+[[page]]
+path = "service/barrierefreiheit"
+title = "Barrierefreiheit"
+description = "Zugänge, Hilfsmittel und Beratung für ein Studium ohne Hürden."
+body = """
+Alle Hörsäle am rechten Ufer sind stufenlos erreichbar. Im Altbau der Chemie führt der Weg über den Aufzug im Innenhof.
+
+## Angebote
+
+- Leihgeräte wie Bildschirmlesegeräte und Hörverstärker
+- Umsetzung von Lehrmaterial in zugängliche Formate
+- Ruheräume in der [Bibliothek](service/bibliothek) und im Haus A
+- Beratung zum Nachteilsausgleich bei [Prüfungen](studium/pruefungen)
+"""
+
+[[page]]
+path = "service/psychologische-beratung"
+title = "Psychologische Beratung"
+description = "Gespräche bei Prüfungsangst, Überlastung und persönlichen Krisen."
+body = """
+Die Beratung ist kostenlos und unterliegt der Schweigepflicht. Einen ersten Termin gibt es in der Regel innerhalb von zwei Wochen.
+
+In einer akuten Krise erreichst du den ärztlichen Bereitschaftsdienst unter 116 117 und den Notruf unter 112.
+"""
+
+[[page]]
+path = "service/wohnen"
+title = "Wohnen"
+description = "Wohnheime, private Zimmer und Tipps für die Suche."
+body = """
+Das Studierendenwerk vermietet 2.300 Zimmer in sieben Wohnheimen. Bewirb dich gleich nach der Zusage, die Warteliste ist zum Wintersemester lang.
+
+? Was kostet ein Zimmer im Wohnheim?
+  Zwischen 260 und 390 Euro im Monat, Strom und Internet inklusive.
+
+? Gibt es Wohnungen für Familien?
+  Ja, 84 Wohnungen im Wohnheim am Auenweg sind für Studierende mit Kindern reserviert.
+"""
+
+[[page]]
+path = "international"
+title = "International"
+description = "Auslandssemester, Partnerhochschulen und Ankommen in Auenstadt."
+image = "campus"
+alt = "Universitätsgebäude hinter einer Wiese am Fluss"
+body = """
+Menschen aus 112 Ländern studieren und forschen in Auenstadt. Das International Office hilft bei Visum, Wohnungssuche und den ersten Wegen in der Stadt.
+
+## Ins Ausland
+
+Mit 164 Partnerhochschulen bestehen Abkommen. Plane etwa ein Jahr Vorlauf ein und sprich früh mit deiner Fakultät über die Anerkennung von Leistungen.
+
+## Nach Auenstadt
+
+Das Tandemprogramm bringt neue Studierende mit Menschen zusammen, die den Campus schon kennen.
+"""
+
+[[page]]
+path = "kontakt"
+title = "Kontakt"
+description = "So erreichst du die Universität Auenstadt."
+hidden = true
+body = """
+**Universität Auenstadt**
+Am Tuchmacherufer 1
+00000 Auenstadt
+
+E-Mail: info@uni-auenstadt.example
+
+Einzelne Beschäftigte findest du im [Personenverzeichnis](personen), Fragen zum Studium beantwortet die [Studienberatung](studium/beratung).
+"""
+
+[[page]]
+path = "impressum"
+title = "Impressum"
+description = "Angaben zum Anbieter und Hinweis zu dieser Demo."
+hidden = true
+body = """
+## Diese Universität gibt es nicht
+
+Die Universität Auenstadt ist frei erfunden. Personen, Projekte, Zahlen und Veranstaltungen dienen als Beispielinhalt für Plone Blicca. Übereinstimmungen mit echten Personen oder Einrichtungen sind zufällig.
+
+Ersetze diese Seite durch dein eigenes Impressum, bevor du die Website veröffentlichst.
+"""
+
+[[page]]
+path = "datenschutz"
+title = "Datenschutz"
+description = "Platzhalter für die Datenschutzerklärung."
+hidden = true
+body = """
+Diese Seite ist ein Platzhalter. Beschreibe hier, welche Daten deine Website verarbeitet, zu welchem Zweck und auf welcher Rechtsgrundlage.
+"""

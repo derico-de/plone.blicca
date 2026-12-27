@@ -2,6 +2,8 @@
 
 ## 1.0.0a1 (unreleased)
 
+- Offer a second German demo: a fictional university with more than 5,000 items.
+  Choose it as the **Example Site** or run `invoke create-site --demo university`.
 - Offer an optional German bakery demo with nested Aurora pages, illustrated
   recipes, a filterable listing and sourdough guides.
 - Show the distribution as **Plone Blicca with Blocks** in the Add Site chooser.

@@ -39,8 +39,24 @@
       "setup_content": {
         "type": "boolean",
         "title": "Create Example Content",
-        "description": "Add a German sourdough bakery site with recipes and baking guides.",
+        "description": "Fill the new site with one of the German example sites below.",
         "default": false
+      },
+      "example_content": {
+        "type": "string",
+        "title": "Example Site",
+        "description": "The bakery has 17 pages. The university has more than 5,000 items and takes about two minutes to create.",
+        "default": "bakery",
+        "oneOf": [
+          {
+            "const": "bakery",
+            "title": "Sourdough bakery"
+          },
+          {
+            "const": "university",
+            "title": "University"
+          }
+        ]
       }
     }
   },

@@ -1,0 +1,26 @@
+first_names = [
+  "Aaliyah", "Adrian", "Agnieszka", "Ahmet", "Alexandra", "Aline", "Amir", "Ana", "Andreas", "Anja", "Annika", "Anton",
+  "Astrid", "Aylin", "Barbara", "Bastian", "Beate", "Benjamin", "Birgit", "Björn", "Carla", "Carsten", "Cem", "Charlotte",
+  "Chiara", "Christoph", "Clara", "Daniel", "David", "Dilara", "Dörte", "Elena", "Elias", "Emre", "Esra", "Eva",
+  "Fabian", "Fatma", "Felix", "Florian", "Franziska", "Frieda", "Gabriel", "Georg", "Greta", "Hannah", "Hans", "Helene",
+  "Henrik", "Ida", "Ines", "Ingo", "Irina", "Jakob", "Jana", "Jasmin", "Jens", "Johanna", "Jonas", "Jörg",
+  "Judith", "Jürgen", "Karim", "Karla", "Katharina", "Kübra", "Lars", "Laura", "Lea", "Lena", "Leon", "Leyla",
+  "Lina", "Lukas", "Magdalena", "Malte", "Maria", "Markus", "Marta", "Matthias", "Max", "Mehmet", "Mia", "Michael",
+  "Mira", "Moritz", "Nadia", "Nele", "Nico", "Nora", "Olga", "Oliver", "Omar", "Paul", "Paula", "Petra",
+  "Philipp", "Rahel", "Ralf", "Rebecca", "Robert", "Ronja", "Rosa", "Samuel", "Sara", "Sebastian", "Selma", "Simon",
+  "Sofia", "Sönke", "Stefan", "Susanne", "Tarek", "Theresa", "Thomas", "Tobias", "Ulrike", "Viktor", "Yusuf", "Zoe",
+]
+last_names = [
+  "Abel", "Acar", "Albers", "Alkan", "Arndt", "Aydın", "Bachmann", "Bäcker", "Bauer", "Baumann", "Beck", "Becker",
+  "Behrens", "Berger", "Bergmann", "Bianchi", "Böhm", "Brandt", "Braun", "Brinkmann", "Büchner", "Busch", "Çelik", "Christensen",
+  "Costa", "Demir", "Dietrich", "Döring", "Ebert", "Eckert", "Ehlers", "Engel", "Fischer", "Förster", "Frank", "Franke",
+  "Friedrich", "Fuchs", "García", "Gärtner", "Geiger", "Graf", "Groß", "Günther", "Haas", "Hahn", "Hansen", "Hartmann",
+  "Heinrich", "Henke", "Herrmann", "Hoffmann", "Horn", "Huber", "Ivanov", "Jäger", "Jansen", "Jung", "Kaiser", "Kaya",
+  "Keller", "Kern", "Klein", "Koch", "Köhler", "König", "Kowalski", "Kramer", "Kraus", "Krüger", "Kühn", "Lang",
+  "Lehmann", "Lindner", "Lorenz", "Ludwig", "Maier", "Martin", "Mayer", "Meier", "Meyer", "Möller", "Moser", "Müller",
+  "Naumann", "Neumann", "Nguyen", "Novak", "Öztürk", "Otto", "Paulsen", "Peters", "Petrov", "Pfeiffer", "Pohl", "Popović",
+  "Reuter", "Richter", "Ritter", "Rossi", "Roth", "Rüdiger", "Sanders", "Schäfer", "Scherer", "Schilling", "Schmitt", "Schneider",
+  "Scholz", "Schreiber", "Schröder", "Schubert", "Schulte", "Schuster", "Seidel", "Şahin", "Simon", "Sommer", "Stein", "Sturm",
+  "Thiel", "Tran", "Ullrich", "Vogel", "Voigt", "Wagner", "Walther", "Weber", "Weiß", "Wendt", "Werner", "Wild",
+  "Winkler", "Winter", "Wolf", "Yılmaz", "Zander", "Ziegler", "Zimmermann", "Zöller",
+]

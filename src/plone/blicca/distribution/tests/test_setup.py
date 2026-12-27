@@ -3,10 +3,12 @@ from plone.app.testing import setRoles
 from plone.app.testing import TEST_USER_ID
 from plone.blicca.auroraeditor.blockaddons import loadable_addons
 from plone.distribution.api import distribution
+from Products.CMFPlone.interfaces import INonInstallable
 from zope.browsermenu.interfaces import IBrowserMenu
 from zope.component import getUtility
 
 from plone import api
+from plone.blicca.distribution.handler import UNIVERSITY_PROFILE
 from plone.blicca.distribution.testing import DEFAULT_ADDONS
 
 
@@ -18,6 +20,20 @@ def test_site_distribution(integration):
     assert not blicca.headless
     assert "EasyForm" in site.portal_types
     assert "volto.blocks" not in site.portal_types["Document"].behaviors
+
+
+def test_example_content_offers_bakery_first(integration):
+    schema = distribution.get_current_distribution(integration["portal"]).schema
+    field = schema["properties"]["example_content"]
+    assert field["default"] == "bakery"
+    assert [option["const"] for option in field["oneOf"]] == ["bakery", "university"]
+
+
+def test_university_profile_is_not_offered_as_an_addon(integration):
+    profile = UNIVERSITY_PROFILE.removeprefix("profile-")
+    assert api.portal.get_tool("portal_setup").profileExists(profile)
+    hidden = getUtility(INonInstallable, name="plone.blicca.distribution")
+    assert profile in hidden.getNonInstallableProfiles()
 
 
 @pytest.mark.parametrize("package", DEFAULT_ADDONS)

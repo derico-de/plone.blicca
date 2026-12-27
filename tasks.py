@@ -1,5 +1,6 @@
 """Invoke tasks for plone.blicca."""
 
+from invoke import Exit
 from invoke import task
 
 
@@ -44,20 +45,34 @@ def create_instance(c, name="instance", port=8080):
     c.run(cmd)
 
 
-@task
-def create_site(c, site_id="Plone", instance="instance", demo=False):
-    """Create a Plone Blicca site, optionally with the German bakery demo."""
+DEMO_TITLES = {"bakery": "Bäckerei Krume", "university": "Universität Auenstadt"}
+
+
+@task(
+    optional=["demo"],
+    help={"demo": "Example content: bakery, which is also used without a value, or university."},
+)
+def create_site(c, site_id="Plone", instance="instance", demo=None):
+    """Create a Plone Blicca site, optionally with a German demo."""
     from shlex import quote
     from tempfile import NamedTemporaryFile
 
+    demo = "bakery" if demo is True else demo
+    if demo and demo not in DEMO_TITLES:
+        raise Exit(f"Unknown demo {demo!r}, choose one of: {', '.join(DEMO_TITLES)}")
     answers = {
         "site_id": site_id,
-        "title": "Bäckerei Krume" if demo else "Plone Blicca",
+        "title": DEMO_TITLES[demo] if demo else "Plone Blicca",
         "default_language": "de" if demo else "en",
         "portal_timezone": "Europe/Berlin" if demo else "UTC",
-        "setup_content": demo,
+        "setup_content": bool(demo),
     }
+    if demo:
+        answers["example_content"] = demo
     with NamedTemporaryFile(mode="w", suffix=".py") as script:
+        script.write("import logging\n")
+        script.write("logging.basicConfig()\n")
+        script.write("logging.getLogger('plone.blicca').setLevel(logging.INFO)\n")
         script.write("from plone.distribution.api import site\n")
         script.write(f"site.create(app, 'blicca', {answers!r})\n")
         script.flush()

@@ -51,8 +51,9 @@ to create a site with ID `Plone`. The `plone.distribution` API name is
 
 ## Try the bakery demo
 
-Choose **Plone Blicca with Blocks**, set the language to **Deutsch** and
-check **Create Example Content**. Leave it unchecked for an empty site.
+Choose **Plone Blicca with Blocks**, set the language to **Deutsch**,
+check **Create Example Content** and keep **Sourdough bakery** as the
+**Example Site**. Leave the checkbox unchecked for an empty site.
 The demo is written in German. It keeps the site title and any logo you
 supply; otherwise it uses the Krume logo.
 
@@ -76,6 +77,43 @@ The [photo credits](src/plone/blicca/distribution/distributions/blicca/DEMO-CRED
 list the sources of the eight bundled photographs. The demo needs no external
 image service.
 
+## Try the university demo
+
+The university demo shows how Blicca behaves with a larger site. Choose
+**University** as the **Example Site**, or stop the instance and run:
+
+```sh
+uv run invoke create-site --site-id Uni --demo university
+```
+
+This creates the website of the fictional Universität Auenstadt in German. It
+takes about two minutes and needs about 140 MB of disk space.
+
+| Content | Items |
+| --- | --- |
+| Pages for faculties, institutes, chairs, courses, people, programmes and projects | 3,760 |
+| News Items | 774 |
+| Events | 688 |
+| Files | 103 |
+| Images | 13 |
+
+Every site gets the same content, addresses, UIDs and publication dates. About
+200 courses, projects, News Items and Events are private, so a visitor sees
+less than an editor. Good places to start:
+
+- `/personen` lists more than 1,000 people. Filter them by **Fachrichtung** or
+  search for a name.
+- `/studium/studiengaenge` combines a search with filters that show the number
+  of results.
+- `/fakultaeten/informatik` has listings of its institutes, programmes, news
+  and events.
+
+To add the content to an existing site created with this distribution, import
+the profile `plone.blicca.distribution:university` in `portal_setup`. The
+add-ons control panel does not offer it, because it adds thousands of items,
+commits after every 250 of them and replaces the footer and the default page.
+Importing it again changes nothing.
+
 ## Development
 
 Run `plonecli test` or `uv run invoke test` for the site creation tests.
@@ -85,13 +123,20 @@ The distribution lives in `plone.blicca.distribution` to keep the shared
 `plone.blicca` namespace open for the editor. Its optional demo uses the
 standard `plone.distribution` import from `distributions/blicca/content/`.
 
-To refresh the demo, edit a dedicated demo site, stop the instance and run
+To refresh the bakery demo, edit a dedicated demo site, stop the instance and run
 `uv run export-distribution var/instance/etc/zope.conf Krume`. This writes
 straight into the distribution. Review the export before committing: keep
 the footer and default page, but omit site properties, accounts, local
 roles and permissions, workflow history and source-specific URLs and dates.
 Keep only the demo sections’ portlet overrides. Run the site creation tests
 against the updated export.
+
+The university demo is generated from the tables in
+`src/plone/blicca/distribution/university/data/`. Edit the TOML files to change
+names, topics and texts. `create_university(site, Scope(...))` creates a part
+of the site, which the tests use. The illustrations come from
+`scripts/draw_university_images.py`; run
+`uv run --with pillow python scripts/draw_university_images.py` to redraw them.
 
 ## Author
 
