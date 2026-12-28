@@ -28,6 +28,28 @@
             ],
             "theme": "accent",
             "type": "p"
+          },
+          {
+            "blockWidth": "layout",
+            "children": [
+              {
+                "text": ""
+              },
+              {
+                "children": [
+                  {
+                    "text": "Impressum"
+                  }
+                ],
+                "type": "a",
+                "url": "../resolveuid/5b0c7e4d2f9a4c1e8d3b6a90f1c27e58"
+              },
+              {
+                "text": ""
+              }
+            ],
+            "theme": "accent",
+            "type": "p"
           }
         ]
       }

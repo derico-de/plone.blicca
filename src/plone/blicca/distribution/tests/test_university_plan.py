@@ -29,6 +29,10 @@ def nodes_of(value):
             yield from nodes_of(entry)
 
 
+def link_urls(value):
+    return [node["url"] for node in nodes_of(value) if node.get("type") == "a"]
+
+
 def test_size_of_the_full_site(plan):
     assert 5000 <= len(plan) <= 6000
     types = {item.portal_type for item in plan}
@@ -101,6 +105,18 @@ def test_news_is_never_dated_after_the_release(plan):
 def test_images_are_bundled(plan):
     names = {item.image for item in plan if item.image}
     assert names == {picture.stem for picture in PICTURES.glob("*.jpg")}
+
+
+def test_images_state_their_licence(plan):
+    images = [item for item in plan if item.portal_type == "Image"]
+    assert images
+    assert all("CC0 1.0" in item.details["rights"] for item in images)
+
+
+def test_imprint_states_the_licence_of_the_images(plan):
+    imprint = next(item for item in plan if item.path == "impressum")
+    licence = "https://creativecommons.org/publicdomain/zero/1.0/deed.de"
+    assert licence in link_urls(imprint.blocks)
 
 
 def test_plan_is_the_same_every_time(plan):

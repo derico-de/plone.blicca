@@ -1,0 +1,499 @@
+{
+  "@id": "/impressum",
+  "@type": "Page Node",
+  "UID": "5b0c7e4d2f9a4c1e8d3b6a90f1c27e58",
+  "id": "impressum",
+  "title": "Impressum",
+  "description": "Angaben zu dieser Demo und Bildnachweis.",
+  "language": "##DEFAULT##",
+  "review_state": "published",
+  "exclude_from_nav": true,
+  "layout": "aurora-blocks-view",
+  "subjects": [],
+  "blocks": {
+    "main": {
+      "@type": "plate",
+      "value": [
+        {
+          "children": [
+            {
+              "text": "Impressum"
+            }
+          ],
+          "type": "title"
+        },
+        {
+          "children": [
+            {
+              "text": "Angaben zu dieser Demo und Bildnachweis."
+            }
+          ],
+          "type": "description"
+        },
+        {
+          "children": [
+            {
+              "text": "Diese Bäckerei gibt es nicht"
+            }
+          ],
+          "type": "h2"
+        },
+        {
+          "children": [
+            {
+              "text": "Die Bäckerei Krume ist frei erfunden. Texte, Rezepte und Öffnungszeiten dienen als Beispielinhalt für Plone Blicca."
+            }
+          ],
+          "type": "p"
+        },
+        {
+          "children": [
+            {
+              "text": "Bildnachweis"
+            }
+          ],
+          "type": "h2"
+        },
+        {
+          "children": [
+            {
+              "text": "Die Fotos stehen unter der "
+            },
+            {
+              "children": [
+                {
+                  "text": "Unsplash-Lizenz"
+                }
+              ],
+              "type": "a",
+              "url": "https://unsplash.com/license"
+            },
+            {
+              "text": ". Sie wurden für diese Demo zugeschnitten und verkleinert."
+            }
+          ],
+          "type": "p"
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "Seite"
+                        }
+                      ],
+                      "type": "p"
+                    }
+                  ],
+                  "type": "th"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "Foto"
+                        }
+                      ],
+                      "type": "p"
+                    }
+                  ],
+                  "type": "th"
+                }
+              ],
+              "type": "tr"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "Hausbrot"
+                        }
+                      ],
+                      "type": "p"
+                    }
+                  ],
+                  "type": "td"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": ""
+                        },
+                        {
+                          "children": [
+                            {
+                              "text": "Monika Grabkowska auf Unsplash"
+                            }
+                          ],
+                          "type": "a",
+                          "url": "https://unsplash.com/photos/nVoDL1YDWRE"
+                        },
+                        {
+                          "text": ""
+                        }
+                      ],
+                      "type": "p"
+                    }
+                  ],
+                  "type": "td"
+                }
+              ],
+              "type": "tr"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "Vollkornbrot"
+                        }
+                      ],
+                      "type": "p"
+                    }
+                  ],
+                  "type": "td"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": ""
+                        },
+                        {
+                          "children": [
+                            {
+                              "text": "Louise Lyshøj auf Unsplash"
+                            }
+                          ],
+                          "type": "a",
+                          "url": "https://unsplash.com/photos/WHJTaLqonkU"
+                        },
+                        {
+                          "text": ""
+                        }
+                      ],
+                      "type": "p"
+                    }
+                  ],
+                  "type": "td"
+                }
+              ],
+              "type": "tr"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "Sesambrötchen"
+                        }
+                      ],
+                      "type": "p"
+                    }
+                  ],
+                  "type": "td"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": ""
+                        },
+                        {
+                          "children": [
+                            {
+                              "text": "Saile Ilyas auf Unsplash"
+                            }
+                          ],
+                          "type": "a",
+                          "url": "https://unsplash.com/photos/T1AX0yT9dd4"
+                        },
+                        {
+                          "text": ""
+                        }
+                      ],
+                      "type": "p"
+                    }
+                  ],
+                  "type": "td"
+                }
+              ],
+              "type": "tr"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "Laugenwecken"
+                        }
+                      ],
+                      "type": "p"
+                    }
+                  ],
+                  "type": "td"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": ""
+                        },
+                        {
+                          "children": [
+                            {
+                              "text": "Wesual Click auf Unsplash"
+                            }
+                          ],
+                          "type": "a",
+                          "url": "https://unsplash.com/photos/YzhFhV_hiAM"
+                        },
+                        {
+                          "text": ""
+                        }
+                      ],
+                      "type": "p"
+                    }
+                  ],
+                  "type": "td"
+                }
+              ],
+              "type": "tr"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "Blaubeerkuchen"
+                        }
+                      ],
+                      "type": "p"
+                    }
+                  ],
+                  "type": "td"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": ""
+                        },
+                        {
+                          "children": [
+                            {
+                              "text": "Brina Blum auf Unsplash"
+                            }
+                          ],
+                          "type": "a",
+                          "url": "https://unsplash.com/photos/surQ2mkZNxw"
+                        },
+                        {
+                          "text": ""
+                        }
+                      ],
+                      "type": "p"
+                    }
+                  ],
+                  "type": "td"
+                }
+              ],
+              "type": "tr"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "Brombeertarte"
+                        }
+                      ],
+                      "type": "p"
+                    }
+                  ],
+                  "type": "td"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": ""
+                        },
+                        {
+                          "children": [
+                            {
+                              "text": "Erol Ahmed auf Unsplash"
+                            }
+                          ],
+                          "type": "a",
+                          "url": "https://unsplash.com/photos/-N2Jdazh03Y"
+                        },
+                        {
+                          "text": ""
+                        }
+                      ],
+                      "type": "p"
+                    }
+                  ],
+                  "type": "td"
+                }
+              ],
+              "type": "tr"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "Backstube"
+                        }
+                      ],
+                      "type": "p"
+                    }
+                  ],
+                  "type": "td"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": ""
+                        },
+                        {
+                          "children": [
+                            {
+                              "text": "Juno Jo auf Unsplash"
+                            }
+                          ],
+                          "type": "a",
+                          "url": "https://unsplash.com/photos/pE2ZR1t7kRg"
+                        },
+                        {
+                          "text": ""
+                        }
+                      ],
+                      "type": "p"
+                    }
+                  ],
+                  "type": "td"
+                }
+              ],
+              "type": "tr"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "Sortiment"
+                        }
+                      ],
+                      "type": "p"
+                    }
+                  ],
+                  "type": "td"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": ""
+                        },
+                        {
+                          "children": [
+                            {
+                              "text": "Name nicht ermittelt, laut Projekt „Bakery“ von Unsplash"
+                            }
+                          ],
+                          "type": "a",
+                          "url": "https://github.com/alestrunda/bakery/blob/master/src/data/recipes/bread.jpg"
+                        },
+                        {
+                          "text": ""
+                        }
+                      ],
+                      "type": "p"
+                    }
+                  ],
+                  "type": "td"
+                }
+              ],
+              "type": "tr"
+            }
+          ],
+          "type": "table"
+        },
+        {
+          "children": [
+            {
+              "text": "Das Logo wurde für diese Demo in der Schrift "
+            },
+            {
+              "children": [
+                {
+                  "text": "Calistoga"
+                }
+              ],
+              "type": "a",
+              "url": "https://fonts.google.com/specimen/Calistoga"
+            },
+            {
+              "text": " gesetzt."
+            }
+          ],
+          "type": "p"
+        },
+        {
+          "children": [
+            {
+              "text": "Vor der Veröffentlichung"
+            }
+          ],
+          "type": "h2"
+        },
+        {
+          "children": [
+            {
+              "text": "Ersetze diese Seite durch dein eigenes Impressum, bevor du die Website veröffentlichst."
+            }
+          ],
+          "type": "p"
+        }
+      ]
+    }
+  },
+  "blocks_layout": {
+    "items": []
+  }
+}

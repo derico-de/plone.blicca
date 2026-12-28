@@ -16,9 +16,12 @@ from zope.component import getMultiAdapter
 from zope.component import getUtility
 
 from plone import api
-from plone.blicca.distribution.tests.test_university_plan import nodes_of
+from plone.blicca.distribution.tests.test_university_plan import link_urls
+from plone.blicca.distribution.university.importer import add_item
 from plone.blicca.distribution.university.importer import create_university
+from plone.blicca.distribution.university.items import Item
 from plone.blicca.distribution.university.items import Scope
+from plone.blicca.distribution.university.markup import node
 from plone.blicca.distribution.university.plan import build
 
 
@@ -64,6 +67,19 @@ def test_every_published_page_renders(site):
             html = render(site, item.path)
             assert "resolveuid" not in html, item.path
             assert "block-error" not in html, item.path
+
+
+def test_page_without_blocks_lists_its_content(site):
+    login(site, TEST_USER_NAME)
+    add_item(site, Item("ordner", "Page Node", "Ordner"))
+    add_item(site, Item("ordner/unterseite", "Page Node", "Unterseite", blocks=[node("p", "Text")]))
+    assert site.ordner.getLayout() == "listing_view"
+    assert site.ordner.unterseite.getLayout() == "aurora-blocks-view"
+    assert "Unterseite" in site.ordner.restrictedTraverse("listing_view")()
+
+
+def test_images_store_their_licence(site):
+    assert "CC0 1.0" in site.bilder.campus.Rights()
 
 
 def test_home_page_shows_the_blocks(site):
@@ -121,8 +137,8 @@ def test_private_items_are_hidden_from_visitors(site):
 
 def test_text_links_are_known_to_link_integrity(site):
     for item in build(SMALL):
-        nodes = [node for node in nodes_of(item.blocks) if node.get("type") == "a"]
-        linked = {node["url"].rpartition("/")[2] for node in nodes}
+        urls = link_urls(item.blocks)
+        linked = {url.rpartition("/")[2] for url in urls if "resolveuid" in url}
         content = site.unrestrictedTraverse(item.path)
         targets = {relation.to_object.UID() for relation in getOutgoingLinks(content)}
         assert linked <= targets, item.path

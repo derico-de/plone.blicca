@@ -2,6 +2,9 @@
 
 ## 1.0.0a1 (unreleased)
 
+- State the origin and licence of all demo images in the Impressum of both demos.
+  The bakery demo gets an Impressum page with a footer link.
+- Show pages of the university demo that have no blocks as a listing of their content.
 - Offer a second German demo: a fictional university with more than 5,000 items.
   Choose it as the **Example Site** or run `invoke create-site --demo university`.
 - Offer an optional German bakery demo with nested Aurora pages, illustrated
