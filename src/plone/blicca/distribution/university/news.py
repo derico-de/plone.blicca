@@ -11,6 +11,7 @@ from plone.blicca.distribution.university.items import moment
 from plone.blicca.distribution.university.items import random_for
 from plone.blicca.distribution.university.items import slug
 from plone.blicca.distribution.university.markup import to_html
+from plone.blicca.distribution.university.structure import EVENTS
 from plone.blicca.distribution.university.structure import table
 
 
@@ -102,7 +103,7 @@ def events(institute, chairs):
         random = random_for(f"{institute.path}#termin-{number}")
         kind, values = random.choice(kinds), _values(chairs, random)
         title = random.choice(kind["titles"]).format(**_plain(values))
-        path = _unique(f"veranstaltungen/{slug(title)}-{institute_id}", taken)
+        path = _unique(f"{EVENTS}/{slug(title)}-{institute_id}", taken)
         start = moment(random, datetime(2026, 4, 1), datetime(2027, 9, 30))
         yield Item(
             path,

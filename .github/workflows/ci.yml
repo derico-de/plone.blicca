@@ -26,6 +26,16 @@ jobs:
           path: plone.blicca.auroraeditor
           ssh-key: ${{ secrets.BLICCA_SSH_KEY }}
           persist-credentials: false
+      - uses: actions/checkout@v5
+        with:
+          repository: MrTango/plonetheme.clara
+          path: plonetheme.clara
+          persist-credentials: false
+      - uses: actions/checkout@v5
+        with:
+          repository: derico-de/plone.weaver
+          path: plone.weaver
+          persist-credentials: false
       - uses: astral-sh/setup-uv@v10.0.1
         with:
           python-version: ${{ matrix.python-version }}

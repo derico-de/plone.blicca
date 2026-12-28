@@ -4,6 +4,7 @@ from datetime import datetime
 import pytest
 
 from plone.blicca.distribution.university.importer import PICTURES
+from plone.blicca.distribution.university.importer import SECTIONS
 from plone.blicca.distribution.university.items import FULL
 from plone.blicca.distribution.university.items import Scope
 from plone.blicca.distribution.university.items import slug
@@ -37,6 +38,23 @@ def test_size_of_the_full_site(plan):
     assert 5000 <= len(plan) <= 6000
     types = {item.portal_type for item in plan}
     assert types == {"Page Node", "News Item", "Event", "File", "Image"}
+
+
+def test_main_navigation_has_at_most_six_entries(plan):
+    sections = tuple(item.path for item in plan if item.in_navigation and not item.parent)
+    assert sections == SECTIONS
+    # Plone puts the home page in front of them.
+    assert len(sections) + 1 <= 6
+
+
+@pytest.mark.parametrize("section", SECTIONS)
+def test_mega_menu_of_a_section_stays_short(plan, section):
+    in_menu = [
+        item
+        for item in plan
+        if item.in_navigation and item.path.startswith(f"{section}/") and item.path.count("/") <= 2
+    ]
+    assert 0 < len(in_menu) <= 20
 
 
 def test_addresses_and_uids_are_unique(plan):

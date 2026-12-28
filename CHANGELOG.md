@@ -2,6 +2,10 @@
 
 ## 1.0.0a1 (unreleased)
 
+- Use `plonetheme.clara` for both demos. Sites without example content keep Barceloneta.
+- Shorten the main navigation of the university demo to five sections. The directory of
+  people and the service pages moved to **Universität**, the international office to
+  **Studium** and the events to **Aktuelles**. A site created earlier keeps its structure.
 - State the origin and licence of all demo images in the Impressum of both demos.
   The bakery demo gets an Impressum page with a footer link.
 - Show pages of the university demo that have no blocks as a listing of their content.

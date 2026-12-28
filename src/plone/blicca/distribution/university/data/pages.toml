@@ -53,6 +53,12 @@ Das Präsidium trifft sich dienstags. Tagesordnung und Beschlüsse sind im Intra
 """
 
 [[page]]
+path = "universitaet/personen"
+title = "Personen"
+description = "Das Verzeichnis aller Lehrenden und Beschäftigten. Suche nach Namen, Themen oder Fachrichtungen."
+body = ""
+
+[[page]]
 path = "universitaet/geschichte"
 title = "Geschichte"
 description = "Vom Lehrbetrieb in einer Tuchfabrik zur Volluniversität mit neun Fakultäten."
@@ -118,7 +124,7 @@ Naturwissenschaften, Informatik, Ingenieurwissenschaften und Umweltwissenschafte
 - Buslinie 9 bis Haltestelle „Klinikum Süd“
 - Mit dem Rad über den Auenweg, überdachte Stellplätze an jedem Gebäude
 
-Hinweise zur [Barrierefreiheit](service/barrierefreiheit) haben wir für jedes Gebäude gesammelt.
+Hinweise zur [Barrierefreiheit](universitaet/service/barrierefreiheit) haben wir für jedes Gebäude gesammelt.
 """
 
 [[page]]
@@ -152,6 +158,123 @@ Wir bilden in elf Berufen aus, von der Feinwerkmechanik bis zur Bibliothek. Ausg
 - Kita mit 90 Plätzen am rechten Ufer
 - Weiterbildung in Sprachen, Software und Führung
 - Hochschulsport zum Tarif für Studierende
+"""
+
+[[page]]
+path = "universitaet/service"
+title = "Service"
+description = "Bibliothek, Technik, Beratung und alles, was den Alltag leichter macht."
+body = ""
+
+[[page]]
+path = "universitaet/service/bibliothek"
+title = "Universitätsbibliothek"
+description = "1,9 Millionen Bände, 1.100 Arbeitsplätze und offene Türen bis Mitternacht."
+image = "bibliothek"
+alt = "Regale voller Bücher in Rot, Gelb, Blau und Weiß"
+body = """
+| Bereich | Öffnungszeiten |
+| Lesesäle | täglich 8 bis 24 Uhr |
+| Ausleihe und Auskunft | Montag bis Freitag 9 bis 19 Uhr |
+| Sondersammlungen | Dienstag bis Donnerstag 10 bis 16 Uhr |
+
+## Häufige Fragen
+
+? Kann ich ohne Universitätsausweis ausleihen?
+  Ja. Wer in der Region wohnt, erhält gegen Vorlage des Personalausweises einen kostenlosen Bibliotheksausweis.
+
+? Wie lange darf ich ein Buch behalten?
+  Vier Wochen, mit Verlängerung bis zu drei Monate, solange niemand vormerkt.
+
+? Gibt es Räume für Gruppen?
+  Es gibt 24 Gruppenräume. Sie lassen sich bis zu sieben Tage im Voraus buchen.
+"""
+
+[[page]]
+path = "universitaet/service/rechenzentrum"
+title = "Rechenzentrum"
+description = "WLAN, E-Mail, Speicherplatz und Hilfe, wenn nichts mehr geht."
+image = "informatik"
+alt = "Netz aus verbundenen Knoten in Gelb, Rot, Blau und Weiß"
+body = """
+Die Servicetheke im Haus R ist werktags von 9 bis 17 Uhr besetzt. Störungen meldest du unter support@uni-auenstadt.example.
+
+## Dienste
+
+- WLAN auf dem gesamten Campus
+- 100 Gigabyte Speicherplatz für alle Angehörigen
+- Videokonferenzen auf eigenen Servern
+- Rechencluster für Forschungsprojekte
+"""
+
+[[page]]
+path = "universitaet/service/mensa"
+title = "Mensa und Cafés"
+description = "Drei Küchen, fünf Cafés und täglich ein veganes Gericht."
+body = """
+| Ort | Geöffnet |
+| Mensa am Fluss | 11 bis 14.30 Uhr |
+| Mensa Klinikum | 11 bis 15 Uhr |
+| Café Webstuhl | 8 bis 18 Uhr |
+
+Gemüse und Brot stammen überwiegend von Höfen aus dem Umland.
+"""
+
+[[page]]
+path = "universitaet/service/hochschulsport"
+title = "Hochschulsport"
+description = "Von Aikido bis Zirkeltraining: 140 Kurse in jedem Semester."
+body = """
+Die Anmeldung öffnet am zweiten Montag der Vorlesungszeit um 18 Uhr. Rudern, Klettern und Yoga sind oft nach wenigen Minuten ausgebucht.
+
+Fachlich beraten uns die Kolleginnen und Kollegen der [Sozial- und Bildungswissenschaften](fakultaeten/sozialwissenschaften).
+"""
+
+[[page]]
+path = "universitaet/service/sprachenzentrum"
+title = "Sprachenzentrum"
+description = "Kurse in 16 Sprachen, Prüfungen und Schreibberatung."
+body = """
+Einstufungstests finden in der Woche vor Vorlesungsbeginn statt. Für Deutsch als Fremdsprache gibt es zusätzlich Intensivkurse in der vorlesungsfreien Zeit.
+"""
+
+[[page]]
+path = "universitaet/service/barrierefreiheit"
+title = "Barrierefreiheit"
+description = "Zugänge, Hilfsmittel und Beratung für ein Studium ohne Hürden."
+body = """
+Alle Hörsäle am rechten Ufer sind stufenlos erreichbar. Im Altbau der Chemie führt der Weg über den Aufzug im Innenhof.
+
+## Angebote
+
+- Leihgeräte wie Bildschirmlesegeräte und Hörverstärker
+- Umsetzung von Lehrmaterial in zugängliche Formate
+- Ruheräume in der [Bibliothek](universitaet/service/bibliothek) und im Haus A
+- Beratung zum Nachteilsausgleich bei [Prüfungen](studium/pruefungen)
+"""
+
+[[page]]
+path = "universitaet/service/psychologische-beratung"
+title = "Psychologische Beratung"
+description = "Gespräche bei Prüfungsangst, Überlastung und persönlichen Krisen."
+body = """
+Die Beratung ist kostenlos und unterliegt der Schweigepflicht. Einen ersten Termin gibt es in der Regel innerhalb von zwei Wochen.
+
+In einer akuten Krise erreichst du den ärztlichen Bereitschaftsdienst unter 116 117 und den Notruf unter 112.
+"""
+
+[[page]]
+path = "universitaet/service/wohnen"
+title = "Wohnen"
+description = "Wohnheime, private Zimmer und Tipps für die Suche."
+body = """
+Das Studierendenwerk vermietet 2.300 Zimmer in sieben Wohnheimen. Bewirb dich gleich nach der Zusage, die Warteliste ist zum Wintersemester lang.
+
+? Was kostet ein Zimmer im Wohnheim?
+  Zwischen 260 und 390 Euro im Monat, Strom und Internet inklusive.
+
+? Gibt es Wohnungen für Familien?
+  Ja, 84 Wohnungen im Wohnheim am Auenweg sind für Studierende mit Kindern reserviert.
 """
 
 [[page]]
@@ -217,9 +340,9 @@ Für längere Gespräche nehmen wir uns eine Stunde Zeit, vor Ort oder per Video
 
 ## Weitere Anlaufstellen
 
-- [Psychologische Beratung](service/psychologische-beratung) bei Prüfungsangst und persönlichen Krisen
+- [Psychologische Beratung](universitaet/service/psychologische-beratung) bei Prüfungsangst und persönlichen Krisen
 - [Finanzierung](studium/finanzierung) mit Hinweisen zu BAföG und Stipendien
-- [International Office](international) für Studierende aus dem Ausland
+- [International Office](studium/international) für Studierende aus dem Ausland
 """
 
 [[page]]
@@ -235,7 +358,7 @@ Bis sieben Tage vor der Prüfung kannst du dich ohne Angabe von Gründen abmelde
 
 ## Nachteilsausgleich
 
-Wer wegen einer Behinderung oder chronischen Erkrankung mehr Zeit oder andere Bedingungen braucht, stellt einen formlosen Antrag beim Prüfungsamt. Die [Beratung zur Barrierefreiheit](service/barrierefreiheit) unterstützt dabei.
+Wer wegen einer Behinderung oder chronischen Erkrankung mehr Zeit oder andere Bedingungen braucht, stellt einen formlosen Antrag beim Prüfungsamt. Die [Beratung zur Barrierefreiheit](universitaet/service/barrierefreiheit) unterstützt dabei.
 """
 
 [[page]]
@@ -267,10 +390,10 @@ Die Orientierungswoche beginnt am Montag vor Vorlesungsbeginn. Studierende aus h
 
 ## Checkliste
 
-- Studierendenausweis abholen und in der [Bibliothek](service/bibliothek) freischalten
-- Zugang des [Rechenzentrums](service/rechenzentrum) aktivieren
+- Studierendenausweis abholen und in der [Bibliothek](universitaet/service/bibliothek) freischalten
+- Zugang des [Rechenzentrums](universitaet/service/rechenzentrum) aktivieren
 - Stundenplan mit der Fachschaft durchgehen
-- Beim [Hochschulsport](service/hochschulsport) anmelden, bevor die Kurse voll sind
+- Beim [Hochschulsport](universitaet/service/hochschulsport) anmelden, bevor die Kurse voll sind
 """
 
 [[page]]
@@ -296,7 +419,25 @@ description = "Vorlesungen besuchen ohne Prüfung und ohne Altersgrenze."
 body = """
 Mehr als 400 Vorlesungen stehen Gasthörenden offen. Der Beitrag beträgt 90 Euro im Semester.
 
-Das Seniorenstudium bietet zusätzlich eigene Seminare, Exkursionen und einen Lesekreis in der [Bibliothek](service/bibliothek).
+Das Seniorenstudium bietet zusätzlich eigene Seminare, Exkursionen und einen Lesekreis in der [Bibliothek](universitaet/service/bibliothek).
+"""
+
+[[page]]
+path = "studium/international"
+title = "International"
+description = "Auslandssemester, Partnerhochschulen und Ankommen in Auenstadt."
+image = "campus"
+alt = "Universitätsgebäude hinter einer Wiese am Fluss"
+body = """
+Menschen aus 112 Ländern studieren und forschen in Auenstadt. Das International Office hilft bei Visum, Wohnungssuche und den ersten Wegen in der Stadt.
+
+## Ins Ausland
+
+Mit 164 Partnerhochschulen bestehen Abkommen. Plane etwa ein Jahr Vorlauf ein und sprich früh mit deiner Fakultät über die Anerkennung von Leistungen.
+
+## Nach Auenstadt
+
+Das Tandemprogramm bringt neue Studierende mit Menschen zusammen, die den Campus schon kennen.
 """
 
 [[page]]
@@ -416,157 +557,18 @@ description = "Neun Fakultäten, 43 Institute und 160 Lehrstühle."
 body = ""
 
 [[page]]
-path = "personen"
-title = "Personen"
-description = "Das Verzeichnis aller Lehrenden und Beschäftigten. Suche nach Namen, Themen oder Fachrichtungen."
-body = ""
-
-[[page]]
 path = "aktuelles"
 title = "Aktuelles"
 description = "Meldungen aus Forschung, Studium und Campusleben."
-body = ""
+body = """
+Vorträge, Tagungen und Infotage stehen unter [Veranstaltungen](aktuelles/veranstaltungen).
+"""
 
 [[page]]
-path = "veranstaltungen"
+path = "aktuelles/veranstaltungen"
 title = "Veranstaltungen"
 description = "Vorträge, Tagungen, Führungen und Infotage. Die meisten Termine sind öffentlich und kostenlos."
 body = ""
-
-[[page]]
-path = "service"
-title = "Service"
-description = "Bibliothek, Technik, Beratung und alles, was den Alltag leichter macht."
-body = ""
-
-[[page]]
-path = "service/bibliothek"
-title = "Universitätsbibliothek"
-description = "1,9 Millionen Bände, 1.100 Arbeitsplätze und offene Türen bis Mitternacht."
-image = "bibliothek"
-alt = "Regale voller Bücher in Rot, Gelb, Blau und Weiß"
-body = """
-| Bereich | Öffnungszeiten |
-| Lesesäle | täglich 8 bis 24 Uhr |
-| Ausleihe und Auskunft | Montag bis Freitag 9 bis 19 Uhr |
-| Sondersammlungen | Dienstag bis Donnerstag 10 bis 16 Uhr |
-
-## Häufige Fragen
-
-? Kann ich ohne Universitätsausweis ausleihen?
-  Ja. Wer in der Region wohnt, erhält gegen Vorlage des Personalausweises einen kostenlosen Bibliotheksausweis.
-
-? Wie lange darf ich ein Buch behalten?
-  Vier Wochen, mit Verlängerung bis zu drei Monate, solange niemand vormerkt.
-
-? Gibt es Räume für Gruppen?
-  Es gibt 24 Gruppenräume. Sie lassen sich bis zu sieben Tage im Voraus buchen.
-"""
-
-[[page]]
-path = "service/rechenzentrum"
-title = "Rechenzentrum"
-description = "WLAN, E-Mail, Speicherplatz und Hilfe, wenn nichts mehr geht."
-image = "informatik"
-alt = "Netz aus verbundenen Knoten in Gelb, Rot, Blau und Weiß"
-body = """
-Die Servicetheke im Haus R ist werktags von 9 bis 17 Uhr besetzt. Störungen meldest du unter support@uni-auenstadt.example.
-
-## Dienste
-
-- WLAN auf dem gesamten Campus
-- 100 Gigabyte Speicherplatz für alle Angehörigen
-- Videokonferenzen auf eigenen Servern
-- Rechencluster für Forschungsprojekte
-"""
-
-[[page]]
-path = "service/mensa"
-title = "Mensa und Cafés"
-description = "Drei Küchen, fünf Cafés und täglich ein veganes Gericht."
-body = """
-| Ort | Geöffnet |
-| Mensa am Fluss | 11 bis 14.30 Uhr |
-| Mensa Klinikum | 11 bis 15 Uhr |
-| Café Webstuhl | 8 bis 18 Uhr |
-
-Gemüse und Brot stammen überwiegend von Höfen aus dem Umland.
-"""
-
-[[page]]
-path = "service/hochschulsport"
-title = "Hochschulsport"
-description = "Von Aikido bis Zirkeltraining: 140 Kurse in jedem Semester."
-body = """
-Die Anmeldung öffnet am zweiten Montag der Vorlesungszeit um 18 Uhr. Rudern, Klettern und Yoga sind oft nach wenigen Minuten ausgebucht.
-
-Fachlich beraten uns die Kolleginnen und Kollegen der [Sozial- und Bildungswissenschaften](fakultaeten/sozialwissenschaften).
-"""
-
-[[page]]
-path = "service/sprachenzentrum"
-title = "Sprachenzentrum"
-description = "Kurse in 16 Sprachen, Prüfungen und Schreibberatung."
-body = """
-Einstufungstests finden in der Woche vor Vorlesungsbeginn statt. Für Deutsch als Fremdsprache gibt es zusätzlich Intensivkurse in der vorlesungsfreien Zeit.
-"""
-
-[[page]]
-path = "service/barrierefreiheit"
-title = "Barrierefreiheit"
-description = "Zugänge, Hilfsmittel und Beratung für ein Studium ohne Hürden."
-body = """
-Alle Hörsäle am rechten Ufer sind stufenlos erreichbar. Im Altbau der Chemie führt der Weg über den Aufzug im Innenhof.
-
-## Angebote
-
-- Leihgeräte wie Bildschirmlesegeräte und Hörverstärker
-- Umsetzung von Lehrmaterial in zugängliche Formate
-- Ruheräume in der [Bibliothek](service/bibliothek) und im Haus A
-- Beratung zum Nachteilsausgleich bei [Prüfungen](studium/pruefungen)
-"""
-
-[[page]]
-path = "service/psychologische-beratung"
-title = "Psychologische Beratung"
-description = "Gespräche bei Prüfungsangst, Überlastung und persönlichen Krisen."
-body = """
-Die Beratung ist kostenlos und unterliegt der Schweigepflicht. Einen ersten Termin gibt es in der Regel innerhalb von zwei Wochen.
-
-In einer akuten Krise erreichst du den ärztlichen Bereitschaftsdienst unter 116 117 und den Notruf unter 112.
-"""
-
-[[page]]
-path = "service/wohnen"
-title = "Wohnen"
-description = "Wohnheime, private Zimmer und Tipps für die Suche."
-body = """
-Das Studierendenwerk vermietet 2.300 Zimmer in sieben Wohnheimen. Bewirb dich gleich nach der Zusage, die Warteliste ist zum Wintersemester lang.
-
-? Was kostet ein Zimmer im Wohnheim?
-  Zwischen 260 und 390 Euro im Monat, Strom und Internet inklusive.
-
-? Gibt es Wohnungen für Familien?
-  Ja, 84 Wohnungen im Wohnheim am Auenweg sind für Studierende mit Kindern reserviert.
-"""
-
-[[page]]
-path = "international"
-title = "International"
-description = "Auslandssemester, Partnerhochschulen und Ankommen in Auenstadt."
-image = "campus"
-alt = "Universitätsgebäude hinter einer Wiese am Fluss"
-body = """
-Menschen aus 112 Ländern studieren und forschen in Auenstadt. Das International Office hilft bei Visum, Wohnungssuche und den ersten Wegen in der Stadt.
-
-## Ins Ausland
-
-Mit 164 Partnerhochschulen bestehen Abkommen. Plane etwa ein Jahr Vorlauf ein und sprich früh mit deiner Fakultät über die Anerkennung von Leistungen.
-
-## Nach Auenstadt
-
-Das Tandemprogramm bringt neue Studierende mit Menschen zusammen, die den Campus schon kennen.
-"""
 
 [[page]]
 path = "kontakt"
@@ -580,7 +582,7 @@ Am Tuchmacherufer 1
 
 E-Mail: info@uni-auenstadt.example
 
-Einzelne Beschäftigte findest du im [Personenverzeichnis](personen), Fragen zum Studium beantwortet die [Studienberatung](studium/beratung).
+Einzelne Beschäftigte findest du im [Personenverzeichnis](universitaet/personen), Fragen zum Studium beantwortet die [Studienberatung](studium/beratung).
 """
 
 [[page]]

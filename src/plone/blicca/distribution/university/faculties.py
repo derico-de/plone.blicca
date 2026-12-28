@@ -14,6 +14,7 @@ from plone.blicca.distribution.university.markup import leaf
 from plone.blicca.distribution.university.markup import node
 from plone.blicca.distribution.university.markup import table
 from plone.blicca.distribution.university.pdf import document
+from plone.blicca.distribution.university.structure import PEOPLE
 from plone.blicca.distribution.university.structure import ROLES
 from plone.blicca.distribution.university.structure import table as data
 
@@ -139,7 +140,7 @@ def institute_page(institute):
                 "menschen",
                 blocks.types("Page Node"),
                 blocks.tagged(institute.name),
-                blocks.below("personen", 1),
+                blocks.below(PEOPLE, 1),
                 headline="Menschen am Institut",
                 sort="getId",
                 batchSize=10,
@@ -158,7 +159,6 @@ def institute_page(institute):
                 limit=5,
             ),
         ],
-        in_navigation=True,
     )
 
 

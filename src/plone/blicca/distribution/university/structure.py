@@ -14,6 +14,8 @@ from plone.blicca.distribution.university.items import slug
 
 
 DATA = Path(__file__).parent / "data"
+PEOPLE = "universitaet/personen"
+EVENTS = "aktuelles/veranstaltungen"
 PROFESSOR = "Professur"
 ROLES = {
     PROFESSOR: (1, 1),
@@ -134,7 +136,7 @@ def _staff(topics, path, names):
             name = next(names)
             first, last = name.split(" ", 1)
             yield Person(
-                name, f"personen/{slug(f'{last} {first}')}", role, tuple(random.sample(topics, 2))
+                name, f"{PEOPLE}/{slug(f'{last} {first}')}", role, tuple(random.sample(topics, 2))
             )
 
 

@@ -14,6 +14,7 @@ DEFAULT_ADDONS = (
     "plone.app.caching",
     "collective.easyform",
 )
+DEMO_THEME = "plonetheme.clara"
 
 
 class BliccaFixture(PloneDistributionFixture):
@@ -33,7 +34,7 @@ class BliccaFixture(PloneDistributionFixture):
     _distribution_products = (
         *PloneDistributionFixture._distribution_products,
         ("collective.volto.footer", {"loadZCML": True}),
-        *((package, {"loadZCML": True}) for package in DEFAULT_ADDONS),
+        *((package, {"loadZCML": True}) for package in (*DEFAULT_ADDONS, DEMO_THEME)),
     )
 
     def setUpDefaultContent(self, app):
