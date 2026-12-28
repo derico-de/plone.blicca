@@ -10,9 +10,10 @@ Installing the package does not change existing sites.
 Choose **Add → Page** to create a `Page Node`. You can edit it with Aurora
 blocks and add child pages directly inside it.
 
-The distribution uses Plone’s standard layout and Barceloneta theme. It
-applies `plone.blicca.auroraeditor:page_node`, which also installs the
-editor’s default profile.
+The distribution uses Plone’s standard layout and Barceloneta theme. The two
+demos use [Clara](https://github.com/MrTango/plonetheme.clara) instead. The
+distribution applies `plone.blicca.auroraeditor:page_node`, which also installs
+the editor’s default profile.
 
 These add-ons are installed on every new Blicca site, with or without example content:
 
@@ -30,13 +31,16 @@ These add-ons are installed on every new Blicca site, with or without example co
 ## Install
 
 Use Plone 6.2 and Python 3.11 or newer. Until `plone.blicca.auroraeditor`
-is available on PyPI, install its `main` branch alongside this package.
-The editor checkout must include the Page Node profile.
+and `plonetheme.clara` are available on PyPI, install their `main` branches
+alongside this package. The editor checkout must include the Page Node
+profile. Clara takes `plone.weaver` from a checkout as well.
 
-For a local instance, place the two repositories next to each other:
+For a local instance, place the four repositories next to each other:
 
 ```sh
 git clone https://github.com/derico-de/plone.blicca.auroraeditor.git
+git clone https://github.com/derico-de/plone.weaver.git
+git clone https://github.com/MrTango/plonetheme.clara.git
 git clone https://github.com/derico-de/plone.blicca.git
 cd plone.blicca
 uv sync --locked --python 3.12
@@ -98,16 +102,21 @@ takes about two minutes and needs about 140 MB of disk space.
 | Files | 103 |
 | Images | 13 |
 
+The main navigation has five sections: **Universität**, **Studium**,
+**Forschung**, **Fakultäten** and **Aktuelles**. Clara’s mega menu shows the pages
+below them. The institutes are left out, as each faculty page lists its own.
+
 Every site gets the same content, addresses, UIDs and publication dates. About
 200 courses, projects, News Items and Events are private, so a visitor sees
 less than an editor. Good places to start:
 
-- `/personen` lists more than 1,000 people. Filter them by **Fachrichtung** or
-  search for a name.
+- `/universitaet/personen` lists more than 1,000 people. Filter them by
+  **Fachrichtung** or search for a name.
 - `/studium/studiengaenge` combines a search with filters that show the number
   of results.
 - `/fakultaeten/informatik` has listings of its institutes, programmes, news
   and events.
+- `/aktuelles/veranstaltungen` lists all events.
 
 The illustrations and the logo were drawn for this demo and are released under
 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The
@@ -117,7 +126,7 @@ To add the content to an existing site created with this distribution, import
 the profile `plone.blicca.distribution:university` in `portal_setup`. The
 add-ons control panel does not offer it, because it adds thousands of items,
 commits after every 250 of them and replaces the footer and the default page.
-Importing it again changes nothing.
+It keeps the theme of the site. Importing it again changes nothing.
 
 ## Development
 

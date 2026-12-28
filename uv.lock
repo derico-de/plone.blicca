@@ -2835,6 +2835,7 @@ dependencies = [
     { name = "plone-app-caching" },
     { name = "plone-blicca-auroraeditor" },
     { name = "plone-distribution" },
+    { name = "plonetheme-clara" },
 ]
 
 [package.optional-dependencies]
@@ -2869,6 +2870,7 @@ requires-dist = [
     { name = "plone-blicca-auroraeditor", editable = "../plone.blicca.auroraeditor" },
     { name = "plone-distribution", specifier = ">=4.0" },
     { name = "plone-testing", marker = "extra == 'test'" },
+    { name = "plonetheme-clara", editable = "../plonetheme.clara" },
     { name = "pytest", marker = "extra == 'test'" },
     { name = "pytest-cov", marker = "extra == 'test'" },
     { name = "pytest-plone", marker = "extra == 'test'", specifier = ">=0.5.0" },
@@ -2912,6 +2914,7 @@ requires-dist = [
     { name = "plone-app-content" },
     { name = "plone-app-contenttypes", marker = "extra == 'test'" },
     { name = "plone-app-linkintegrity" },
+    { name = "plone-app-multilingual", marker = "extra == 'test'" },
     { name = "plone-app-testing", marker = "extra == 'test'" },
     { name = "plone-app-upgrade" },
     { name = "plone-browserlayer" },
@@ -3725,6 +3728,47 @@ wheels = [
 ]
 
 [[package]]
+name = "plone-weaver"
+version = "1.0.0a2.dev0"
+source = { editable = "../plone.weaver" }
+dependencies = [
+    { name = "chameleon" },
+    { name = "cssselect" },
+    { name = "lxml" },
+    { name = "paste" },
+    { name = "plone-app-caching" },
+    { name = "plone-app-upgrade" },
+    { name = "plone-classicui" },
+    { name = "products-cmfplone" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "chameleon" },
+    { name = "cssselect" },
+    { name = "lxml" },
+    { name = "paste" },
+    { name = "plone-app-caching" },
+    { name = "plone-app-testing", marker = "extra == 'test'" },
+    { name = "plone-app-upgrade" },
+    { name = "plone-classicui" },
+    { name = "plone-testing", marker = "extra == 'test'" },
+    { name = "products-cmfplone", specifier = ">=6.2" },
+    { name = "pytest", marker = "extra == 'test'" },
+    { name = "pytest-cov", marker = "extra == 'test'" },
+    { name = "pytest-plone", marker = "extra == 'test'", specifier = ">=0.5.0" },
+    { name = "z3c-jbot", marker = "extra == 'test'" },
+]
+provides-extras = ["test"]
+
+[package.metadata.requires-dev]
+dev = [
+    { name = "invoke" },
+    { name = "plone", specifier = ">=6.2" },
+    { name = "watchdog" },
+]
+
+[[package]]
 name = "plone-z3cform"
 version = "3.0.0"
 source = { registry = "https://pypi.org/simple" }
@@ -3753,6 +3797,37 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/a2/84/c7c8df76f9ad03e2d38b386a1e3bca808cfd0c8ab3cd433264f3c0ff213c/plonetheme_barceloneta-4.1.3.tar.gz", hash = "sha256:1b7061874a7799006c5b82859586682dc055cea87dd45b2a635df8e234045fe0", size = 6215289, upload-time = "2026-12-13T20:22:48.747Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/b9/36/1ad0888bcf10ce130cbfc75f77f1d6f3072a1530c975ba1ee0324c72984b/plonetheme_barceloneta-4.1.3-py3-none-any.whl", hash = "sha256:9b6dd4f2e1dac78c1c06a12c0dcc34d70595c07c70e91cd9630d3553a5681575", size = 6203136, upload-time = "2026-12-13T20:22:45.14Z" },
+]
+
+[[package]]
+name = "plonetheme-clara"
+version = "1.0.0a1"
+source = { editable = "../plonetheme.clara" }
+dependencies = [
+    { name = "plone" },
+    { name = "plone-app-upgrade" },
+    { name = "plone-weaver" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "plone", specifier = ">=6.2" },
+    { name = "plone-app-testing", marker = "extra == 'test'" },
+    { name = "plone-app-upgrade" },
+    { name = "plone-testing", marker = "extra == 'test'" },
+    { name = "plone-weaver", editable = "../plone.weaver" },
+    { name = "pytest", marker = "extra == 'test'" },
+    { name = "pytest-cov", marker = "extra == 'test'" },
+    { name = "pytest-plone", marker = "extra == 'test'", specifier = ">=0.5.0" },
+]
+provides-extras = ["test"]
+
+[package.metadata.requires-dev]
+dev = [
+    { name = "invoke" },
+    { name = "paste" },
+    { name = "plone-classicui" },
+    { name = "watchdog" },
 ]
 
 [[package]]

@@ -23,6 +23,8 @@ from plone.blicca.distribution.university.items import Item
 from plone.blicca.distribution.university.items import Scope
 from plone.blicca.distribution.university.markup import node
 from plone.blicca.distribution.university.plan import build
+from plone.blicca.distribution.university.structure import EVENTS
+from plone.blicca.distribution.university.structure import PEOPLE
 
 
 SMALL = Scope(faculties=("umweltwissenschaften",), institutes=1, chairs=1)
@@ -113,20 +115,20 @@ def test_wide_sections_have_no_portlets(site, column):
 
 
 def test_people_can_be_filtered(site):
-    everyone = render(site, "personen").count("<article")
+    everyone = render(site, PEOPLE).count("<article")
     site.REQUEST.form["personen.Subject"] = ["Informatik"]
-    assert render(site, "personen").count("<article") == 0
+    assert render(site, PEOPLE).count("<article") == 0
     site.REQUEST.form["personen.Subject"] = ["Umweltwissenschaften"]
-    assert render(site, "personen").count("<article") == everyone
-    people = [item for item in build(SMALL) if item.parent == "personen"]
+    assert render(site, PEOPLE).count("<article") == everyone
+    people = [item for item in build(SMALL) if item.parent == PEOPLE]
     site.REQUEST.form["personen.SearchableText"] = people[0].title
-    result = render(site, "personen")
+    result = render(site, PEOPLE)
     assert 1 <= result.count("<article") < everyone
     assert people[0].title in result
 
 
 def test_private_items_are_hidden_from_visitors(site):
-    items = [item for item in build(SMALL) if item.parent == "veranstaltungen"]
+    items = [item for item in build(SMALL) if item.parent == EVENTS]
     items += [item for item in build(SMALL) if item.path.startswith(f"{INSTITUTE}/")]
     private = {item.uid for item in items if not item.published}
     assert private

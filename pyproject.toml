@@ -32,6 +32,7 @@ dependencies = [
     "derico.blicca.promoblock>=1.0.0a12",
     "plone.app.caching",
     "collective.easyform>=5.0",
+    "plonetheme.clara>=1.0.0a1",
 ]
 
 [project.optional-dependencies]
@@ -130,6 +131,7 @@ constraint-dependencies = ["Products.CMFPlone==6.2.4"]
 
 [tool.uv.sources]
 "plone.blicca.auroraeditor" = { path = "../plone.blicca.auroraeditor", editable = true }
+"plonetheme.clara" = { path = "../plonetheme.clara", editable = true }
 
 [dependency-groups]
 dev = ["invoke", "Paste", "ruff", "watchdog"]

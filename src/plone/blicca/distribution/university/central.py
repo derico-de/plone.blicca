@@ -6,6 +6,8 @@ from plone.blicca.distribution.university.items import link
 from plone.blicca.distribution.university.markup import leaf
 from plone.blicca.distribution.university.markup import node
 from plone.blicca.distribution.university.markup import to_plate
+from plone.blicca.distribution.university.structure import EVENTS
+from plone.blicca.distribution.university.structure import PEOPLE
 from plone.blicca.distribution.university.structure import table
 from plone.blicca.distribution.university.structure import university
 
@@ -61,7 +63,7 @@ def _news(block_id, **settings):
 
 
 def _events(block_id, **settings):
-    criteria = (blocks.types("Event"), blocks.below("veranstaltungen"))
+    criteria = (blocks.types("Event"), blocks.below(EVENTS))
     return blocks.listing(block_id, *criteria, sort="start", newest_first=True, **settings)
 
 
@@ -80,10 +82,10 @@ def _listings():
                 blocks.tag_filter("Abschluss und Fachrichtung"),
             ],
         ),
-        "personen": blocks.listing(
+        PEOPLE: blocks.listing(
             "personen",
             blocks.types("Page Node"),
-            blocks.below("personen", 1),
+            blocks.below(PEOPLE, 1),
             sort="getId",
             batchSize=20,
             filters=[
@@ -112,7 +114,7 @@ def _listings():
                 blocks.tag_filter("Rubrik", _schedule("news")),
             ],
         ),
-        "veranstaltungen": _events(
+        EVENTS: _events(
             "termine",
             batchSize=15,
             filters=[
@@ -122,7 +124,7 @@ def _listings():
         ),
         "forschung/schwerpunkte": blocks.listing("schwerpunkte", variation="grid"),
         "fakultaeten": blocks.listing("fakultaeten", variation="grid"),
-        "service": blocks.listing("service", batchSize=12),
+        "universitaet/service": blocks.listing("service", batchSize=12),
         "forschung": _news(
             "forschungsmeldungen", headline="Aus der Forschung", variation="grid", limit=3
         ),
@@ -149,7 +151,7 @@ def pages():
                     theme="accent",
                 )
             )
-        if path == "service":
+        if path == "universitaet/service":
             nodes += [node("h2", "Schnell zum Ziel"), blocks.actions("site_actions")]
         yield Item(
             path,

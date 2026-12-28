@@ -31,8 +31,7 @@ PICTURES = Path(__file__).parent / "images"
 BATCH = 250
 # plone.event calls methods that only pytz time zones have.
 TIMEZONE = pytz.timezone("Europe/Berlin")
-WIDE_SECTIONS = (central.HOME, "universitaet", "studium", "forschung", "fakultaeten", "personen")
-WIDE_SECTIONS += ("aktuelles", "veranstaltungen", "service", "international")
+SECTIONS = ("universitaet", "studium", "forschung", "fakultaeten", "aktuelles")
 
 
 def plate(nodes):
@@ -103,7 +102,7 @@ def _set_up_site(site):
     site.footer = {"blocks": plate(central.footer()), "blocks_layout": {"items": []}}
     for column in ("plone.leftcolumn", "plone.rightcolumn"):
         portlets = getUtility(IPortletManager, name=column)
-        for name in WIDE_SECTIONS:
+        for name in (central.HOME, *SECTIONS):
             manager = getMultiAdapter((site[name], portlets), ILocalPortletAssignmentManager)
             manager.setBlacklistStatus(CONTEXT_CATEGORY, True)
 

@@ -8,6 +8,7 @@ from zope.component import getMultiAdapter
 from zope.component import hooks
 
 from plone import api
+from plone.blicca.distribution.testing import DEMO_THEME
 from plone.blicca.distribution.tests.test_university_plan import link_urls
 from plone.blicca.distribution.tests.test_university_plan import nodes_of
 
@@ -42,6 +43,16 @@ def test_bakery_pages(bakery):
         assert brain.review_state == "published"
         assert page.blocks["main"]["@type"] == "plate"
         assert page.blocks["main"]["value"]
+
+
+def test_bakery_uses_the_theme_and_only_its_own_sections(bakery):
+    assert api.addon.get_installer(bakery).is_product_installed(DEMO_THEME)
+    sections = bakery.portal_catalog(
+        path={"query": "/".join(bakery.getPhysicalPath()), "depth": 1},
+        exclude_from_nav=False,
+        sort_on="getObjPositionInParent",
+    )
+    assert [brain.getId for brain in sections] == ["sortiment", "sauerteig", "rezepte", "backstube"]
 
 
 def test_imprint_credits_every_photo(bakery):
