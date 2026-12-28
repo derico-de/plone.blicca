@@ -65,7 +65,7 @@ uv run invoke create-site --site-id Krume --demo
 uv run invoke start
 ```
 
-Open `/Krume` to visit the fictional sourdough bakery. Its 17 published
+Open `/Krume` to visit the fictional sourdough bakery. Its 18 published
 pages use the same Aurora editor as new pages. Follow **Sauerteig →
 Sauerteig pflegen → Auffrischen vor dem Backtag** for a three-level example.
 On **Rezepte**, select **Kuchen** and type `Brombeeren` to find the tart.
@@ -73,9 +73,10 @@ To add a recipe, create and publish a child **Page** under **Rezepte** with
 a lead image, a description and a tag such as `Brot`. The Listing block
 reads the child pages and builds the filter options from their tags.
 
-The [photo credits](src/plone/blicca/distribution/distributions/blicca/DEMO-CREDITS.md)
-list the sources of the eight bundled photographs. The demo needs no external
-image service.
+The page **Impressum**, linked in the footer, credits the
+eight bundled photographs. The
+[photo credits](src/plone/blicca/distribution/distributions/blicca/DEMO-CREDITS.md)
+list them as well. The demo needs no external image service.
 
 ## Try the university demo
 
@@ -107,6 +108,10 @@ less than an editor. Good places to start:
   of results.
 - `/fakultaeten/informatik` has listings of its institutes, programmes, news
   and events.
+
+The illustrations and the logo were drawn for this demo and are released under
+[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The
+**Impressum** says so, and so does the **Rights** field of every image.
 
 To add the content to an existing site created with this distribution, import
 the profile `plone.blicca.distribution:university` in `portal_setup`. The
@@ -144,4 +149,6 @@ Maik Derstappen, [derico.de](https://derico.de), <md@derico.de>
 
 ## License
 
-[GNU General Public License, version 2 or later](LICENSE).
+[GNU General Public License, version 2 or later](LICENSE). The images of the two
+demos have their own licences: CC0 1.0 for the university, and the Unsplash
+License for the photographs of the bakery.

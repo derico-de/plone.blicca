@@ -80,9 +80,11 @@ def _fields(site, item):
     return fields
 
 
-def _add(site, item):
+def add_item(site, item):
     container = site.unrestrictedTraverse(item.parent) if item.parent else site
     content = createContent(item.portal_type, **_fields(site, item))
+    if item.portal_type == "Page Node" and not item.blocks:
+        content.setLayout("listing_view")
     container._setObject(item.id, content)
     if item.published and api.portal.get_tool("portal_workflow").getChainFor(content):
         api.content.transition(container[item.id], to_state="published")
@@ -113,7 +115,7 @@ def create_university(site, scope=FULL, checkpoint=transaction.savepoint):
         return
     started, plan = monotonic(), build(scope)
     for number, item in enumerate(plan, 1):
-        _add(site, item)
+        add_item(site, item)
         if number % BATCH == 0 or number == len(plan):
             checkpoint()
             logger.info("%d of %d items, %.0f s", number, len(plan), monotonic() - started)

@@ -3,7 +3,7 @@
 Paragraphs are separated by blank lines. A line may start with ``## `` for a
 heading, ``- `` or ``1. `` for a list item, ``| `` for a table row, and ``? ``
 for a toggle whose answer is the indented line below it. ``**bold**`` and
-``[label](path/in/the/site)`` work inside a line.
+``[label](path/in/the/site)`` or ``[label](https://example.org)`` work inside a line.
 """
 
 import re
@@ -56,7 +56,7 @@ def _pieces(text):
 
 
 def to_plate(text, link):
-    """Turn ``text`` into Plate nodes; ``link`` maps a site path to a URL."""
+    """Turn ``text`` into Plate nodes; ``link`` maps a link target to a URL."""
 
     def inline(line):
         nodes = []

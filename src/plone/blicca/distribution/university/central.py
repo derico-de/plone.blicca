@@ -18,6 +18,7 @@ IMAGE_TITLES = {
     "hoersaal": "Hörsaal",
     "labor": "Laborkolben",
 }
+IMAGE_RIGHTS = "CC0 1.0, für diese Demo gezeichnet"
 FOOTER_LINKS = ("kontakt", "impressum", "datenschutz")
 
 
@@ -38,7 +39,7 @@ def images():
     )
     titles = {**IMAGE_TITLES, **{faculty.image: faculty.tag for faculty in university()}}
     for name, title in titles.items():
-        yield Item(f"{IMAGES}/{name}", "Image", title, image=name)
+        yield Item(f"{IMAGES}/{name}", "Image", title, image=name, details={"rights": IMAGE_RIGHTS})
 
 
 def _degrees():

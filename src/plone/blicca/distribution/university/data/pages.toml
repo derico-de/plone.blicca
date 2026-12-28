@@ -593,6 +593,12 @@ body = """
 
 Die Universität Auenstadt ist frei erfunden. Personen, Projekte, Zahlen und Veranstaltungen dienen als Beispielinhalt für Plone Blicca. Übereinstimmungen mit echten Personen oder Einrichtungen sind zufällig.
 
+## Bildnachweis
+
+Alle Illustrationen dieser Website und das Logo wurden für diese Demo gezeichnet. Sie enthalten keine Bilder Dritter und stehen unter der Lizenz [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.de). Du darfst sie ohne Namensnennung verwenden, verändern und weitergeben.
+
+## Vor der Veröffentlichung
+
 Ersetze diese Seite durch dein eigenes Impressum, bevor du die Website veröffentlichst.
 """
 

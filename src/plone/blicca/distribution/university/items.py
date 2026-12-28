@@ -71,6 +71,8 @@ def uid(path):
 
 
 def link(path):
+    if path.startswith("https://"):
+        return path
     return f"../resolveuid/{uid(path)}"
 
 
