@@ -33,13 +33,12 @@ These add-ons are installed on every new Blicca site, with or without example co
 Use Plone 6.2 and Python 3.11 or newer. Until `plone.blicca.auroraeditor`
 and `plonetheme.clara` are available on PyPI, install their `main` branches
 alongside this package. The editor checkout must include the Page Node
-profile. Clara takes `plone.weaver` from a checkout as well.
+profile.
 
-For a local instance, place the four repositories next to each other:
+For a local instance, place the three repositories next to each other:
 
 ```sh
 git clone https://github.com/derico-de/plone.blicca.auroraeditor.git
-git clone https://github.com/derico-de/plone.weaver.git
 git clone https://github.com/MrTango/plonetheme.clara.git
 git clone https://github.com/derico-de/plone.blicca.git
 cd plone.blicca
