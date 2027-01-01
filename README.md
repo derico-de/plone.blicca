@@ -10,10 +10,12 @@ Installing the package does not change existing sites.
 Choose **Add → Page** to create a `Page Node`. You can edit it with Aurora
 blocks and add child pages directly inside it.
 
-The distribution uses Plone’s standard layout and Barceloneta theme. The two
-demos use [Clara](https://github.com/MrTango/plonetheme.clara) instead. The
-distribution applies `plone.blicca.auroraeditor:page_node`, which also installs
-the editor’s default profile.
+The distribution uses Plone’s standard layout with the
+[Clara](https://github.com/MrTango/plonetheme.clara) theme. The starter pages
+that Clara adds to other sites are left out. To go back to Barceloneta, uninstall
+Clara in the add-ons control panel. The distribution applies
+`plone.blicca.auroraeditor:page_node`, which also installs the editor’s default
+profile.
 
 These add-ons are installed on every new Blicca site, with or without example content:
 

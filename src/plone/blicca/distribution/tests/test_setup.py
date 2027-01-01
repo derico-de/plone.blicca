@@ -10,7 +10,7 @@ from zope.component import getUtility
 from plone import api
 from plone.blicca.distribution.handler import UNIVERSITY_PROFILE
 from plone.blicca.distribution.testing import DEFAULT_ADDONS
-from plone.blicca.distribution.testing import DEMO_THEME
+from plone.blicca.distribution.testing import THEME
 
 
 def test_site_distribution(integration):
@@ -43,19 +43,20 @@ def test_default_addon_installed(integration, package):
     assert installer.is_product_installed(package)
 
 
-def test_site_without_a_demo_keeps_the_standard_theme(integration):
-    installer = api.addon.get_installer(integration["portal"])
-    assert not installer.is_product_installed(DEMO_THEME)
+def test_empty_site_gets_the_theme_without_its_starter_pages(integration):
+    site = integration["portal"]
+    assert api.addon.get_installer(site).is_product_installed(THEME)
+    assert not {"front-page", "demo-content", "contact"} & set(site.objectIds())
+    assert not site.getDefaultPage()
 
 
 @pytest.mark.parametrize("example_content", ["bakery", "university"])
-def test_each_demo_gets_the_theme_without_its_starter_pages(integration, example_content):
+def test_demo_gets_no_starter_pages_from_the_theme(integration, example_content):
     site = integration["portal"]
     setRoles(site, TEST_USER_ID, ["Manager"])
     ids = site.objectIds()
     blicca = distribution.get_current_distribution(site)
     blicca.post_handler(blicca, site, {"setup_content": True, "example_content": example_content})
-    assert api.addon.get_installer(site).is_product_installed(DEMO_THEME)
     assert site.objectIds() == ids
 
 

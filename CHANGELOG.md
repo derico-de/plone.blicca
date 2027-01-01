@@ -2,7 +2,7 @@
 
 ## 1.0.0a1 (unreleased)
 
-- Use `plonetheme.clara` for both demos. Sites without example content keep Barceloneta.
+- Use `plonetheme.clara` as the theme of every new site, with or without example content.
 - Shorten the main navigation of the university demo to five sections. The directory of
   people and the service pages moved to **Universität**, the international office to
   **Studium** and the events to **Aktuelles**. A site created earlier keeps its structure.
