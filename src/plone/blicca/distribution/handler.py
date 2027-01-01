@@ -3,7 +3,6 @@ from pathlib import Path
 
 from plone.distribution.handler import default_handler
 from plone.distribution.handler import post_handler as plone_post_handler
-from Products.CMFCore.indexing import processQueue
 
 
 THEME_PROFILE = "profile-plonetheme.clara:default"
@@ -24,19 +23,9 @@ def handler(distribution, site, answers):
     return site
 
 
-def _install_theme(site):
-    """Install Clara without the starter pages it adds."""
-    own = set(site.objectIds())
-    site["portal_setup"].runAllImportStepsFromProfile(THEME_PROFILE)
-    # Deleting a page that still waits for its indexing logs an error.
-    processQueue()
-    for name in set(site.objectIds()) - own:
-        site.manage_delObjects(name)
-
-
 def post_handler(distribution, site, answers):
     site.portal_types["Document"].global_allow = False
-    _install_theme(site)
+    site["portal_setup"].runAllImportStepsFromProfile(THEME_PROFILE)
     if answers.get("setup_content") and not answers.get("site_logo"):
         krume = distribution.directory / "krume.png"
         logo = UNIVERSITY_LOGO if _wants_university(answers) else krume
